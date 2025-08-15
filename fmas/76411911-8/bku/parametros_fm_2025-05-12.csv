@@ -1,0 +1,1467 @@
+id_parametro,rutemisor,codlocal,nombre,descripcion,valor,estado,tipo
+1,77776347-4,1,emitefactura,"RESTA inventario x factura ingresada o modificada ",,1,INVENTARIO
+2,77776347-4,1,emiteguia,"RESTA  inventario x guia ingresada o modificada",,1,INVENTARIO
+3,77776347-4,1,emitepedido,"RESTA inventario x pedido ingresado en Toma Pedido",,0,INVENTARIO
+6,77776347-4,1,facturaproveedor,"SUMA inventario x factura proveedor ingresada o modificada",,1,INVENTARIO
+7,77776347-4,1,guiaproveedor,"SUMA inventario x guia proveedor ingresada o modificada",,1,INVENTARIO
+8,77776347-4,1,ticketenpedido,"Habilita imprimir ticket en toma de pedido",,1,TICKET
+9,77776347-4,1,numeroticket,"Indica la cantidad de ticket a imprimir en toma pedido",2,1,TICKET
+19,77776347-4,1,tickettablet,"Habilita imprimir ticket en toma de pedido por tablet",2,1,TICKET
+11,77776347-4,1,numticketcaja,"Indica la cantidad de detalle de ventas  a imprimir en caja",1,1,TICKET
+12,77776347-4,1,numeracionfactura,"SE UTILIZA PARA LA NUMERACION DE LAS FACTURAS",100,0,FACTURA
+13,77776347-4,1,FilasDetalleFactura,"CANTIDAD DE FILAS EN LA FACTURA",24,0,FACTURA
+14,77776347-4,1,ivaimp,"PORCENTAJE DE IVA",19,0,EMPRESA
+15,77776347-4,1,nomempresa,"NOMBRE DE LA EMPRESA","IMPORTADORA Y EXPORTADORA HAOBAO LIMITADA ",0,EMPRESA
+16,77776347-4,1,facturaencaja,"RESTA inventario x factura ingresada en caja",,1,INVENTARIO
+17,77776347-4,1,boletaencaja,"RESTA inventario x boleta en caja",,1,INVENTARIO
+18,77776347-4,1,pedidotablet,"RESTA inventario x pedido ingresado en tablet",,0,INVENTARIO
+20,77776347-4,1,letraboleta,"Tamano letra de la boleta",14,1,BOLETA
+21,77776347-4,1,imprimeboleta,"Habilita imprimir boleta en caja",,0,BOLETA
+22,77776347-4,1,letrafactura,"Tamano letra de la factura",12,1,FACTURA
+23,77776347-4,1,letraguia,"Tamano letra de la Guia de despacho",9,1,GUIA
+24,77776347-4,1,cbarracolumnas,"Indica la cantidad de columnas a imprimir con codigos de barra",3,1,CODIGOBARRA
+25,77776347-4,1,cbarracoancho,"Indica el ancho de la etiqueta",65,1,CODIGOBARRA
+26,77776347-4,1,cbarracoalto,"Indica el alto de la etiqueta",52,1,CODIGOBARRA
+27,77776347-4,1,cbarrafilas,"Indica la cantidad de filas de codigos de barra a imprimir",5,1,CODIGOBARRA
+28,77776347-4,1,cbarratamtextoprecio,"Tamano del texto de los precios",26,1,CODIGOBARRA
+29,77776347-4,1,cbarrafilapreciodetalle,"Indica la fila del precio detalle",35,1,CODIGOBARRA
+30,77776347-4,1,cbarrafilaprecio,"indica la fila del precio de compra",4,1,CODIGOBARRA
+31,77776347-4,1,cbarrafiladesc,"Indica la fila de la descripcion",7,1,CODIGOBARRA
+32,77776347-4,1,cbarrafilacodbarra,"Indica la fila del codigo de barras",11,1,CODIGOBARRA
+33,77776347-4,1,cbarrafilapreciomayor,"Indica la fila del precio al por mayor",26,1,CODIGOBARRA
+34,77776347-4,1,cbarraaltocodigo,"indica el alto de la barra del codigo de barras",6,1,CODIGOBARRA
+35,77776347-4,1,cbarraanchocodigo,"Ancho del los codigos de barra",0.4,1,CODIGOBARRA
+36,77776347-4,1,reinicia,"Reinicia impresora",27;64;,1,"IMPRESORA TERMICA"
+37,77776347-4,1,salta1linea,"Salta 1 linea",10;,1,"IMPRESORA TERMICA"
+38,77776347-4,1,negrita,"Prende  Letra negrita",27;69;1;,1,"IMPRESORA TERMICA"
+39,77776347-4,1,izquierda,"Alineacion a la izquierda",27;97;0;,1,"IMPRESORA TERMICA"
+40,77776347-4,1,centro,"Alineacion al centro",27;97;1;,1,"IMPRESORA TERMICA"
+41,77776347-4,1,derecha,"Alineacion a la derecha",27;97;2;,1,"IMPRESORA TERMICA"
+42,77776347-4,1,saltanlineas,"Salta n lineas",27;100;3;,1,"IMPRESORA TERMICA"
+43,77776347-4,1,codigo1,"Selecciona impresion de codigo de barras",27;97;1;,1,"IMPRESORA TERMICA"
+44,77776347-4,1,codigo2,"Imprime codigo de barras",29;107;2;,1,"IMPRESORA TERMICA"
+45,77776347-4,1,codigo3,"Cierra impresion codigo de barras",0;,1,"IMPRESORA TERMICA"
+46,77776347-4,1,corteparcial,"Corte parcial del papel",29;86;49;,1,"IMPRESORA TERMICA"
+47,77776347-4,1,apaganegrita,"Apaga letra negrita",27;69;0;,1,"IMPRESORA TERMICA"
+48,77776347-4,1,altocodigobarras,"Define el alto del codigo de barras en Puntos",29;104;70;,1,"IMPRESORA TERMICA"
+49,77776347-4,1,habilitaticketpdf,"Imprime Ticket en PDF (Falso en ESC)",,0,TICKET
+50,77776347-4,1,facturahtml,"Si esta habilitado el formato de impresion es PDF  en caso contrario HTML",,1,FACTURA
+51,77776347-4,1,notacredito,"SUMA inventario x Nota de credito ingresada",,1,INVENTARIO
+52,77776347-4,1,tamanoletra,"Cambia tamano de la letra de ticket",29;33;0;,1,"IMPRESORA TERMICA"
+53,77776347-4,1,spoolticketdispositivos,"Activa impresion remota de tickets en toma pedidos por dispositivos wifi",IMPRESORATERMICA,1,IMPRESION
+54,77776347-4,1,spoolticketpedido,"Activa impresion remota de tickets en toma de pedidos mostrador",IMPRESORATERMICA,1,IMPRESION
+55,77776347-4,1,activaspool,"Activa proceso de impresiones remotas",,0,IMPRESION
+56,77776347-4,1,localspool,"Define el local activo para el spool",1,1,IMPRESION
+69,77776347-4,1,imagenfactura,"Habilita la imagen de fono factura (formato .jpg)",C:Docsinstaladorimg020.jpg,0,FACTURA
+57,77776347-4,1,condctop,"Habilita campo descuento en punto de venta",,0,PUNTOVENTAS
+58,77776347-4,1,loginventas,"Activa acceso SIN clave en consulta de ventas por tablet",,0,CONSULTAVENTAS
+59,77776347-4,1,imprimecodigobarra,"ACTIVA IMPRESION DE CODIGO DE BARRAS EN LA ETIQUETA DEL PRODUCTO",,1,CODIGOBARRA
+60,77776347-4,1,imprimeconprtwin,"Si esta activo imprime con prtwin  lpt1 corresponde a la carpeta prt1 ...",,1,TICKET
+61,77776347-4,1,sql_busqueda,"Habilita ver la sentencia SQL del mantenedor",,0,MANTENEDOR
+65,77776347-4,1,usuariologin,"Habilita mensaje login",,0,SISTEMA
+62,77776347-4,1,tamanotextodescrip,"Indica el tama o del texto de descripcion",12,1,CODIGOBARRA
+63,77776347-4,1,tamanotextocodigo,"Indica el tamano del texto del codigo del producto",16,1,CODIGOBARRA
+64,77776347-4,1,imprimepcompra,"Habilita imprimir el precio de compra en la etiqueta",,0,CODIGOBARRA
+66,77776347-4,1,versionfm,"Indica la version del sistema","AGOSTO 2017",1,SISTEMA
+76,77776347-4,1,tomaped_preciocompra,"Habilita la columna de precio de compra en toma de pedidos por PC",,0,tomapedido
+67,77776347-4,1,serie,"Indica el Numero de activacion del sistema ( NO SE DEBE CAMBIAR )",902b88b38e9709b8993cec912f10d244,0,SISTEMA
+68,77776347-4,1,respaldo,"Respaldo de datos, ingrese mail para el envío",,1,SISTEMA
+70,77776347-4,1,anchoimagenfactura,"Ancho imagen de fono factura MM",211,1,FACTURA
+71,77776347-4,1,altoimagenfactura,"Alto imagen de fono factura MM",264,1,FACTURA
+72,77776347-4,1,logocotizacion,"Habilita imagen de logo en cotizacion",,1,cotizacion
+73,77776347-4,1,anchologocotizacion,"Ancho logo cotizacion",90,1,cotizacion
+74,77776347-4,1,altologocotizacion,"Alto logo cotizacion",45,1,cotizacion
+75,77776347-4,1,iniciocotizacion,"Fila de inicio de la cotizacion",50,1,cotizacion
+85,77776347-4,1,stock_minimo,"Habilita pantalla aviso stock minimo (SI NO)",NO,0,PUNTOVENTAS
+77,77776347-4,1,precio_facturas,"Habilita ultimo precio vendido para el cliente ingresado en toma pedido",,0,tomapedido
+78,77776347-4,1,precio_compratpt,"Habilita despliegue de precio de compra en toma pedido por tablet",,0,tomapedido
+79,77776347-4,1,ver_proveedor,"Habilita despliegue de proveedor en toma pedido por tablet",,1,tomapedido
+80,77776347-4,1,cambia_preciotab,"Habilita poder cambiar el precio en toma de pedido por tablet",,1,tomapedido
+81,77776347-4,1,comprimefactura,"Habilita agrupar productos con mismo codigo en la impresión de factura",8,0,FACTURA
+82,77776347-4,1,editaprecio,"Habilita modificar precio en toma pedido en PC",,1,tomapedido
+83,77776347-4,1,ventas_pedidos,"Si esta habilitado el informe de ventas se hace a partir solo de los pedidos",,0,ventas
+84,77776347-4,1,precio_embalaje,"Habilita columna de precio por embalaje en toma pedido",,1,tomapedido
+86,77776347-4,1,muestra_pc,"Habilita mostrar precio de compra en punto de ventas",,0,PUNTOVENTAS
+87,77776347-4,1,codvendedor,"Indica el codigo del vendedor por defecto para punto de venta",14,1,PUNTOVENTAS
+88,77776347-4,1,muestra_pc_factura,"Habilita mostrar precio de compra en ingreso de facturas",,0,FACTURA
+89,77776347-4,1,muestra_pc_guias,"Habilita mostrar precio de compra en ingreso de guias",,0,GUIAS
+90,77776347-4,1,muestra_pc_tomap,"Habilita mostrar precio de compra en toma pedido PC",,0,TOMAPEDIDO
+91,77776347-4,1,precio_defaul,"Precio que toma cuando encuentra un producto; 1:detalle, 2:mayorista, 3:embalaje",2,1,PUNTOVENTAS
+92,77776347-4,1,ventasinstock,"Habilita la venta de productos sin stock (SI o NO )",NO,0,PUNTOVENTAS
+93,77776347-4,1,RUT,"Rut de la empresa",77776347,1,EMPRESA
+94,77776347-4,1,FECHARESOLUCION,"Fecha de resolucion SII",2023-09-13,1,EMPRESA
+95,77776347-4,1,RUTENVIA,"Rut autorizado a enviar",21962820,1,EMPRESA
+96,77776347-4,1,RAZONSOCIAL,"Razon social del emisor","IMPORTADORA Y EXPORTADORA HAOBAO LIMITADA ",1,EMPRESA
+97,77776347-4,1,GIROEMISOR,"Giro del emisor","VENTA AL POR MENOR DE ARTICULOS DE FERRETERIA Y MATERIALES DE CONSTRUCCION",1,EMPRESA
+98,77776347-4,1,ACTIVIDADECO,"Codigo actividad economica",475201,1,EMPRESA
+99,77776347-4,1,SUCURSALSII,"Codigo de sucursal SII",118,1,EMPRESA
+100,77776347-4,1,DIRECCION,"Direccion empresa","UNION LATINOAMERICANA 28 LOC 4  ",1,EMPRESA
+101,77776347-4,1,COMUNAORIGEN,"Comuna empresa","SANTIAGO ",1,EMPRESA
+102,77776347-4,1,CIUDADORIGEN,"Ciudad empresa","SANTIAGO ",1,EMPRESA
+103,77776347-4,1,DVRUTENVIA,"Digito verificador rut envia",K,1,EMPRESA
+104,77776347-4,1,DVRUT,"Digito verificador rut empresa",4,1,EMPRESA
+105,77776347-4,1,AMBIENTE,"Define si el ambiente es desarrollo (1) o produccion (0)",1,1,CERTIFICACION_SII
+106,77776347-4,1,resolucion,"Numero de la resolucion SII",0,1,EMPRESA
+107,77776347-4,1,FECHARESCERTIFICACION,"fecha de resolucion para el inicio de la certificacion en SII",2023-09-13,1,EMPRESA
+108,77776347-4,1,certificado,"nombre del certificado",Haiying2023.pfx,1,sistema
+109,77776347-4,1,certificadolla,"nombre del certificadolla",Mp52523232,1,sistema
+110,77776347-4,1,RAZONS_PDF2,"Segunda linea Razon social del emisor",,1,EMPRESA
+111,77776347-4,1,GIROE_PDF2,"Segunda linea Giro para PDF",,1,EMPRESA
+112,77776347-4,1,TELEFONOS,"Telefonos de la empresa",+56954884448,1,EMPRESA
+113,77776347-4,1,WEB,"Url de la empresa",haobao.chile@gmail.com,1,EMPRESA
+117,77776347-4,1,NOMBRE_SUCSII,"Nombre Sucursal SII","S.I.I. - SANTIAGO",1,EMPRESA
+114,77776347-4,1,RAZONS_PDF,"Razon social del emisorpara PDF","IMPORTADORA Y EXPORTADORA HAOBAO LIMITADA ",1,EMPRESA
+137,77776347-4,1,servidor_envios,"Indica la IP del computador servidor donde esta instalado el sistema",127.0.0.1,1,sistema
+115,77776347-4,1,GIROE_PDF,"Giro del emisor para PDF","VENTA AL POR MENOR DE ARTICULOS DE FERRETERIA Y MATERIALES DE CONSTRUCCION",1,EMPRESA
+116,77776347-4,1,RUT_PDF,"Rut de la empresa para PDF",77776347-4,1,EMPRESA
+118,77776347-4,1,formato_factura,"Formato impresion factura, 1 carta PDF, 2 termica PDF, 3 comando termica",3,1,FACTURA
+119,77776347-4,1,factura_separada,"Separa las paginas en PDF de la factura para certificacion 1 separa 0 no",0,1,CERTIFICACION_SII
+120,77776347-4,1,copia_correo,"Indica el correo al cual se enviará copia del DTE ",haobao.chile@gmail.com,1,CORREO
+121,77776347-4,1,host_correo,"Indica el hosting del servicio de correo",smtp.gmail.com,1,CORREO
+122,77776347-4,1,user_correo,"Indica el usuario del correo",haobao.chile@gmail.com,1,CORREO
+123,77776347-4,1,pass_correo,"Indica la clave del correo",Mp52523232,1,CORREO
+124,77776347-4,1,correo_desde_correo,"Indica el mail desde el cual se envia el DTE",haobao.chile@gmail.com,1,CORREO
+125,77776347-4,1,nombre_desde_correo,"Indica el nombre del correo desde","IMPORTADORA Y EXPORTADORA HAOBAO LIMITADA ",1,CORREO
+126,77776347-4,1,servidor_desa,"Nombre del servidor de desarrollo",maullin,1,CERTIFICACION_SII
+127,77776347-4,1,servidor_prod,"Nombre del servidor de produccion",palena,1,CERTIFICACION_SII
+128,77776347-4,1,muestra_pm,"Muetra precio mayorista en Punto de Venta",,1,PUNTOVENTAS
+129,77776347-4,1,muestra_pd,"Muetra precio detalle en Punto de Venta",,1,PUNTOVENTAS
+130,77776347-4,1,muestra_pe,"Muetra precio embalage en Punto de Venta",,1,PUNTOVENTAS
+131,77776347-4,1,muestra_pm_tp,"Muetra precio mayorista en toma pedido PC",,1,tomapedido
+132,77776347-4,1,muestra_pd_tp,"Muetra precio detalle en toma pedido PC",,1,tomapedido
+133,77776347-4,1,letra_factura_elec,"Tamaño letra factura electronica en articulos",9,1,FACTURA
+134,77776347-4,1,filasxpagina,"Cantidad de filas en mantenedor",20,1,sistema
+135,77776347-4,1,altoventanascroll,"Alto en pixeles areea de despliegue de fila en mantenedor",400,1,sistema
+136,77776347-4,1,guia_separada,"Separa las paginas en PDF de la guia para certificacion 1 separa 0 no",0,1,CERTIFICACION_SII
+138,77776347-4,1,servidor_envios_real,"IP real servidor Facturemas",127.0.0.1,1,sistema
+139,77776347-4,1,posicion_logo_x,"Posicion coordenada x logo factura",27,1,FACTURA
+140,77776347-4,1,posicion_logo_y,"Posicion coordenada y logo factura",14,1,FACTURA
+141,77776347-4,1,nombre_logo,"Nombre de archivo de imagen del logo factura",9,1,FACTURA
+142,77776347-4,1,link_logo,"Link de la imagen del logo factura","	www.facturemas.cl",1,FACTURA
+143,77776347-4,1,habilita_logo_factura,"Habilita impresion de logo de la empresa en factura",0,0,FACTURA
+144,77776347-4,1,columna_x_datosfactura,"Columan x de datos de empresa factura",30,1,FACTURA
+145,77776347-4,1,fila_y_datosfactura,"Fila y de datos de empresa factura",20,1,FACTURA
+146,77776347-4,1,boton_boleta,"Activa boton de boletas en punto de ventas",,1,PUNTOVENTAS
+147,77776347-4,1,boleta_electronica,"Habilita Boleta electronica",1,1,"BOLETA ELECTRONICA"
+151,77776347-4,1,casamatriz,"Indica en documento PDF si es casa matriz o local","CENTRAL :",1,factura
+164,77776347-4,1,NUMERO_DECIMALES_PDF,"Indica la cantidad de decimales para la cantidad",2,1,PDF
+148,77776347-4,1,rut_mostrador,"Rut utilizado por defecto para venta en mostrador",9.999.999-3,1,tomapedido
+149,77776347-4,1,pdf417_ancho,"Indica cantidad de columnas del codigo pdf417",12,1,factura
+150,77776347-4,1,pdf417_alto,"Indica altura del codigo pdf417",2,1,factura
+158,77776347-4,1,ventarapida,"Si esta activado se aplica venta rápida sin enter",,0,PUNTOVENTAS
+152,77776347-4,1,casamatriz_termica,"Indica en documento TERMICO si es casa matriz o local","C.MATRIZ :",1,factura
+153,77776347-4,1,imprimedetalle,"Habilita impresion de detalle de venta en caja para opción de venta con contarjeta",,1,PUNTOVENTAS
+154,77776347-4,1,impresoradetalleventa,"Indica en cual impresora se imprime el detalle de venta",LPT1,1,PUNTOVENTAS
+155,77776347-4,1,numerodelocal,"Indica el numero del local ( 1 es la casa matriz ) un maximo de 3",1,1,SISTEMA
+156,77776347-4,1,rut_receptor,"Es el rut receptor para certificación, en producción es del cliente",60803000-K,1,SISTEMA
+157,77776347-4,1,tamano_letra_razons,,12,1,factura
+159,77776347-4,1,leyenda_factura,"Permite escribir una leyenda al final de la factura en PDF",,1,factura
+160,77776347-4,1,formato_guia,"Formato impresion guia, 1 carta PDF, 3 comando termica",1,1,formato_guia
+161,77776347-4,1,FilasDetalleBoleta,"CANTIDAD DE FILAS EN LA BOLETA",20,1,BOLETA
+162,77776347-4,1,leyenda_observ,"Nombre del encabezado de observación de la guia","Detalle :",1,"GUIA DESPACHO"
+163,77776347-4,1,GLOSA_FONO,"Glosa para el numero de telefono en PDF","FONO : ",1,PDF
+165,77776347-4,1,largo_fila_boleta,"Indica el largo de la descripción del articulo en la boleta",40,1,BOLETA
+166,77776347-4,1,pide_vendedor,"Pide vendedor en toma de pedidos; 1 pide; 0 no pide",0,1,"toma pedido"
+167,77776347-4,1,cambia_precios,"Parametro que indica si cambia precios del producto 1 SI; 0 NO",1,1,FACTURA_COMPRAS
+168,77776347-4,1,formato_boleta,"Indica formato de boleta electronica  1 PDF TAMAÑO CARTA 2 PDF TERMICA 3 COMANDOS",3,1,BOLETA
+169,77776347-4,1,imprimeremoto,"activa para imprimir desde la web",,0,SISTEMA
+170,77776347-4,1,folios_remotos,"Indica si los folios se descargan desde servidor central propio, 1 si, 0 no",localhost,0,SISTEMA
+171,77776347-4,1,consumo_folios_sucursal,"Habilita manejo consumo de folios de locales 1; para consumo sin local 0",1,0,SISTEMA
+172,77776347-4,1,folios_central,"administracion central de folios, 1 central, 0 local",0,0,folios
+173,77776347-4,1,host_folios,"host central de folios",localhost,0,folios
+174,77776347-4,1,como_imprime,"Imprime servidor o download",d,1,tomapedido
+175,76175824-1,1,emitefactura,"RESTA inventario x factura ingresada o modificada ",,1,INVENTARIO
+176,76175824-1,1,emiteguia,"RESTA  inventario x guia ingresada o modificada",,1,INVENTARIO
+177,76175824-1,1,emitepedido,"RESTA inventario x pedido ingresado en Toma Pedido",,0,INVENTARIO
+178,76175824-1,1,facturaproveedor,"SUMA inventario x factura proveedor ingresada o modificada",,1,INVENTARIO
+179,76175824-1,1,guiaproveedor,"SUMA inventario x guia proveedor ingresada o modificada",,1,INVENTARIO
+180,76175824-1,1,ticketenpedido,"Habilita imprimir ticket en toma de pedido",,1,TICKET
+181,76175824-1,1,numeroticket,"Indica la cantidad de ticket a imprimir en toma pedido",2,1,TICKET
+182,76175824-1,1,tickettablet,"Habilita imprimir ticket en toma de pedido por tablet",2,1,TICKET
+183,76175824-1,1,numticketcaja,"Indica la cantidad de ticket a imprimir en caja",1,1,TICKET
+184,76175824-1,1,numeracionfactura,"SE UTILIZA PARA LA NUMERACION DE LAS FACTURAS",100,0,FACTURA
+185,76175824-1,1,FilasDetalleFactura,"CANTIDAD DE FILAS EN LA FACTURA",18,0,FACTURA
+186,76175824-1,1,ivaimp,"PORCENTAJE DE IVA",19,0,EMPRESA
+187,76175824-1,1,nomempresa,"NOMBRE DE LA EMPRESA",FACTUREMAS,0,EMPRESA
+188,76175824-1,1,facturaencaja,"RESTA inventario x factura ingresada en caja",,1,INVENTARIO
+189,76175824-1,1,boletaencaja,"RESTA inventario x boleta en caja",,1,INVENTARIO
+190,76175824-1,1,pedidotablet,"RESTA inventario x pedido ingresado en tablet",,0,INVENTARIO
+191,76175824-1,1,letraboleta,"Tamano letra de la boleta",14,1,BOLETA
+192,76175824-1,1,imprimeboleta,"Habilita imprimir boleta en caja",,0,BOLETA
+193,76175824-1,1,letrafactura,"Tamano letra de la factura",9,1,FACTURA
+194,76175824-1,1,letraguia,"Tamano letra de la Guia de despacho",9,1,GUIA
+195,76175824-1,1,cbarracolumnas,"Indica la cantidad de columnas a imprimir con codigos de barra",3,1,CODIGOBARRA
+196,76175824-1,1,cbarracoancho,"Indica el ancho de la etiqueta",65,1,CODIGOBARRA
+197,76175824-1,1,cbarracoalto,"Indica el alto de la etiqueta",52,1,CODIGOBARRA
+198,76175824-1,1,cbarrafilas,"Indica la cantidad de filas de codigos de barra a imprimir",5,1,CODIGOBARRA
+199,76175824-1,1,cbarratamtextoprecio,"Tamano del texto de los precios",26,1,CODIGOBARRA
+200,76175824-1,1,cbarrafilapreciodetalle,"Indica la fila del precio detalle",35,1,CODIGOBARRA
+201,76175824-1,1,cbarrafilaprecio,"indica la fila del precio de compra",4,1,CODIGOBARRA
+202,76175824-1,1,cbarrafiladesc,"Indica la fila de la descripcion",7,1,CODIGOBARRA
+203,76175824-1,1,cbarrafilacodbarra,"Indica la fila del codigo de barras",11,1,CODIGOBARRA
+204,76175824-1,1,cbarrafilapreciomayor,"Indica la fila del precio al por mayor",26,1,CODIGOBARRA
+205,76175824-1,1,cbarraaltocodigo,"indica el alto de la barra del codigo de barras",6,1,CODIGOBARRA
+206,76175824-1,1,cbarraanchocodigo,"Ancho del los codigos de barra",0.4,1,CODIGOBARRA
+207,76175824-1,1,reinicia,"Reinicia impresora",27;64;,1,"IMPRESORA TERMICA"
+208,76175824-1,1,salta1linea,"Salta 1 linea",10;,1,"IMPRESORA TERMICA"
+209,76175824-1,1,negrita,"Prende  Letra negrita",27;69;1;,1,"IMPRESORA TERMICA"
+210,76175824-1,1,izquierda,"Alineacion a la izquierda",27;97;0;,1,"IMPRESORA TERMICA"
+211,76175824-1,1,centro,"Alineacion al centro",27;97;1;,1,"IMPRESORA TERMICA"
+212,76175824-1,1,derecha,"Alineacion a la derecha",27;97;2;,1,"IMPRESORA TERMICA"
+213,76175824-1,1,saltanlineas,"Salta n lineas",27;100;3;,1,"IMPRESORA TERMICA"
+214,76175824-1,1,codigo1,"Selecciona impresion de codigo de barras",27;97;1;,1,"IMPRESORA TERMICA"
+215,76175824-1,1,codigo2,"Imprime codigo de barras",29;107;2;,1,"IMPRESORA TERMICA"
+216,76175824-1,1,codigo3,"Cierra impresion codigo de barras",0;,1,"IMPRESORA TERMICA"
+217,76175824-1,1,corteparcial,"Corte parcial del papel",29;86;49;,1,"IMPRESORA TERMICA"
+218,76175824-1,1,apaganegrita,"Apaga letra negrita",27;69;0;,1,"IMPRESORA TERMICA"
+219,76175824-1,1,altocodigobarras,"Define el alto del codigo de barras en Puntos",29;104;70;,1,"IMPRESORA TERMICA"
+220,76175824-1,1,habilitaticketpdf,"Imprime Ticket en PDF (Falso en ESC)",,0,TICKET
+221,76175824-1,1,facturahtml,"Si esta habilitado el formato de impresion es PDF  en caso contrario HTML",,1,FACTURA
+222,76175824-1,1,notacredito,"SUMA inventario x Nota de credito ingresada",,1,INVENTARIO
+223,76175824-1,1,tamanoletra,"Cambia tamano de la letra de ticket",29;33;0;,1,"IMPRESORA TERMICA"
+224,76175824-1,1,spoolticketdispositivos,"Activa impresion remota de tickets en toma pedidos por dispositivos wifi",IMPRESORATERMICA,1,IMPRESION
+225,76175824-1,1,spoolticketpedido,"Activa impresion remota de tickets en toma de pedidos mostrador",IMPRESORATERMICA,1,IMPRESION
+226,76175824-1,1,activaspool,"Activa proceso de impresiones remotas",,0,IMPRESION
+227,76175824-1,1,localspool,"Define el local activo para el spool",2,1,IMPRESION
+228,76175824-1,1,imagenfactura,"Habilita la imagen de fono factura (formato .jpg)","C:\Docs\instalador\img020.jpg",0,FACTURA
+229,76175824-1,1,condctop,"Habilita campo descuento en punto de venta",,0,PUNTOVENTAS
+230,76175824-1,1,loginventas,"Activa acceso SIN clave en consulta de ventas por tablet",,1,CONSULTAVENTAS
+231,76175824-1,1,imprimecodigobarra,"ACTIVA IMPRESION DE CODIGO DE BARRAS EN LA ETIQUETA DEL PRODUCTO",,1,CODIGOBARRA
+232,76175824-1,1,imprimeconprtwin,"Si esta activo imprime con prtwin  lpt1 corresponde a la carpeta prt1 ...",,1,TICKET
+233,76175824-1,1,sql_busqueda,"Habilita ver la sentencia SQL del mantenedor",,0,MANTENEDOR
+234,76175824-1,1,usuariologin,"Habilita mensaje login",,0,SISTEMA
+235,76175824-1,1,tamanotextodescrip,"Indica el tama o del texto de descripcion",12,1,CODIGOBARRA
+236,76175824-1,1,tamanotextocodigo,"Indica el tamano del texto del codigo del producto",16,1,CODIGOBARRA
+237,76175824-1,1,imprimepcompra,"Habilita imprimir el precio de compra en la etiqueta",,0,CODIGOBARRA
+238,76175824-1,1,versionfm,"Indica la version del sistema","Version 7 - Julio 2014 - Santiago de Chile",1,SISTEMA
+239,76175824-1,1,tomaped_preciocompra,"Habilita la columna de precio de compra en toma de pedidos por PC",,0,tomapedido
+240,76175824-1,1,serie,"Indica el Numero de activacion del sistema ( NO SE DEBE CAMBIAR )",902b88b38e9709b8993cec912f10d244,0,SISTEMA
+241,76175824-1,1,respaldo,"Respaldo de datos, ingrese mail para el envío",,1,SISTEMA
+242,76175824-1,1,anchoimagenfactura,"Ancho imagen de fono factura MM",211,1,FACTURA
+243,76175824-1,1,altoimagenfactura,"Alto imagen de fono factura MM",264,1,FACTURA
+244,76175824-1,1,logocotizacion,"Habilita imagen de logo en cotizacion",,1,cotizacion
+245,76175824-1,1,anchologocotizacion,"Ancho logo cotizacion",90,1,cotizacion
+246,76175824-1,1,altologocotizacion,"Alto logo cotizacion",45,1,cotizacion
+247,76175824-1,1,iniciocotizacion,"Fila de inicio de la cotizacion",50,1,cotizacion
+248,76175824-1,1,stock_minimo,"Habilita pantalla aviso stock minimo (SI NO)",SI,1,PUNTOVENTAS
+249,76175824-1,1,precio_facturas,"Habilita ultimo precio vendido para el cliente ingresado en toma pedido",,1,tomapedido
+250,76175824-1,1,precio_compratpt,"Habilita despliegue de precio de compra en toma pedido por tablet",,0,tomapedido
+251,76175824-1,1,ver_proveedor,"Habilita despliegue de proveedor en toma pedido por tablet",,1,tomapedido
+252,76175824-1,1,cambia_preciotab,"Habilita poder cambiar el precio en toma de pedido por tablet",,1,tomapedido
+253,76175824-1,1,comprimefactura,"Habilita agrupar productos con mismo codigo en la impresión de factura",8,0,FACTURA
+254,76175824-1,1,editaprecio,"Habilita modificar precio en toma pedido en PC",,1,tomapedido
+255,76175824-1,1,ventas_pedidos,"Si esta habilitado el informe de ventas se hace a partir solo de los pedidos",,0,ventas
+256,76175824-1,1,precio_embalaje,"Habilita columna de precio por embalaje en toma pedido",,1,tomapedido
+257,76175824-1,1,muestra_pc,"Habilita mostrar precio de compra en punto de ventas",,0,PUNTOVENTAS
+258,76175824-1,1,codvendedor,"Indica el codigo del vendedor por defecto para punto de venta",14,1,PUNTOVENTAS
+259,76175824-1,1,muestra_pc_factura,"Habilita mostrar precio de compra en ingreso de facturas",,0,FACTURA
+260,76175824-1,1,muestra_pc_guias,"Habilita mostrar precio de compra en ingreso de guias",,0,GUIAS
+261,76175824-1,1,muestra_pc_tomap,"Habilita mostrar precio de compra en toma pedido PC",,0,TOMAPEDIDO
+262,76175824-1,1,precio_defaul,"Precio que toma cuando encuentra un producto; 1:detalle, 2:mayorista, 3:embalaje",1,1,PUNTOVENTAS
+263,76175824-1,1,ventasinstock,"Habilita la venta de productos sin stock (SI o NO )",NO,1,PUNTOVENTAS
+264,76175824-1,1,RUT,"Rut de la empresa",76175824,1,EMPRESA
+265,76175824-1,1,FECHARESOLUCION,"Fecha de resolucion SII",2014-08-22,1,EMPRESA
+266,76175824-1,1,RUTENVIA,"Rut autorizado a enviar",9123910-8,1,EMPRESA
+267,76175824-1,1,RAZONSOCIAL,"Razon social del emisor","ASESORIAS INFORMATICAS OSCAR PIZARRO CRUZ E.I.R.L.",1,EMPRESA
+268,76175824-1,1,GIROEMISOR,"Giro del emisor","ASESORIAS INFORMATICAS Y SERVICIOS INTEGRALES DE INFORMATICA",1,EMPRESA
+269,76175824-1,1,ACTIVIDADECO,"Codigo actividad economica",726000,1,EMPRESA
+270,76175824-1,1,SUCURSALSII,"Codigo de sucursal SII",672,1,EMPRESA
+271,76175824-1,1,DIRECCION,"Direccion empresa","ANTUHUENU 7277",1,EMPRESA
+272,76175824-1,1,COMUNAORIGEN,"Comuna empresa",HUECHURABA,1,EMPRESA
+273,76175824-1,1,CIUDADORIGEN,"Ciudad empresa",SANTIAGO,1,EMPRESA
+274,76175824-1,1,DVRUTENVIA,"Digito verificador rut envia",8,1,EMPRESA
+275,76175824-1,1,DVRUT,"Digito verificador rut empresa",1,1,EMPRESA
+276,76175824-1,1,AMBIENTE,"Define si el ambiente es desarrollo (1) o produccion (0)",0,1,CERTIFICACION_SII
+277,76175824-1,1,resolucion,"Numero de la resolucion SII",80,1,EMPRESA
+278,76175824-1,1,FECHARESCERTIFICACION,"fecha de resolucion para el inicio de la certificacion en SII",2015-06-20,1,EMPRESA
+279,76175824-1,1,certificado,"nombre del certificado",OPizarro2022.pfx,1,sistema
+280,76175824-1,1,certificadolla,"nombre del certificadolla",mp52523232,1,sistema
+281,76175824-1,1,RAZONS_PDF2,"Segunda linea Razon social del emisor","OSCAR PIZARRO CRUZ E.I.R.L.",1,EMPRESA
+282,76175824-1,1,GIROE_PDF2,"Segunda linea Giro para PDF","INTEGRALES DE INFORMATICA",1,EMPRESA
+283,76175824-1,1,TELEFONOS,"Telefonos de la empresa",+56993590764,1,EMPRESA
+284,76175824-1,1,WEB,"Url de la empresa",www.FactureMas.com,1,EMPRESA
+285,76175824-1,1,NOMBRE_SUCSII,"Nombre Sucursal SII","S.I.I. - SANTIAGO NORTE",1,EMPRESA
+286,76175824-1,1,RAZONS_PDF,"Razon social del emisorpara PDF","ASESORIAS INFORMATICAS",1,EMPRESA
+287,76175824-1,1,servidor_envios,"Indica la IP del computador servidor donde esta instalado el sistema",127.0.0.1,1,sistema
+288,76175824-1,1,GIROE_PDF,"Giro del emisor para PDF","ASESORIAS INFORMATICAS Y SERVICIOS",1,EMPRESA
+289,76175824-1,1,RUT_PDF,"Rut de la empresa para PDF",76175824-1,1,EMPRESA
+290,76175824-1,1,formato_factura,"Formato factura, 1 formato carta, 2 fotmato termica",1,1,FACTURA
+291,76175824-1,1,factura_separada,"Separa las paginas en PDF de la factura para certificacion 1 separa 0 no",0,1,CERTIFICACION_SII
+292,76175824-1,1,copia_correo,"Indica el correo al cual se enviará copia del DTE ",oscar.pizarro@facturemas.com,1,CORREO
+293,76175824-1,1,host_correo,"Indica el hosting del servicio de correo",www.facturemas.com,1,CORREO
+294,76175824-1,1,user_correo,"Indica el usuario del correo",sii@facturemas.com,1,CORREO
+295,76175824-1,1,pass_correo,"Indica la clave del correo",mp525232,1,CORREO
+296,76175824-1,1,correo_desde_correo,"Indica el mail desde el cual se envia el DTE",sii@facturemas.cl,1,CORREO
+297,76175824-1,1,nombre_desde_correo,"Indica el nombre del correo desde",www.facturemas.com,1,CORREO
+298,76175824-1,1,servidor_desa,"Nombre del servidor de desarrollo",maullin2,1,CERTIFICACION_SII
+299,76175824-1,1,servidor_prod,"Nombre del servidor de produccion",palena,1,CERTIFICACION_SII
+300,76175824-1,1,muestra_pm,"Muetra precio mayorista en Punto de Venta",,1,PUNTOVENTAS
+301,76175824-1,1,muestra_pd,"Muetra precio detalle en Punto de Venta",,1,PUNTOVENTAS
+302,76175824-1,1,muestra_pe,"Muetra precio embalage en Punto de Venta",,1,PUNTOVENTAS
+303,76175824-1,1,muestra_pm_tp,"Muetra precio mayorista en toma pedido PC",,1,tomapedido
+304,76175824-1,1,muestra_pd_tp,"Muetra precio detalle en toma pedido PC",,1,tomapedido
+305,76175824-1,1,letra_factura_elec,"Tamaño letra factura electronica en articulos",9,1,FACTURA
+306,76175824-1,1,filasxpagina,"Cantidad de filas en mantenedor",20,1,sistema
+307,76175824-1,1,altoventanascroll,"Alto en pixeles areea de despliegue de fila en mantenedor",400,1,sistema
+308,76175824-1,1,guia_separada,"Separa las paginas en PDF de la guia para certificacion 1 separa 0 no",1,1,CERTIFICACION_SII
+309,76175824-1,1,servidor_envios_real,"IP real servidor Facturemas",127.0.0.1,1,sistema
+310,76175824-1,1,posicion_logo_x,"Posicion coordenada x logo factura",31,1,FACTURA
+311,76175824-1,1,posicion_logo_y,"Posicion coordenada y logo factura",11,1,FACTURA
+312,76175824-1,1,nombre_logo,"Nombre de archivo de imagen del logo factura",LogoFmv2.jpg,1,FACTURA
+313,76175824-1,1,link_logo,"Link de la imagen del logo factura",www.facturemas.com,1,FACTURA
+314,76175824-1,1,habilita_logo_factura,"Habilita impresion de logo de la empresa en factura",1,1,FACTURA
+315,76175824-1,1,columna_x_datosfactura,"Columan x de datos de empresa factura",30,1,FACTURA
+316,76175824-1,1,fila_y_datosfactura,"Fila y de datos de empresa factura",27,1,FACTURA
+317,76175824-1,1,boton_boleta,"Activa boton de boletas en punto de ventas",,1,PUNTOVENTAS
+318,76175824-1,1,boleta_electronica,"Habilita Boleta electronica",1,1,"BOLETA ELECTRONICA"
+319,76175824-1,1,casamatriz,"Indica en documento PDF si es casa matriz o local","CASA MATRIZ :",1,factura
+320,76175824-1,1,NUMERO_DECIMALES_PDF,"Indica la cantidad de decimales para la cantidad",2,1,PDF
+321,76175824-1,1,rut_mostrador,"Rut utilizado por defecto para venta en mostrador",9.999.999-3,1,tomapedido
+322,76175824-1,1,pdf417_ancho,"Indica cantidad de columnas del codigo pdf417",12,1,factura
+323,76175824-1,1,pdf417_alto,"Indica altura del codigo pdf417",2,1,factura
+324,76175824-1,1,ventarapida,"Si esta activado se aplica venta rápida sin enter",,1,PUNTOVENTAS
+325,76175824-1,1,casamatriz_termica,"Indica en documento TERMICO si es casa matriz o local","C.MATRIZ :",1,factura
+326,76175824-1,1,imprimedetalle,"Habilita impresion de detalle de venta en caja para opción de venta con contarjeta",,1,PUNTOVENTAS
+327,76175824-1,1,impresoradetalleventa,"Indica en cual impresora se imprime el detalle de venta",LPT1,1,PUNTOVENTAS
+328,76175824-1,1,numerodelocal,"Indica el numero del local ( 1 es la casa matriz ) un maximo de 3",1,1,SISTEMA
+329,76175824-1,1,rut_receptor,"Es el rut receptor para certificación, en producción es del cliente",60803000-K,1,SISTEMA
+330,76175824-1,1,tamano_letra_razons,"Define el tamaño de la letra Razon Social en PDF",15,1,factura
+331,76175824-1,1,leyenda_factura,"Permite escribir una leyenda al final de la factura en PDF",,1,factura
+332,76175824-1,1,formato_guia,"Formato impresion guia, 1 carta PDF, 3 comando termica",1,1,formato_guia
+333,76175824-1,1,FilasDetalleBoleta,"CANTIDAD DE FILAS EN LA BOLETA",20,1,BOLETA
+334,76175824-1,1,leyenda_observ,"Nombre del encabezado de observación de la guia","Detalle :",1,"GUIA DESPACHO"
+335,76175824-1,1,GLOSA_FONO,"Glosa para el numero de telefono en PDF","FONO : ",1,PDF
+336,76175824-1,1,largo_fila_boleta,"Indica el largo de la descripción del articulo en la boleta",40,1,BOLETA
+337,76175824-1,1,pide_vendedor,"Pide vendedor en toma de pedidos; 1 pide; 0 no pide",0,1,"toma pedido"
+338,76175824-1,1,cambia_precios,"Parametro que indica si cambia precios del producto 1 SI; 0 NO",0,1,FACTURA_COMPRAS
+339,76175824-1,1,formato_boleta,"Indica formato de boleta electronica  1 PDF TAMAÑO CARTA 2 PDF TERMICA 3 COMANDOS",2,1,BOLETA
+340,76175824-1,1,imprimeremoto,"activa para imprimir desde la web",,0,SISTEMA
+383,7617582-4,1,FECHARESOLUCION,,2014-08-22,0,texto
+382,7617582-4,1,resolucion,,80,0,texto
+381,7617582-4,1,FECHARESCERTIFICACION,,2015-06-20,0,texto
+380,7617582-4,1,correo_desde_correo,,sii@facturemas.cl,0,texto
+379,7617582-4,1,TELEFONOS,,+56993590764,0,texto
+378,7617582-4,1,COMUNAORIGEN,,HUECHURABA,0,texto
+377,7617582-4,1,CIUDADORIGEN,,SANTIAGO,0,texto
+376,7617582-4,1,DIRECCION,,"ANTUHUENU 7277",0,texto
+375,7617582-4,1,GIROEMISOR,,"ASESORIAS INFORMATICAS Y SERVICIOS INTEGRALES DE INFORMATICA",0,texto
+374,7617582-4,1,RAZONSOCIAL,,"ASESORIAS INFORMATICAS OSCAR PIZARRO CRUZ E.I.R.L.",0,texto
+373,7617582-4,1,RUT_PDF,,7617582-4,0,texto
+357,9123910-8,1,RUT_PDF,,9123910-8,0,texto
+358,9123910-8,1,RAZONSOCIAL,,"OSCAR PIZARRO CRUZ",0,texto
+359,9123910-8,1,GIROEMISOR,,"DESARROLLO INFORMATICO",0,texto
+360,9123910-8,1,DIRECCION,,"Antuhuenu 7277",0,texto
+361,9123910-8,1,CIUDADORIGEN,,SANTIAGO,0,texto
+362,9123910-8,1,COMUNAORIGEN,,HUECHURABA,0,texto
+363,9123910-8,1,TELEFONOS,,+56993590764,0,texto
+364,9123910-8,1,correo_desde_correo,,oscarpizarrocruz@gmail.com,0,texto
+365,9123910-8,1,FECHARESCERTIFICACION,,2025-03-06,0,texto
+366,9123910-8,1,resolucion,,80,0,texto
+367,9123910-8,1,FECHARESOLUCION,,2025-03-06,0,texto
+368,9123910-8,1,NOMBRE_SUCSII,,"S.I.I SANTIAGO",0,texto
+369,9123910-8,1,certificado,,opc.pfx,0,texto
+370,9123910-8,1,certificadolla,,5252,0,texto
+371,9123910-8,1,ACTIVIDADECO,,123456,0,texto
+372,9123910-8,1,RUTENVIA,,9123910-8,0,texto
+384,7617582-4,1,NOMBRE_SUCSII,,"S.I.I. - SANTIAGO NORTE",0,texto
+385,7617582-4,1,certificado,,OPizarro2022.pfx,0,texto
+386,7617582-4,1,certificadolla,,mp52523232,0,texto
+387,7617582-4,1,ACTIVIDADECO,,726000,0,texto
+388,7617582-4,1,RUTENVIA,,9123910-8,0,texto
+389,77948610-9,1,RUT_PDF,,77948610-9,1,texto
+390,77948610-9,1,RAZONSOCIAL,,"IMPORTADORA Y EXPORTADORA HASTOR LIMITADA",0,texto
+391,77948610-9,1,GIROEMISOR,,"FERRETERIA VENTA ARTICULOS DE FERRETERIA",0,texto
+392,77948610-9,1,DIRECCION,,"SAZIE 2896 -2",0,texto
+393,77948610-9,1,CIUDADORIGEN,,SANTIAGO,0,texto
+394,77948610-9,1,COMUNAORIGEN,,SANTIAGO,0,texto
+395,77948610-9,1,TELEFONOS,,+56956950990,0,texto
+396,77948610-9,1,correo_desde_correo,,siihastor@gmail.com,0,texto
+397,77948610-9,1,FECHARESCERTIFICACION,,2015-07-02,0,texto
+398,77948610-9,1,resolucion,,0,0,texto
+399,77948610-9,1,FECHARESOLUCION,,2015-07-02,0,texto
+400,77948610-9,1,NOMBRE_SUCSII,,"S.I.I. - SANTIAGO CENTRO",0,texto
+401,77948610-9,1,certificado,,108181710.pfx,0,texto
+402,77948610-9,1,certificadolla,,Mp52523232,0,texto
+403,77948610-9,1,ACTIVIDADECO,,523410,0,texto
+404,77948610-9,1,RUTENVIA,,10818171,0,texto
+405,77948610-9,1,DVRUTENVIA,,0,0,texto
+406,77948610-9,1,SUCURSALSII,,118,0,texto
+407,77948610-9,1,DVRUT,,9,0,texto
+408,77948610-9,1,AMBIENTE,,1,1,texto
+409,77948610-9,1,servidor_desa,,maullin,0,texto
+410,77948610-9,1,servidor_prod,,palena,0,texto
+411,77948610-9,1,rut_receptor,,60803000-K,0,texto
+412,77948610-9,1,reinicia,,27;64;,0,texto
+413,77948610-9,1,salta1linea,,10;,0,texto
+414,77948610-9,1,negrita,,27;69;1;,0,texto
+415,77948610-9,1,izquierda,,27;97;0;,0,texto
+416,77948610-9,1,centro,,27;97;1;,0,texto
+417,77948610-9,1,derecha,,27;97;2;,0,texto
+418,77948610-9,1,saltanlineas,,27;100;3;,0,texto
+419,77948610-9,1,codigo1,,27;97;1;,0,texto
+420,77948610-9,1,codigo2,,29;107;2;,0,texto
+421,77948610-9,1,codigo3,,0;,0,texto
+422,77948610-9,1,corteparcial,,29;86;49;,0,texto
+423,77948610-9,1,apaganegrita,,27;69;0;,0,texto
+424,77948610-9,1,altocodigobarras,,29;104;70;,0,texto
+425,77948610-9,1,tamanoletra,,29;33;0;,0,texto
+426,77948610-9,1,cbarracolumnas,,3,0,texto
+427,77948610-9,1,cbarracoancho,,65,0,texto
+428,77948610-9,1,cbarracoalto,,52,0,texto
+429,77948610-9,1,cbarrafilas,,5,0,texto
+430,77948610-9,1,cbarratamtextoprecio,,26,0,texto
+431,77948610-9,1,cbarrafilapreciodetalle,,35,0,texto
+432,77948610-9,1,cbarrafilaprecio,,4,0,texto
+433,77948610-9,1,cbarrafiladesc,,7,0,texto
+434,77948610-9,1,cbarrafilacodbarra,,11,0,texto
+435,77948610-9,1,cbarrafilapreciomayor,,26,0,texto
+436,77948610-9,1,cbarraaltocodigo,,6,0,texto
+437,77948610-9,1,cbarraanchocodigo,,0.4,0,texto
+438,77948610-9,1,nomempresa,,"IMPORTADORA Y EXPORTADORA HASTOR LIMITADA",0,texto
+439,77948610-9,1,RUT,"rut empresa",77948610,1,texto
+440,77948610-9,1,WEB,,www.FactureMas.cl,0,texto
+450,77776347-4,1,anchocodigobarras,,0.4,0,texto
+441,77948610-9,1,NUMERO_DECIMALES_PDF,,2,0,texto
+442,77948610-9,1,pdf417_ancho,,12,0,texto
+443,77948610-9,1,pdf417_alto,,2,0,texto
+444,77948610-9,1,casamatriz_termica,,"C.MATRIZ :",0,texto
+445,77948610-9,1,anchocodigobarras,,0.4,0,texto
+446,77948610-9,1,RAZONS_PDF,,"IMPORTADORA Y EXPORTADORA HASTOR LIMITADA",1,texto
+447,77948610-9,1,RAZONS_PDF2,,,0,texto
+448,77948610-9,1,GIROE_PDF,,"FERRETERIA VENTA ARTICULOS DE FERRETERIA",1,texto
+449,77948610-9,1,GIROE_PDF2,,,0,texto
+603,77614859-8,1,RUT_PDF,,77614859-8,0,texto
+451,77948610-9,1,tamano_letra_razons,,12,0,texto
+452,77948610-9,1,letra_factura_elec,,9,0,texto
+453,77948610-9,1,posicion_logo_x,,27,0,texto
+454,77948610-9,1,posicion_logo_y,,14,0,texto
+455,77948610-9,1,nombre_logo,,9,0,texto
+456,77948610-9,1,link_logo,,"	www.facturemas.cl",0,texto
+457,77948610-9,1,habilita_logo_factura,,0,0,texto
+458,77948610-9,1,columna_x_datosfactura,,30,0,texto
+459,77948610-9,1,fila_y_datosfactura,,20,0,texto
+460,77948610-9,1,casamatriz,,"CENTRAL :",0,texto
+461,76968661-4,1,RUT_PDF,,76968661-4,0,texto
+462,76968661-4,1,RAZONSOCIAL,,"FERRETERIA AKILDA TEMUCO LIMITADA",0,texto
+463,76968661-4,1,GIROEMISOR,,"VENTA AL POR MENOR DE ARTICULOS  DE FERRETERIA Y MATERIALES DE CONSTRUCCION",0,texto
+464,76968661-4,1,DIRECCION,,"RODRIGUEZ 1301 LOCAL 4",0,texto
+465,76968661-4,1,CIUDADORIGEN,,TEMUCO,0,texto
+466,76968661-4,1,COMUNAORIGEN,,TEMUCO,0,texto
+467,76968661-4,1,TELEFONOS,,+56965818669,0,texto
+468,76968661-4,1,correo_desde_correo,,akildatemucosii@gmail.com,0,texto
+469,76968661-4,1,FECHARESCERTIFICACION,,2019-04-15,0,texto
+470,76968661-4,1,resolucion,,80,0,texto
+471,76968661-4,1,FECHARESOLUCION,,2014-08-22,0,texto
+472,76968661-4,1,NOMBRE_SUCSII,,"S.I.I. - TEMUCO",0,texto
+473,76968661-4,1,certificado,,Akilda2023.pfx,0,texto
+474,76968661-4,1,certificadolla,,mp52523232,0,texto
+475,76968661-4,1,ACTIVIDADECO,,475201,0,texto
+476,76968661-4,1,RUTENVIA,,24489422,0,texto
+477,76968661-4,1,DVRUTENVIA,,4,0,texto
+478,76968661-4,1,WEB,,www.FactureMas.cl,0,texto
+479,76968661-4,1,SUCURSALSII,,108,0,texto
+480,76968661-4,1,AMBIENTE,"Ambiente de pruebas : 1 Ambiente de Produccion : 0",0,0,texto
+481,76968661-4,1,servidor_desa,,maullin,0,texto
+482,76968661-4,1,servidor_prod,,palena,0,texto
+483,76968661-4,1,rut_receptor,,60803000-K,0,texto
+484,76968661-4,1,reinicia,,27;64;,0,texto
+485,76968661-4,1,salta1linea,,10;,0,texto
+486,76968661-4,1,negrita,,27;69;1;,0,texto
+487,76968661-4,1,izquierda,,27;97;0;,0,texto
+488,76968661-4,1,centro,,27;97;1;,0,texto
+489,76968661-4,1,derecha,,27;97;2;,0,texto
+490,76968661-4,1,saltanlineas,,27;100;3;,0,texto
+491,76968661-4,1,codigo1,,27;97;1;,0,texto
+492,76968661-4,1,codigo2,,29;107;2;,0,texto
+493,76968661-4,1,codigo3,,0;,0,texto
+494,76968661-4,1,corteparcial,,29;86;49;,0,texto
+495,76968661-4,1,apaganegrita,,27;69;0;,0,texto
+496,76968661-4,1,altocodigobarras,,29;104;70;,0,texto
+497,76968661-4,1,tamanoletra,,29;33;0;,0,texto
+498,76968661-4,1,cbarracolumnas,,3,0,texto
+499,76968661-4,1,cbarracoancho,,65,0,texto
+500,76968661-4,1,cbarracoalto,,52,0,texto
+501,76968661-4,1,cbarrafilas,,5,0,texto
+502,76968661-4,1,cbarratamtextoprecio,,26,0,texto
+503,76968661-4,1,cbarrafilapreciodetalle,,35,0,texto
+504,76968661-4,1,cbarrafilaprecio,,4,0,texto
+505,76968661-4,1,cbarrafiladesc,,7,0,texto
+506,76968661-4,1,cbarrafilacodbarra,,11,0,texto
+507,76968661-4,1,cbarrafilapreciomayor,,26,0,texto
+508,76968661-4,1,cbarraaltocodigo,,6,0,texto
+509,76968661-4,1,cbarraanchocodigo,,0.4,0,texto
+510,76968661-4,1,NUMERO_DECIMALES_PDF,,2,0,texto
+511,76968661-4,1,pdf417_ancho,,12,0,texto
+512,76968661-4,1,pdf417_alto,,2,0,texto
+513,76968661-4,1,casamatriz_termica,,"C.MATRIZ :",0,texto
+514,76968661-4,1,tamano_letra_razons,,12,0,texto
+515,76968661-4,1,letra_factura_elec,,9,0,texto
+516,76968661-4,1,posicion_logo_x,,27,1,texto
+517,76968661-4,1,posicion_logo_y,,14,1,texto
+518,76968661-4,1,nombre_logo,,Akilda.jpg,0,texto
+519,76968661-4,1,link_logo,,"	www.facturemas.cl",1,texto
+520,76968661-4,1,habilita_logo_factura,,0,0,texto
+521,76968661-4,1,columna_x_datosfactura,,30,0,texto
+522,76968661-4,1,fila_y_datosfactura,,20,0,texto
+523,76968661-4,1,casamatriz,,"CENTRAL :",0,texto
+524,76968661-4,1,anchocodigobarras,,0.4,0,texto
+525,76968661-4,1,nomempresa,,"FERRETERIA AKILDA TEMUCO LIMITADA",0,texto
+526,76968661-4,1,RUT,,76968661,0,texto
+527,76968661-4,1,DVRUT,,4,0,texto
+528,76968661-4,1,RAZONS_PDF,,"FERRETERIA AKILDA TEMUCO LIMITADA",0,texto
+529,76968661-4,1,RAZONS_PDF2,,,0,texto
+530,76968661-4,1,GIROE_PDF,,"VENTA AL POR MENOR DE ARTICULOS  DE FERRETERIA ",0,texto
+531,76968661-4,1,GIROE_PDF2,,"Y MATERIALES DE CONSTRUCCION",0,texto
+532,77202797-4,1,RUT_PDF,,77202797-4,0,texto
+533,77202797-4,1,RAZONSOCIAL,,"TECNOBRAND SPA",0,texto
+534,77202797-4,1,GIROEMISOR,,"VENTA AL POR MAYOR DE EQUIPO, PARTES Y PIEZAS ELECTRONICOS Y DE TELECO",0,texto
+535,77202797-4,1,DIRECCION,,"ANTONIO VARAS 303 OF 402 4P",0,texto
+536,77202797-4,1,CIUDADORIGEN,,SANTIAGO,0,texto
+537,77202797-4,1,COMUNAORIGEN,,PROVIDENCIA,0,texto
+538,77202797-4,1,TELEFONOS,,+56978602814,0,texto
+539,77202797-4,1,correo_desde_correo,,javier.mancilla.b@gmail.com,0,texto
+540,77202797-4,1,FECHARESCERTIFICACION,,2020-08-18,0,texto
+541,77202797-4,1,resolucion,,0,0,texto
+542,77202797-4,1,FECHARESOLUCION,,2020-08-18,0,texto
+543,77202797-4,1,NOMBRE_SUCSII,,"S.I.I PROVIDENCIA",0,texto
+544,77202797-4,1,certificado,,JavierMancilla.pfx,0,texto
+545,77202797-4,1,certificadolla,,Jita0204,0,texto
+546,77202797-4,1,ACTIVIDADECO,,465200,0,texto
+547,77202797-4,1,RUTENVIA,,10684421,0,texto
+548,77202797-4,1,DVRUTENVIA,,6,0,texto
+549,77202797-4,1,WEB,,www.TecnoBrand.cl,0,texto
+550,77202797-4,1,SUCURSALSII,,118,0,texto
+551,77202797-4,1,AMBIENTE,,1,0,texto
+552,77202797-4,1,servidor_desa,,maullin,0,texto
+553,77202797-4,1,servidor_prod,,palena,0,texto
+554,77202797-4,1,rut_receptor,,60803000-K,0,texto
+555,77202797-4,1,reinicia,,27;64;,0,texto
+556,77202797-4,1,salta1linea,,10;,0,texto
+557,77202797-4,1,negrita,,27;69;1;,0,texto
+558,77202797-4,1,izquierda,,27;97;0;,0,texto
+559,77202797-4,1,centro,,27;97;1;,0,texto
+560,77202797-4,1,derecha,,27;97;2;,0,texto
+561,77202797-4,1,saltanlineas,,27;100;3;,0,texto
+562,77202797-4,1,codigo1,,27;97;1;,0,texto
+563,77202797-4,1,codigo2,,29;107;2;,0,texto
+564,77202797-4,1,codigo3,,0;,0,texto
+565,77202797-4,1,corteparcial,,29;86;49;,0,texto
+566,77202797-4,1,apaganegrita,,27;69;0;,0,texto
+567,77202797-4,1,altocodigobarras,,29;104;70;,0,texto
+568,77202797-4,1,tamanoletra,,29;33;0;,0,texto
+569,77202797-4,1,cbarracolumnas,,3,0,texto
+570,77202797-4,1,cbarracoancho,,65,0,texto
+571,77202797-4,1,cbarracoalto,,52,0,texto
+572,77202797-4,1,cbarrafilas,,5,0,texto
+573,77202797-4,1,cbarratamtextoprecio,,26,0,texto
+574,77202797-4,1,cbarrafilapreciodetalle,,35,0,texto
+575,77202797-4,1,cbarrafilaprecio,,4,0,texto
+576,77202797-4,1,cbarrafiladesc,,7,0,texto
+577,77202797-4,1,cbarrafilacodbarra,,11,0,texto
+578,77202797-4,1,cbarrafilapreciomayor,,26,0,texto
+579,77202797-4,1,cbarraaltocodigo,,6,0,texto
+580,77202797-4,1,cbarraanchocodigo,,0.4,0,texto
+581,77202797-4,1,NUMERO_DECIMALES_PDF,,2,0,texto
+582,77202797-4,1,pdf417_ancho,,12,0,texto
+583,77202797-4,1,pdf417_alto,,2,0,texto
+584,77202797-4,1,casamatriz_termica,,"C.MATRIZ :",0,texto
+585,77202797-4,1,tamano_letra_razons,,17,0,texto
+586,77202797-4,1,letra_factura_elec,,9,0,texto
+587,77202797-4,1,posicion_logo_x,,27,0,texto
+588,77202797-4,1,posicion_logo_y,,14,0,texto
+589,77202797-4,1,nombre_logo,,9,0,texto
+590,77202797-4,1,link_logo,,"	www.facturemas.cl",0,texto
+591,77202797-4,1,habilita_logo_factura,,0,0,texto
+592,77202797-4,1,columna_x_datosfactura,,30,0,texto
+593,77202797-4,1,fila_y_datosfactura,,20,0,texto
+594,77202797-4,1,casamatriz,,"CENTRAL :",0,texto
+595,77202797-4,1,anchocodigobarras,,0.4,0,texto
+596,77202797-4,1,nomempresa,,"TECNOBRAND SPA",0,texto
+597,77202797-4,1,RUT,,77202797,0,texto
+598,77202797-4,1,DVRUT,,4,0,texto
+599,77202797-4,1,RAZONS_PDF,,"TECNOBRAND SPA",0,texto
+600,77202797-4,1,RAZONS_PDF2,,,0,texto
+601,77202797-4,1,GIROE_PDF,,"VENTA AL POR MAYOR DE EQUIPO",0,texto
+602,77202797-4,1,GIROE_PDF2,,"PARTES Y PIEZAS ELECTRONICOS Y DE TELECO",0,texto
+604,77614859-8,1,RAZONSOCIAL,,"FERRETERIA MONTES SPA",0,texto
+605,77614859-8,1,GIROEMISOR,,"COMERCIALIZACION ARTICULOS DE FERRETERIA",0,texto
+606,77614859-8,1,DIRECCION,,"CHISCAIHUE LOTE 8 C, RIO BUENO",0,texto
+607,77614859-8,1,CIUDADORIGEN,,OSORNO,0,texto
+608,77614859-8,1,COMUNAORIGEN,,OSORNO,0,texto
+609,77614859-8,1,TELEFONOS,,+56954103191,0,texto
+610,77614859-8,1,correo_desde_correo,,ferreteriamontes4@gmail.com,0,texto
+611,77614859-8,1,FECHARESCERTIFICACION,,2022-10-10,0,texto
+612,77614859-8,1,resolucion,,0,0,texto
+613,77614859-8,1,FECHARESOLUCION,,2022-10-10,0,texto
+614,77614859-8,1,NOMBRE_SUCSII,,"S.I.I. - OSORNO",0,texto
+615,77614859-8,1,certificado,,Fernando_2023.pfx,0,texto
+616,77614859-8,1,certificadolla,,FMR09mm57,0,texto
+617,77614859-8,1,ACTIVIDADECO,,475201,0,texto
+618,77614859-8,1,RUTENVIA,,7533795,0,texto
+619,77614859-8,1,DVRUTENVIA,,7,0,texto
+620,77614859-8,1,WEB,,www.ferreteriamontes.cl,0,texto
+621,77614859-8,1,SUCURSALSII,,108,0,texto
+622,77614859-8,1,AMBIENTE,,1,0,texto
+623,77614859-8,1,servidor_desa,,maullin,0,texto
+624,77614859-8,1,servidor_prod,,palena,0,texto
+625,77614859-8,1,rut_receptor,,60803000-K,0,texto
+626,77614859-8,1,reinicia,,27;64;,0,texto
+627,77614859-8,1,salta1linea,,10;,0,texto
+628,77614859-8,1,negrita,,27;69;1;,0,texto
+629,77614859-8,1,izquierda,,27;97;0;,0,texto
+630,77614859-8,1,centro,,27;97;1;,0,texto
+631,77614859-8,1,derecha,,27;97;2;,0,texto
+632,77614859-8,1,saltanlineas,,27;100;3;,0,texto
+633,77614859-8,1,codigo1,,27;97;1;,0,texto
+634,77614859-8,1,codigo2,,29;107;2;,0,texto
+635,77614859-8,1,codigo3,,0;,0,texto
+636,77614859-8,1,corteparcial,,29;86;49;,0,texto
+637,77614859-8,1,apaganegrita,,27;69;0;,0,texto
+638,77614859-8,1,altocodigobarras,,29;104;70;,0,texto
+639,77614859-8,1,tamanoletra,,29;33;0;,0,texto
+640,77614859-8,1,cbarracolumnas,,3,0,texto
+641,77614859-8,1,cbarracoancho,,65,0,texto
+642,77614859-8,1,cbarracoalto,,52,0,texto
+643,77614859-8,1,cbarrafilas,,5,0,texto
+644,77614859-8,1,cbarratamtextoprecio,,26,0,texto
+645,77614859-8,1,cbarrafilapreciodetalle,,35,0,texto
+646,77614859-8,1,cbarrafilaprecio,,4,0,texto
+647,77614859-8,1,cbarrafiladesc,,7,0,texto
+648,77614859-8,1,cbarrafilacodbarra,,11,0,texto
+649,77614859-8,1,cbarrafilapreciomayor,,26,0,texto
+650,77614859-8,1,cbarraaltocodigo,,6,0,texto
+651,77614859-8,1,cbarraanchocodigo,,0.4,0,texto
+652,77614859-8,1,NUMERO_DECIMALES_PDF,,2,0,texto
+653,77614859-8,1,pdf417_ancho,,12,0,texto
+654,77614859-8,1,pdf417_alto,,2,0,texto
+655,77614859-8,1,casamatriz_termica,,"C.MATRIZ :",0,texto
+656,77614859-8,1,tamano_letra_razons,,12,0,texto
+657,77614859-8,1,letra_factura_elec,,9,0,texto
+658,77614859-8,1,posicion_logo_x,,27,0,texto
+659,77614859-8,1,posicion_logo_y,,14,0,texto
+660,77614859-8,1,nombre_logo,,9,0,texto
+661,77614859-8,1,link_logo,,"	www.facturemas.cl",0,texto
+662,77614859-8,1,habilita_logo_factura,,0,0,texto
+663,77614859-8,1,columna_x_datosfactura,,30,0,texto
+664,77614859-8,1,fila_y_datosfactura,,20,0,texto
+665,77614859-8,1,casamatriz,,"CENTRAL :",0,texto
+666,77614859-8,1,anchocodigobarras,,0.4,0,texto
+667,77614859-8,1,nomempresa,,"FERRETERIA MONTES SPA",0,texto
+668,77614859-8,1,RUT,,77614859,0,texto
+669,77614859-8,1,DVRUT,,8,0,texto
+670,77614859-8,1,RAZONS_PDF,,"FERRETERIA MONTES SPA",0,texto
+671,77614859-8,1,RAZONS_PDF2,,,0,texto
+672,77614859-8,1,GIROE_PDF,,"COMERCIALIZACION ARTICULOS DE FERRETERIA",0,texto
+673,77614859-8,1,GIROE_PDF2,,,0,texto
+674,76411911-8,1,RUT_PDF,,76411911-8,1,texto
+675,76411911-8,1,RAZONSOCIAL,,"IMPORTADORA GLOBAL CENTER LIMITADA",1,texto
+676,76411911-8,1,GIROEMISOR,,"VENTA POR MAYOR Y MENOR, IMPORTACION Y EXPORTACION",1,texto
+677,76411911-8,1,DIRECCION,,"UNION LATINOAMERICANA 83",1,texto
+678,76411911-8,1,CIUDADORIGEN,,SANTIAGO,1,texto
+679,76411911-8,1,COMUNAORIGEN,,SANTIAGO,1,texto
+680,76411911-8,1,TELEFONOS,,"2 2689 1368",1,texto
+681,76411911-8,1,correo_desde_correo,,sii.qiudilai@gmail.com,1,texto
+682,76411911-8,1,FECHARESCERTIFICACION,,2016-06-27,1,texto
+683,76411911-8,1,resolucion,,0,1,texto
+684,76411911-8,1,FECHARESOLUCION,,2016-06-27,1,texto
+685,76411911-8,1,NOMBRE_SUCSII,,"S.I.I SANTIAGO",1,texto
+686,76411911-8,1,certificado,,QiudiLai_2023.pfx,1,texto
+687,76411911-8,1,certificadolla,,Mp52523232,1,texto
+688,76411911-8,1,ACTIVIDADECO,,514320,1,texto
+689,76411911-8,1,RUTENVIA,,14633911,1,texto
+690,76411911-8,1,DVRUTENVIA,,5,1,texto
+691,76411911-8,1,WEB,,www.GlobalCenter.cl,1,texto
+692,76411911-8,1,SUCURSALSII,,118,1,texto
+693,76411911-8,1,AMBIENTE,,1,1,texto
+694,76411911-8,1,servidor_desa,,maullin,1,texto
+695,76411911-8,1,servidor_prod,,palena,1,texto
+696,76411911-8,1,rut_receptor,,60803000-K,1,texto
+697,76411911-8,1,reinicia,,27;64;,1,texto
+698,76411911-8,1,salta1linea,,10;,1,texto
+699,76411911-8,1,negrita,,27;69;1;,1,texto
+700,76411911-8,1,izquierda,,27;97;0;,1,texto
+701,76411911-8,1,centro,,27;97;1;,1,texto
+702,76411911-8,1,derecha,,27;97;2;,1,texto
+703,76411911-8,1,saltanlineas,,27;100;3;,1,texto
+704,76411911-8,1,codigo1,,27;97;1;,1,texto
+705,76411911-8,1,codigo2,,29;107;2;,1,texto
+706,76411911-8,1,codigo3,,0;,1,texto
+707,76411911-8,1,corteparcial,,29;86;49;,1,texto
+708,76411911-8,1,apaganegrita,,27;69;0;,1,texto
+709,76411911-8,1,altocodigobarras,,29;104;70;,1,texto
+710,76411911-8,1,tamanoletra,,29;33;0;,1,texto
+711,76411911-8,1,cbarracolumnas,,3,1,texto
+712,76411911-8,1,cbarracoancho,,65,1,texto
+713,76411911-8,1,cbarracoalto,,52,1,texto
+714,76411911-8,1,cbarrafilas,,5,1,texto
+715,76411911-8,1,cbarratamtextoprecio,,26,1,texto
+716,76411911-8,1,cbarrafilapreciodetalle,,35,1,texto
+717,76411911-8,1,cbarrafilaprecio,,4,1,texto
+718,76411911-8,1,cbarrafiladesc,,7,1,texto
+719,76411911-8,1,cbarrafilacodbarra,,11,1,texto
+720,76411911-8,1,cbarrafilapreciomayor,,26,1,texto
+721,76411911-8,1,cbarraaltocodigo,,6,1,texto
+722,76411911-8,1,cbarraanchocodigo,,0.4,1,texto
+723,76411911-8,1,NUMERO_DECIMALES_PDF,,2,1,texto
+724,76411911-8,1,pdf417_ancho,,12,1,texto
+725,76411911-8,1,pdf417_alto,,2,1,texto
+726,76411911-8,1,casamatriz_termica,,"C.MATRIZ :",1,texto
+727,76411911-8,1,tamano_letra_razons,,12,1,texto
+728,76411911-8,1,letra_factura_elec,,9,1,texto
+729,76411911-8,1,posicion_logo_x,,27,1,texto
+730,76411911-8,1,posicion_logo_y,,14,1,texto
+731,76411911-8,1,nombre_logo,,9,1,texto
+732,76411911-8,1,link_logo,,"	www.facturemas.cl",1,texto
+733,76411911-8,1,habilita_logo_factura,,0,1,texto
+734,76411911-8,1,columna_x_datosfactura,,30,1,texto
+735,76411911-8,1,fila_y_datosfactura,,20,1,texto
+736,76411911-8,1,casamatriz,,"CENTRAL :",1,texto
+737,76411911-8,1,anchocodigobarras,,0.4,1,texto
+738,76411911-8,1,nomempresa,,2,1,texto
+739,76411911-8,1,RUT,,76411911,1,texto
+740,76411911-8,1,DVRUT,,8,1,texto
+741,76411911-8,1,RAZONS_PDF,,"IMPORTADORA GLOBAL CENTER LIMITADA",1,texto
+742,76411911-8,1,RAZONS_PDF2,,,1,texto
+743,76411911-8,1,GIROE_PDF,,"VENTA POR MAYOR Y MENOR, IMPORTACION Y EXPORTACION",1,texto
+744,76411911-8,1,GIROE_PDF2,,,1,texto
+745,76009522-2,1,RUT_PDF,,76009522-2,0,texto
+746,76009522-2,1,RAZONSOCIAL,,"IMPORTADORA VICTORIA LIMITADA",0,texto
+747,76009522-2,1,GIROEMISOR,,"VENTA AL POR MENOR DE ARTICULOS DE FERRETERIA Y MATERIALES DE CONSTRUC",0,texto
+748,76009522-2,1,DIRECCION,,"SALVADOR SAN FUENTES 2746",0,texto
+749,76009522-2,1,CIUDADORIGEN,,SANTIAGO,0,texto
+750,76009522-2,1,COMUNAORIGEN,,SANTIAGO,0,texto
+751,76009522-2,1,TELEFONOS,,+56982431117,0,texto
+752,76009522-2,1,correo_desde_correo,,ferreteria.victoria@gmail.com,0,texto
+753,76009522-2,1,FECHARESCERTIFICACION,,2016-08-06,0,texto
+754,76009522-2,1,resolucion,,80,0,texto
+755,76009522-2,1,FECHARESOLUCION,,2014-08-22,0,texto
+756,76009522-2,1,NOMBRE_SUCSII,,"SII - SANTIAGO CENTRO",0,texto
+757,76009522-2,1,certificado,,Victoria2023.pfx,0,texto
+758,76009522-2,1,certificadolla,,Mp52523232,0,texto
+759,76009522-2,1,ACTIVIDADECO,,475201,0,texto
+760,76009522-2,1,RUTENVIA,,14754535,0,texto
+761,76009522-2,1,DVRUTENVIA,,5,0,texto
+762,76009522-2,1,WEB,,www.victoria.cl,0,texto
+763,76009522-2,1,SUCURSALSII,,672,0,texto
+764,76009522-2,1,AMBIENTE,,0,0,texto
+765,76009522-2,1,servidor_desa,,maullin,0,texto
+766,76009522-2,1,servidor_prod,,palena,0,texto
+767,76009522-2,1,rut_receptor,,60803000-K,0,texto
+768,76009522-2,1,reinicia,,27;64;,0,texto
+769,76009522-2,1,salta1linea,,10;,0,texto
+770,76009522-2,1,negrita,,27;69;1;,0,texto
+771,76009522-2,1,izquierda,,27;97;0;,0,texto
+772,76009522-2,1,centro,,27;97;1;,0,texto
+773,76009522-2,1,derecha,,27;97;2;,0,texto
+774,76009522-2,1,saltanlineas,,27;100;3;,0,texto
+775,76009522-2,1,codigo1,,27;97;1;,0,texto
+776,76009522-2,1,codigo2,,29;107;2;,0,texto
+777,76009522-2,1,codigo3,,0;,0,texto
+778,76009522-2,1,corteparcial,,29;86;49;,0,texto
+779,76009522-2,1,apaganegrita,,27;69;0;,0,texto
+780,76009522-2,1,altocodigobarras,,29;104;70;,0,texto
+781,76009522-2,1,tamanoletra,,29;33;0;,0,texto
+782,76009522-2,1,cbarracolumnas,,3,0,texto
+783,76009522-2,1,cbarracoancho,,65,0,texto
+784,76009522-2,1,cbarracoalto,,52,0,texto
+785,76009522-2,1,cbarrafilas,,5,0,texto
+786,76009522-2,1,cbarratamtextoprecio,,26,0,texto
+787,76009522-2,1,cbarrafilapreciodetalle,,35,0,texto
+788,76009522-2,1,cbarrafilaprecio,,4,0,texto
+789,76009522-2,1,cbarrafiladesc,,7,0,texto
+790,76009522-2,1,cbarrafilacodbarra,,11,0,texto
+791,76009522-2,1,cbarrafilapreciomayor,,26,0,texto
+792,76009522-2,1,cbarraaltocodigo,,6,0,texto
+793,76009522-2,1,cbarraanchocodigo,,0.4,0,texto
+794,76009522-2,1,NUMERO_DECIMALES_PDF,,2,0,texto
+795,76009522-2,1,pdf417_ancho,,12,0,texto
+796,76009522-2,1,pdf417_alto,,2,0,texto
+797,76009522-2,1,casamatriz_termica,,"C.MATRIZ :",0,texto
+798,76009522-2,1,tamano_letra_razons,,14,0,texto
+799,76009522-2,1,letra_factura_elec,,9,0,texto
+800,76009522-2,1,posicion_logo_x,,27,0,texto
+801,76009522-2,1,posicion_logo_y,,14,0,texto
+802,76009522-2,1,nombre_logo,,9,0,texto
+803,76009522-2,1,link_logo,,"	www.facturemas.cl",0,texto
+804,76009522-2,1,habilita_logo_factura,,0,0,texto
+805,76009522-2,1,columna_x_datosfactura,,30,0,texto
+806,76009522-2,1,fila_y_datosfactura,,20,0,texto
+807,76009522-2,1,casamatriz,,"CENTRAL :",0,texto
+808,76009522-2,1,anchocodigobarras,,0.4,0,texto
+809,76009522-2,1,nomempresa,,"IMPORTADORA VICTORIA LIMITADA",0,texto
+810,76009522-2,1,RUT,,76009522,0,texto
+811,76009522-2,1,DVRUT,,2,0,texto
+812,76009522-2,1,RAZONS_PDF,,"IMPORTADORA VICTORIA LIMITADA",0,texto
+813,76009522-2,1,RAZONS_PDF2,,,0,texto
+814,76009522-2,1,GIROE_PDF,,"VENTA AL POR MENOR DE ARTICULOS DE",0,texto
+815,76009522-2,1,GIROE_PDF2,,"FERRETERIA Y MATERIALES DE CONSTRUCCION",0,texto
+816,77183633-K,1,RUT_PDF,,77183633-K,0,texto
+817,77183633-K,1,RAZONSOCIAL,,"FERRETERIA SAAVEDRA LEYVA SPA",0,texto
+818,77183633-K,1,GIROEMISOR,,"VENTA POR MAYOR MATERIALES DE CONSTRUCCION ARTICULOS DE FERRETERIA",0,texto
+819,77183633-K,1,DIRECCION,,"UNION AMERICANA 216",0,texto
+820,77183633-K,1,CIUDADORIGEN,,SANTIAGO,0,texto
+821,77183633-K,1,COMUNAORIGEN,,SANTIAGO,0,texto
+822,77183633-K,1,TELEFONOS,,+56950762278,0,texto
+823,77183633-K,1,correo_desde_correo,,ferreteria.saavedra.chile@gmail.com,0,texto
+824,77183633-K,1,FECHARESCERTIFICACION,,2023-01-31,0,texto
+825,77183633-K,1,resolucion,,0,0,texto
+826,77183633-K,1,FECHARESOLUCION,,2023-01-31,0,texto
+827,77183633-K,1,NOMBRE_SUCSII,,"S.I.I. - SANTIAGO",0,texto
+828,77183633-K,1,certificado,,Julio_2024.pfx,0,texto
+829,77183633-K,1,certificadolla,,Mp52523232,0,texto
+830,77183633-K,1,ACTIVIDADECO,,466302,0,texto
+831,77183633-K,1,RUTENVIA,,22594181,0,texto
+832,77183633-K,1,DVRUTENVIA,,5,0,texto
+833,77183633-K,1,WEB,,www.FerreteriaSaavedra.cl,0,texto
+834,77183633-K,1,SUCURSALSII,,667,0,texto
+835,77183633-K,1,AMBIENTE,,1,0,texto
+836,77183633-K,1,servidor_desa,,maullin,0,texto
+837,77183633-K,1,servidor_prod,,palena,0,texto
+838,77183633-K,1,rut_receptor,,60803000-K,0,texto
+839,77183633-K,1,reinicia,,27;64;,0,texto
+840,77183633-K,1,salta1linea,,10;,0,texto
+841,77183633-K,1,negrita,,27;69;1;,0,texto
+842,77183633-K,1,izquierda,,27;97;0;,0,texto
+843,77183633-K,1,centro,,27;97;1;,0,texto
+844,77183633-K,1,derecha,,27;97;2;,0,texto
+845,77183633-K,1,saltanlineas,,27;100;3;,0,texto
+846,77183633-K,1,codigo1,,27;97;1;,0,texto
+847,77183633-K,1,codigo2,,29;107;2;,0,texto
+848,77183633-K,1,codigo3,,0;,0,texto
+849,77183633-K,1,corteparcial,,29;86;49;,0,texto
+850,77183633-K,1,apaganegrita,,27;69;0;,0,texto
+851,77183633-K,1,altocodigobarras,,29;104;70;,0,texto
+852,77183633-K,1,tamanoletra,,29;33;0;,0,texto
+853,77183633-K,1,cbarracolumnas,,3,0,texto
+854,77183633-K,1,cbarracoancho,,65,0,texto
+855,77183633-K,1,cbarracoalto,,52,0,texto
+856,77183633-K,1,cbarrafilas,,5,0,texto
+857,77183633-K,1,cbarratamtextoprecio,,26,0,texto
+858,77183633-K,1,cbarrafilapreciodetalle,,35,0,texto
+859,77183633-K,1,cbarrafilaprecio,,4,0,texto
+860,77183633-K,1,cbarrafiladesc,,7,0,texto
+861,77183633-K,1,cbarrafilacodbarra,,11,0,texto
+862,77183633-K,1,cbarrafilapreciomayor,,26,0,texto
+863,77183633-K,1,cbarraaltocodigo,,6,0,texto
+864,77183633-K,1,cbarraanchocodigo,,0.4,0,texto
+865,77183633-K,1,NUMERO_DECIMALES_PDF,,2,0,texto
+866,77183633-K,1,pdf417_ancho,,12,0,texto
+867,77183633-K,1,pdf417_alto,,2,0,texto
+868,77183633-K,1,casamatriz_termica,,"C.MATRIZ :",0,texto
+869,77183633-K,1,tamano_letra_razons,,12,0,texto
+870,77183633-K,1,letra_factura_elec,,9,0,texto
+871,77183633-K,1,posicion_logo_x,,27,0,texto
+872,77183633-K,1,posicion_logo_y,,14,0,texto
+873,77183633-K,1,nombre_logo,,9,0,texto
+874,77183633-K,1,link_logo,,"	www.facturemas.cl",0,texto
+875,77183633-K,1,habilita_logo_factura,,0,0,texto
+876,77183633-K,1,columna_x_datosfactura,,30,0,texto
+877,77183633-K,1,fila_y_datosfactura,,20,0,texto
+878,77183633-K,1,casamatriz,,"CENTRAL :",0,texto
+879,77183633-K,1,anchocodigobarras,,0.4,0,texto
+880,77183633-K,1,nomempresa,,"FERRETERIA SAAVEDRA LEYVA SPA",0,texto
+881,77183633-K,1,RUT,,77183633,0,texto
+882,77183633-K,1,DVRUT,,K,0,texto
+883,77183633-K,1,RAZONS_PDF,,"FERRETERIA SAAVEDRA LEYVA SPA",0,texto
+884,77183633-K,1,RAZONS_PDF2,,,0,texto
+885,77183633-K,1,GIROE_PDF,,"VENTA POR MAYOR MATERIALES DE",0,texto
+886,77183633-K,1,GIROE_PDF2,,"CONSTRUCCION ARTICULOS DE FERRETERIA",0,texto
+1031,76411911-8,1,numeroticket,,2,1,texto
+1032,77196709-4,1,numeroticket,,2,0,texto
+887,77558105-0,1,RUT_PDF,,77558105-0,0,texto
+888,77558105-0,1,RAZONSOCIAL,,"IMPORTADORA UNION SPA",0,texto
+889,77558105-0,1,GIROEMISOR,,"VENTA AL POR MAYOR DE MATERIALES DE CONSTRUCCION, ARTICULOS DE FERRETE",0,texto
+890,77558105-0,1,DIRECCION,,"SALVADOR SANFUENTES 2690",0,texto
+891,77558105-0,1,CIUDADORIGEN,,SANTIAGO,0,texto
+892,77558105-0,1,COMUNAORIGEN,,SANTIAGO,0,texto
+893,77558105-0,1,TELEFONOS,,+56951278582,0,texto
+894,77558105-0,1,correo_desde_correo,,wen@unionspa.cl,0,texto
+895,77558105-0,1,FECHARESCERTIFICACION,,2022-05-01,0,texto
+896,77558105-0,1,resolucion,,80,0,texto
+897,77558105-0,1,FECHARESOLUCION,,2014-08-22,0,texto
+898,77558105-0,1,NOMBRE_SUCSII,,"S.I.I. - SANTIAGO CENTRO",0,texto
+899,77558105-0,1,certificado,,Wen2025.pfx,0,texto
+900,77558105-0,1,certificadolla,,Mp52523232,0,texto
+901,77558105-0,1,ACTIVIDADECO,,466302,0,texto
+902,77558105-0,1,RUTENVIA,,26261735,0,texto
+903,77558105-0,1,DVRUTENVIA,,1,0,texto
+904,77558105-0,1,WEB,,www.unionspa.cl,0,texto
+905,77558105-0,1,SUCURSALSII,,108,0,texto
+906,77558105-0,1,AMBIENTE,,0,1,texto
+907,77558105-0,1,servidor_desa,,maullin,0,texto
+908,77558105-0,1,servidor_prod,,palena,0,texto
+909,77558105-0,1,rut_receptor,,60803000-K,0,texto
+910,77558105-0,1,reinicia,,27;64;,0,texto
+911,77558105-0,1,salta1linea,,10;,0,texto
+912,77558105-0,1,negrita,,27;69;1;,0,texto
+913,77558105-0,1,izquierda,,27;97;0;,0,texto
+914,77558105-0,1,centro,,27;97;1;,0,texto
+915,77558105-0,1,derecha,,27;97;2;,0,texto
+916,77558105-0,1,saltanlineas,,27;100;3;,0,texto
+917,77558105-0,1,codigo1,,27;97;1;,0,texto
+918,77558105-0,1,codigo2,,29;107;2;,0,texto
+919,77558105-0,1,codigo3,,0;,0,texto
+920,77558105-0,1,corteparcial,,29;86;49;,0,texto
+921,77558105-0,1,apaganegrita,,27;69;0;,0,texto
+922,77558105-0,1,altocodigobarras,,29;104;70;,0,texto
+923,77558105-0,1,tamanoletra,,29;33;0;,0,texto
+924,77558105-0,1,cbarracolumnas,,3,0,texto
+925,77558105-0,1,cbarracoancho,,65,0,texto
+926,77558105-0,1,cbarracoalto,,52,0,texto
+927,77558105-0,1,cbarrafilas,,5,0,texto
+928,77558105-0,1,cbarratamtextoprecio,,26,0,texto
+929,77558105-0,1,cbarrafilapreciodetalle,,35,0,texto
+930,77558105-0,1,cbarrafilaprecio,,4,0,texto
+931,77558105-0,1,cbarrafiladesc,,7,0,texto
+932,77558105-0,1,cbarrafilacodbarra,,11,0,texto
+933,77558105-0,1,cbarrafilapreciomayor,,26,0,texto
+934,77558105-0,1,cbarraaltocodigo,,6,0,texto
+935,77558105-0,1,cbarraanchocodigo,,0.4,0,texto
+936,77558105-0,1,NUMERO_DECIMALES_PDF,,2,0,texto
+937,77558105-0,1,pdf417_ancho,,12,0,texto
+938,77558105-0,1,pdf417_alto,,2,0,texto
+939,77558105-0,1,casamatriz_termica,,"C.MATRIZ :",0,texto
+940,77558105-0,1,tamano_letra_razons,,12,0,texto
+941,77558105-0,1,letra_factura_elec,,9,0,texto
+942,77558105-0,1,posicion_logo_x,,27,0,texto
+943,77558105-0,1,posicion_logo_y,,14,0,texto
+944,77558105-0,1,nombre_logo,,9,0,texto
+945,77558105-0,1,link_logo,,"	www.facturemas.cl",0,texto
+946,77558105-0,1,habilita_logo_factura,,0,0,texto
+947,77558105-0,1,columna_x_datosfactura,,30,0,texto
+948,77558105-0,1,fila_y_datosfactura,,20,0,texto
+949,77558105-0,1,casamatriz,,"CENTRAL :",0,texto
+950,77558105-0,1,anchocodigobarras,,0.4,0,texto
+951,77558105-0,1,nomempresa,,"IMPORTADORA UNION SPA",0,texto
+952,77558105-0,1,RUT,,77558105,0,texto
+953,77558105-0,1,DVRUT,,0,0,texto
+954,77558105-0,1,RAZONS_PDF,,"IMPORTADORA UNION SPA",0,texto
+955,77558105-0,1,RAZONS_PDF2,,,0,texto
+956,77558105-0,1,GIROE_PDF,,"VENTA AL POR MAYOR DE MATERIALES",0,texto
+957,77558105-0,1,GIROE_PDF2,,"DE CONSTRUCCION, ARTICULOS DE FERRETERIA",0,texto
+958,77196709-4,1,RUT_PDF,,77196709-4,0,texto
+959,77196709-4,1,RAZONSOCIAL,,"FERRETERIA Y TRANSPORTES ZEPEDA SPA",0,texto
+960,77196709-4,1,GIROEMISOR,,"VENTA DE ARTICULOS DE FERRETERIAY MATERIALES DE CONSTRUCCION",0,texto
+961,77196709-4,1,DIRECCION,,"CALLE COMERCIO 576",0,texto
+962,77196709-4,1,CIUDADORIGEN,,COQUIMBO,0,texto
+963,77196709-4,1,COMUNAORIGEN,,COMBARBALA,0,texto
+964,77196709-4,1,TELEFONOS,,+56999382590,0,texto
+965,77196709-4,1,correo_desde_correo,,transporteszepedachile@gmail.com,0,texto
+966,77196709-4,1,FECHARESCERTIFICACION,,2023-06-03,0,texto
+967,77196709-4,1,resolucion,,0,0,texto
+968,77196709-4,1,FECHARESOLUCION,,2023-06-03,0,texto
+969,77196709-4,1,NOMBRE_SUCSII,,"S.I.I. - COMBARBALA",0,texto
+970,77196709-4,1,certificado,,Luis2024Junio.pfx,0,texto
+971,77196709-4,1,certificadolla,,Mp52523232,0,texto
+972,77196709-4,1,ACTIVIDADECO,,475201,0,texto
+973,77196709-4,1,RUTENVIA,,13536740,0,texto
+974,77196709-4,1,DVRUTENVIA,,0,0,texto
+975,77196709-4,1,WEB,,www.transporteszepeda.cl,0,texto
+976,77196709-4,1,SUCURSALSII,,667,0,texto
+977,77196709-4,1,AMBIENTE,,1,0,texto
+978,77196709-4,1,servidor_desa,,maullin,0,texto
+979,77196709-4,1,servidor_prod,,palena,0,texto
+980,77196709-4,1,rut_receptor,,60803000-K,0,texto
+981,77196709-4,1,reinicia,,27;64;,0,texto
+982,77196709-4,1,salta1linea,,10;,0,texto
+983,77196709-4,1,negrita,,27;69;1;,0,texto
+984,77196709-4,1,izquierda,,27;97;0;,0,texto
+985,77196709-4,1,centro,,27;97;1;,0,texto
+986,77196709-4,1,derecha,,27;97;2;,0,texto
+987,77196709-4,1,saltanlineas,,27;100;3;,0,texto
+988,77196709-4,1,codigo1,,27;97;1;,0,texto
+989,77196709-4,1,codigo2,,29;107;2;,0,texto
+990,77196709-4,1,codigo3,,0;,0,texto
+991,77196709-4,1,corteparcial,,29;86;49;,0,texto
+992,77196709-4,1,apaganegrita,,27;69;0;,0,texto
+993,77196709-4,1,altocodigobarras,,29;104;70;,0,texto
+994,77196709-4,1,tamanoletra,,29;33;0;,0,texto
+995,77196709-4,1,cbarracolumnas,,3,0,texto
+996,77196709-4,1,cbarracoancho,,65,0,texto
+997,77196709-4,1,cbarracoalto,,52,0,texto
+998,77196709-4,1,cbarrafilas,,5,0,texto
+999,77196709-4,1,cbarratamtextoprecio,,26,0,texto
+1000,77196709-4,1,cbarrafilapreciodetalle,,35,0,texto
+1001,77196709-4,1,cbarrafilaprecio,,4,0,texto
+1002,77196709-4,1,cbarrafiladesc,,7,0,texto
+1003,77196709-4,1,cbarrafilacodbarra,,11,0,texto
+1004,77196709-4,1,cbarrafilapreciomayor,,26,0,texto
+1005,77196709-4,1,cbarraaltocodigo,,6,0,texto
+1006,77196709-4,1,cbarraanchocodigo,,0.4,0,texto
+1007,77196709-4,1,NUMERO_DECIMALES_PDF,,2,0,texto
+1008,77196709-4,1,pdf417_ancho,,12,0,texto
+1009,77196709-4,1,pdf417_alto,,2,0,texto
+1010,77196709-4,1,casamatriz_termica,,"C.MATRIZ :",0,texto
+1011,77196709-4,1,tamano_letra_razons,,12,0,texto
+1012,77196709-4,1,letra_factura_elec,,9,0,texto
+1013,77196709-4,1,posicion_logo_x,,27,0,texto
+1014,77196709-4,1,posicion_logo_y,,14,0,texto
+1015,77196709-4,1,nombre_logo,,9,0,texto
+1016,77196709-4,1,link_logo,,"	www.facturemas.cl",0,texto
+1017,77196709-4,1,habilita_logo_factura,,0,0,texto
+1018,77196709-4,1,columna_x_datosfactura,,30,0,texto
+1019,77196709-4,1,fila_y_datosfactura,,20,0,texto
+1020,77196709-4,1,casamatriz,,"CENTRAL :",0,texto
+1021,77196709-4,1,anchocodigobarras,,0.4,0,texto
+1022,77196709-4,1,nomempresa,,"FERRETERIA Y TRANSPORTES ZEPEDA SPA",0,texto
+1023,77196709-4,1,RUT,,77196709,0,texto
+1024,77196709-4,1,DVRUT,,4,0,texto
+1025,77196709-4,1,RAZONS_PDF,,"FERRETERIA Y",0,texto
+1026,77196709-4,1,RAZONS_PDF2,,"TRANSPORTES ZEPEDA SPA",0,texto
+1027,77196709-4,1,GIROE_PDF,,"VENTA DE ARTICULOS DE FERRETERIA",0,texto
+1028,77196709-4,1,GIROE_PDF2,,"Y MATERIALES DE CONSTRUCCION",0,texto
+1029,76968661-4,1,numeroticket,"Indica la cantidad de tickets a imprimir en toma pedido",2,1,texto
+1030,77558105-0,1,numeroticket,"Indica la cantidad de tickets a imprimir en toma pedido",2,0,texto
+1246,77627448-8,1,RUT_PDF,,77627448-8,0,texto
+1033,77948610-9,2,RUT_PDF,,77948610-9,0,texto
+1034,77948610-9,2,RAZONSOCIAL,,"IMPORTADORA Y EXPORTADORA HASTOR LIMITADA",0,texto
+1035,77948610-9,2,GIROEMISOR,,"FERRETERIA VENTA ARTICULOS DE FERRETERIA",0,texto
+1036,77948610-9,2,DIRECCION,,"SAZIE 2896 -2",0,texto
+1037,77948610-9,2,CIUDADORIGEN,,SANTIAGO,0,texto
+1038,77948610-9,2,COMUNAORIGEN,,SANTIAGO,0,texto
+1039,77948610-9,2,TELEFONOS,,+56956950990,0,texto
+1040,77948610-9,2,correo_desde_correo,,siihastor@gmail.com,0,texto
+1041,77948610-9,2,FECHARESCERTIFICACION,,2015-07-02,0,texto
+1042,77948610-9,2,resolucion,,0,0,texto
+1043,77948610-9,2,FECHARESOLUCION,,2015-07-02,0,texto
+1044,77948610-9,2,NOMBRE_SUCSII,,"S.I.I. - SANTIAGO CENTRO",0,texto
+1045,77948610-9,2,certificado,,108181710.pfx,0,texto
+1046,77948610-9,2,certificadolla,,Mp52523232,0,texto
+1047,77948610-9,2,ACTIVIDADECO,,523410,0,texto
+1048,77948610-9,2,RUTENVIA,,10818171,0,texto
+1049,77948610-9,2,DVRUTENVIA,,0,0,texto
+1050,77948610-9,2,WEB,,www.FactureMas.cl,0,texto
+1051,77948610-9,2,SUCURSALSII,,118,0,texto
+1052,77948610-9,2,AMBIENTE,,1,0,texto
+1053,77948610-9,2,servidor_desa,,maullin,0,texto
+1054,77948610-9,2,servidor_prod,,palena,0,texto
+1055,77948610-9,2,rut_receptor,,60803000-K,0,texto
+1056,77948610-9,2,reinicia,,27;64;,0,texto
+1057,77948610-9,2,salta1linea,,10;,0,texto
+1058,77948610-9,2,negrita,,27;69;1;,0,texto
+1059,77948610-9,2,izquierda,,27;97;0;,0,texto
+1060,77948610-9,2,centro,,27;97;1;,0,texto
+1061,77948610-9,2,derecha,,27;97;2;,0,texto
+1062,77948610-9,2,saltanlineas,,27;100;3;,0,texto
+1063,77948610-9,2,codigo1,,27;97;1;,0,texto
+1064,77948610-9,2,codigo2,,29;107;2;,0,texto
+1065,77948610-9,2,codigo3,,0;,0,texto
+1066,77948610-9,2,corteparcial,,29;86;49;,0,texto
+1067,77948610-9,2,apaganegrita,,27;69;0;,0,texto
+1068,77948610-9,2,altocodigobarras,,29;104;70;,0,texto
+1069,77948610-9,2,tamanoletra,,29;33;0;,0,texto
+1070,77948610-9,2,cbarracolumnas,,3,0,texto
+1071,77948610-9,2,cbarracoancho,,65,0,texto
+1072,77948610-9,2,cbarracoalto,,52,0,texto
+1073,77948610-9,2,cbarrafilas,,5,0,texto
+1074,77948610-9,2,cbarratamtextoprecio,,26,0,texto
+1075,77948610-9,2,cbarrafilapreciodetalle,,35,0,texto
+1076,77948610-9,2,cbarrafilaprecio,,4,0,texto
+1077,77948610-9,2,cbarrafiladesc,,7,0,texto
+1078,77948610-9,2,cbarrafilacodbarra,,11,0,texto
+1079,77948610-9,2,cbarrafilapreciomayor,,26,0,texto
+1080,77948610-9,2,cbarraaltocodigo,,6,0,texto
+1081,77948610-9,2,cbarraanchocodigo,,0.4,0,texto
+1082,77948610-9,2,NUMERO_DECIMALES_PDF,,2,0,texto
+1083,77948610-9,2,pdf417_ancho,,12,0,texto
+1084,77948610-9,2,pdf417_alto,,2,0,texto
+1085,77948610-9,2,casamatriz_termica,,"C.MATRIZ :",0,texto
+1086,77948610-9,2,tamano_letra_razons,,12,0,texto
+1087,77948610-9,2,letra_factura_elec,,9,0,texto
+1088,77948610-9,2,posicion_logo_x,,27,0,texto
+1089,77948610-9,2,posicion_logo_y,,14,0,texto
+1090,77948610-9,2,nombre_logo,,9,0,texto
+1091,77948610-9,2,link_logo,,"	www.facturemas.cl",0,texto
+1092,77948610-9,2,habilita_logo_factura,,0,0,texto
+1093,77948610-9,2,columna_x_datosfactura,,30,0,texto
+1094,77948610-9,2,fila_y_datosfactura,,20,0,texto
+1095,77948610-9,2,casamatriz,,"CENTRAL :",0,texto
+1096,77948610-9,2,anchocodigobarras,,0.4,0,texto
+1097,77948610-9,2,numeroticket,,2,0,texto
+1098,77948610-9,2,RUT,,77948610,0,texto
+1099,77948610-9,2,DVRUT,,9,0,texto
+1100,77948610-9,2,RAZONS_PDF,,"IMPORTADORA Y EXPORTADORA HASTOR LIMITADA",0,texto
+1101,77948610-9,2,RAZONS_PDF2,,,0,texto
+1102,77948610-9,2,GIROE_PDF,,"FERRETERIA VENTA ARTICULOS DE FERRETERIA",0,texto
+1103,77948610-9,2,GIROE_PDF2,,,0,texto
+1104,77196709-4,2,RUT_PDF,,77196709-4,0,texto
+1105,77196709-4,2,RAZONSOCIAL,,"FERRETERIA Y TRANSPORTES ZEPEDA SPA",0,texto
+1106,77196709-4,2,GIROEMISOR,,"VENTA DE ARTICULOS DE FERRETERIAY MATERIALES DE CONSTRUCCION",0,texto
+1107,77196709-4,2,DIRECCION,,"CALLE COMERCIO 576",0,texto
+1108,77196709-4,2,CIUDADORIGEN,,COQUIMBO,0,texto
+1109,77196709-4,2,COMUNAORIGEN,,COMBARBALA,0,texto
+1110,77196709-4,2,TELEFONOS,,+56999382590,0,texto
+1111,77196709-4,2,correo_desde_correo,,transporteszepedachile@gmail.com,0,texto
+1112,77196709-4,2,FECHARESCERTIFICACION,,2023-06-03,0,texto
+1113,77196709-4,2,resolucion,,0,0,texto
+1114,77196709-4,2,FECHARESOLUCION,,2023-06-03,0,texto
+1115,77196709-4,2,NOMBRE_SUCSII,,"S.I.I. - COMBARBALA",0,texto
+1116,77196709-4,2,certificado,,Luis2024Junio.pfx,0,texto
+1117,77196709-4,2,certificadolla,,Mp52523232,0,texto
+1118,77196709-4,2,ACTIVIDADECO,,475201,0,texto
+1119,77196709-4,2,RUTENVIA,,13536740,0,texto
+1120,77196709-4,2,DVRUTENVIA,,0,0,texto
+1121,77196709-4,2,WEB,,www.transporteszepeda.cl,0,texto
+1122,77196709-4,2,SUCURSALSII,,667,0,texto
+1123,77196709-4,2,AMBIENTE,,1,0,texto
+1124,77196709-4,2,servidor_desa,,maullin,0,texto
+1125,77196709-4,2,servidor_prod,,palena,0,texto
+1126,77196709-4,2,rut_receptor,,60803000-K,0,texto
+1127,77196709-4,2,reinicia,,27;64;,0,texto
+1128,77196709-4,2,salta1linea,,10;,0,texto
+1129,77196709-4,2,negrita,,27;69;1;,0,texto
+1130,77196709-4,2,izquierda,,27;97;0;,0,texto
+1131,77196709-4,2,centro,,27;97;1;,0,texto
+1132,77196709-4,2,derecha,,27;97;2;,0,texto
+1133,77196709-4,2,saltanlineas,,27;100;3;,0,texto
+1134,77196709-4,2,codigo1,,27;97;1;,0,texto
+1135,77196709-4,2,codigo2,,29;107;2;,0,texto
+1136,77196709-4,2,codigo3,,0;,0,texto
+1137,77196709-4,2,corteparcial,,29;86;49;,0,texto
+1138,77196709-4,2,apaganegrita,,27;69;0;,0,texto
+1139,77196709-4,2,altocodigobarras,,29;104;70;,0,texto
+1140,77196709-4,2,tamanoletra,,29;33;0;,0,texto
+1141,77196709-4,2,cbarracolumnas,,3,0,texto
+1142,77196709-4,2,cbarracoancho,,65,0,texto
+1143,77196709-4,2,cbarracoalto,,52,0,texto
+1144,77196709-4,2,cbarrafilas,,5,0,texto
+1145,77196709-4,2,cbarratamtextoprecio,,26,0,texto
+1146,77196709-4,2,cbarrafilapreciodetalle,,35,0,texto
+1147,77196709-4,2,cbarrafilaprecio,,4,0,texto
+1148,77196709-4,2,cbarrafiladesc,,7,0,texto
+1149,77196709-4,2,cbarrafilacodbarra,,11,0,texto
+1150,77196709-4,2,cbarrafilapreciomayor,,26,0,texto
+1151,77196709-4,2,cbarraaltocodigo,,6,0,texto
+1152,77196709-4,2,cbarraanchocodigo,,0.4,0,texto
+1153,77196709-4,2,NUMERO_DECIMALES_PDF,,2,0,texto
+1154,77196709-4,2,pdf417_ancho,,12,0,texto
+1155,77196709-4,2,pdf417_alto,,2,0,texto
+1156,77196709-4,2,casamatriz_termica,,"C.MATRIZ :",0,texto
+1157,77196709-4,2,tamano_letra_razons,,12,0,texto
+1158,77196709-4,2,letra_factura_elec,,9,0,texto
+1159,77196709-4,2,posicion_logo_x,,27,0,texto
+1160,77196709-4,2,posicion_logo_y,,14,0,texto
+1161,77196709-4,2,nombre_logo,,9,0,texto
+1162,77196709-4,2,link_logo,,"	www.facturemas.cl",0,texto
+1163,77196709-4,2,habilita_logo_factura,,0,0,texto
+1164,77196709-4,2,columna_x_datosfactura,,30,0,texto
+1165,77196709-4,2,fila_y_datosfactura,,20,0,texto
+1166,77196709-4,2,casamatriz,,"CENTRAL :",0,texto
+1167,77196709-4,2,anchocodigobarras,,0.4,0,texto
+1168,77196709-4,2,numeroticket,,2,0,texto
+1169,77196709-4,2,RUT,,77196709,0,texto
+1170,77196709-4,2,DVRUT,,4,0,texto
+1171,77196709-4,2,RAZONS_PDF,,"FERRETERIA Y TRANSPORTES ZEPEDA SPA",0,texto
+1172,77196709-4,2,RAZONS_PDF2,,,0,texto
+1173,77196709-4,2,GIROE_PDF,,"VENTA DE ARTICULOS DE FERRETERIAY MATERIALES DE CONSTRUCCION",0,texto
+1174,77196709-4,2,GIROE_PDF2,,,0,texto
+1175,78115104-1,1,RUT_PDF,,78115104-1,0,texto
+1176,78115104-1,1,RAZONSOCIAL,,"PUNTO PREMIUM LIMITADA",0,texto
+1177,78115104-1,1,GIROEMISOR,,"VENTA ARTICULOS PERFUMERIA TOCADOR Y BELLEZA",0,texto
+1178,78115104-1,1,DIRECCION,,"SALVADOR SANFUENTES 3023",0,texto
+1179,78115104-1,1,CIUDADORIGEN,,SANTIAGO,0,texto
+1180,78115104-1,1,COMUNAORIGEN,,SANTIAGO,0,texto
+1181,78115104-1,1,TELEFONOS,,"+569 7597 7940",0,texto
+1182,78115104-1,1,correo_desde_correo,,jose@gmail.com,0,texto
+1183,78115104-1,1,FECHARESCERTIFICACION,,2025-04-25,0,texto
+1184,78115104-1,1,resolucion,,80,0,texto
+1185,78115104-1,1,FECHARESOLUCION,,2014-08-22,0,texto
+1186,78115104-1,1,NOMBRE_SUCSII,,"S.I.I. - SANTIAGO",0,texto
+1187,78115104-1,1,certificado,,Huanchou2024.pfx,0,texto
+1188,78115104-1,1,certificadolla,,Mp52523232,0,texto
+1189,78115104-1,1,ACTIVIDADECO,,477394,0,texto
+1190,78115104-1,1,RUTENVIA,,26822475,0,texto
+1191,78115104-1,1,DVRUTENVIA,,0,0,texto
+1192,78115104-1,1,WEB,,www.puntopremium.cl,0,texto
+1193,78115104-1,1,SUCURSALSII,,118,0,texto
+1194,78115104-1,1,AMBIENTE,,0,0,texto
+1195,78115104-1,1,servidor_desa,,maullin,0,texto
+1196,78115104-1,1,servidor_prod,,palena,0,texto
+1197,78115104-1,1,rut_receptor,,60803000-K,0,texto
+1198,78115104-1,1,reinicia,,27;64;,0,texto
+1199,78115104-1,1,salta1linea,,10;,0,texto
+1200,78115104-1,1,negrita,,27;69;1;,0,texto
+1201,78115104-1,1,izquierda,,27;97;0;,0,texto
+1202,78115104-1,1,centro,,27;97;1;,0,texto
+1203,78115104-1,1,derecha,,27;97;2;,0,texto
+1204,78115104-1,1,saltanlineas,,27;100;3;,0,texto
+1205,78115104-1,1,codigo1,,27;97;1;,0,texto
+1206,78115104-1,1,codigo2,,29;107;2;,0,texto
+1207,78115104-1,1,codigo3,,0;,0,texto
+1208,78115104-1,1,corteparcial,,29;86;49;,0,texto
+1209,78115104-1,1,apaganegrita,,27;69;0;,0,texto
+1210,78115104-1,1,altocodigobarras,,29;104;70;,0,texto
+1211,78115104-1,1,tamanoletra,,29;33;0;,0,texto
+1212,78115104-1,1,cbarracolumnas,,3,0,texto
+1213,78115104-1,1,cbarracoancho,,65,0,texto
+1214,78115104-1,1,cbarracoalto,,52,0,texto
+1215,78115104-1,1,cbarrafilas,,5,0,texto
+1216,78115104-1,1,cbarratamtextoprecio,,26,0,texto
+1217,78115104-1,1,cbarrafilapreciodetalle,,35,0,texto
+1218,78115104-1,1,cbarrafilaprecio,,4,0,texto
+1219,78115104-1,1,cbarrafiladesc,,7,0,texto
+1220,78115104-1,1,cbarrafilacodbarra,,11,0,texto
+1221,78115104-1,1,cbarrafilapreciomayor,,26,0,texto
+1222,78115104-1,1,cbarraaltocodigo,,6,0,texto
+1223,78115104-1,1,cbarraanchocodigo,,0.4,0,texto
+1224,78115104-1,1,NUMERO_DECIMALES_PDF,,2,0,texto
+1225,78115104-1,1,pdf417_ancho,,12,0,texto
+1226,78115104-1,1,pdf417_alto,,2,0,texto
+1227,78115104-1,1,casamatriz_termica,," ",0,texto
+1228,78115104-1,1,tamano_letra_razons,,12,0,texto
+1229,78115104-1,1,letra_factura_elec,,9,0,texto
+1230,78115104-1,1,posicion_logo_x,,27,0,texto
+1231,78115104-1,1,posicion_logo_y,,14,0,texto
+1232,78115104-1,1,nombre_logo,,9,0,texto
+1233,78115104-1,1,link_logo,,"	www.facturemas.cl",0,texto
+1234,78115104-1,1,habilita_logo_factura,,0,0,texto
+1235,78115104-1,1,columna_x_datosfactura,,30,0,texto
+1236,78115104-1,1,fila_y_datosfactura,,20,0,texto
+1237,78115104-1,1,casamatriz,,"CENTRAL :",0,texto
+1238,78115104-1,1,anchocodigobarras,,0.4,0,texto
+1239,78115104-1,1,numeroticket,,2,0,texto
+1240,78115104-1,1,RUT,,78115104,0,texto
+1241,78115104-1,1,DVRUT,,1,0,texto
+1242,78115104-1,1,RAZONS_PDF,,"PUNTO PREMIUM LIMITADA",0,texto
+1243,78115104-1,1,RAZONS_PDF2,,,0,texto
+1244,78115104-1,1,GIROE_PDF,,"VENTA ARTICULOS PERFUMERIA",0,texto
+1245,78115104-1,1,GIROE_PDF2,," TOCADOR Y BELLEZA",0,texto
+1247,77627448-8,1,RAZONSOCIAL,,"COMERCIAL HAI TIAN GAO SPA",0,texto
+1248,77627448-8,1,GIROEMISOR,,"VENTA AL POR MAYOR DE MATERIALES DE CONSTRUCCION, ARTICULOS DE FERRETE",0,texto
+1249,77627448-8,1,DIRECCION,,"San Alfonso 171",0,texto
+1250,77627448-8,1,CIUDADORIGEN,,SANTIAGO,0,texto
+1251,77627448-8,1,COMUNAORIGEN,,SANTIAGO,0,texto
+1252,77627448-8,1,TELEFONOS,,+56948614641,0,texto
+1253,77627448-8,1,correo_desde_correo,,yeungjheri@gmail.com,0,texto
+1254,77627448-8,1,FECHARESCERTIFICACION,,2022-10-05,1,texto
+1255,77627448-8,1,resolucion,,80,1,texto
+1256,77627448-8,1,FECHARESOLUCION,,2014-08-22,1,texto
+1257,77627448-8,1,NOMBRE_SUCSII,,"S.I.I. - SANTIAGO",0,texto
+1258,77627448-8,1,certificado,,Yuanxiong2025.pfx,0,texto
+1259,77627448-8,1,certificadolla,,HTGL2025,0,texto
+1260,77627448-8,1,ACTIVIDADECO,,466302,0,texto
+1261,77627448-8,1,RUTENVIA,,27411232,0,texto
+1262,77627448-8,1,DVRUTENVIA,,8,0,texto
+1263,77627448-8,1,WEB,,www.HaiTian.cl,0,texto
+1264,77627448-8,1,SUCURSALSII,,118,0,texto
+1265,77627448-8,1,AMBIENTE,,0,0,texto
+1266,77627448-8,1,servidor_desa,,maullin,0,texto
+1267,77627448-8,1,servidor_prod,,palena,0,texto
+1268,77627448-8,1,rut_receptor,,60803000-K,0,texto
+1269,77627448-8,1,reinicia,,27;64;,0,texto
+1270,77627448-8,1,salta1linea,,10;,0,texto
+1271,77627448-8,1,negrita,,27;69;1;,0,texto
+1272,77627448-8,1,izquierda,,27;97;0;,0,texto
+1273,77627448-8,1,centro,,27;97;1;,0,texto
+1274,77627448-8,1,derecha,,27;97;2;,0,texto
+1275,77627448-8,1,saltanlineas,,27;100;3;,0,texto
+1276,77627448-8,1,codigo1,,27;97;1;,0,texto
+1277,77627448-8,1,codigo2,,29;107;2;,0,texto
+1278,77627448-8,1,codigo3,,0;,0,texto
+1279,77627448-8,1,corteparcial,,29;86;49;,0,texto
+1280,77627448-8,1,apaganegrita,,27;69;0;,0,texto
+1281,77627448-8,1,altocodigobarras,,29;104;70;,0,texto
+1282,77627448-8,1,tamanoletra,,29;33;0;,0,texto
+1283,77627448-8,1,cbarracolumnas,,3,0,texto
+1284,77627448-8,1,cbarracoancho,,65,0,texto
+1285,77627448-8,1,cbarracoalto,,52,0,texto
+1286,77627448-8,1,cbarrafilas,,5,0,texto
+1287,77627448-8,1,cbarratamtextoprecio,,26,0,texto
+1288,77627448-8,1,cbarrafilapreciodetalle,,35,0,texto
+1289,77627448-8,1,cbarrafilaprecio,,4,0,texto
+1290,77627448-8,1,cbarrafiladesc,,7,0,texto
+1291,77627448-8,1,cbarrafilacodbarra,,11,0,texto
+1292,77627448-8,1,cbarrafilapreciomayor,,26,0,texto
+1293,77627448-8,1,cbarraaltocodigo,,6,0,texto
+1294,77627448-8,1,cbarraanchocodigo,,0.4,0,texto
+1295,77627448-8,1,NUMERO_DECIMALES_PDF,,2,0,texto
+1296,77627448-8,1,pdf417_ancho,,12,0,texto
+1297,77627448-8,1,pdf417_alto,,2,0,texto
+1298,77627448-8,1,casamatriz_termica,,"C.MATRIZ :",0,texto
+1299,77627448-8,1,tamano_letra_razons,,12,0,texto
+1300,77627448-8,1,letra_factura_elec,,9,0,texto
+1301,77627448-8,1,posicion_logo_x,,27,0,texto
+1302,77627448-8,1,posicion_logo_y,,14,0,texto
+1303,77627448-8,1,nombre_logo,,9,0,texto
+1304,77627448-8,1,link_logo,,"	www.facturemas.cl",0,texto
+1305,77627448-8,1,habilita_logo_factura,,0,0,texto
+1306,77627448-8,1,columna_x_datosfactura,,30,0,texto
+1307,77627448-8,1,fila_y_datosfactura,,20,0,texto
+1308,77627448-8,1,casamatriz,,"CENTRAL :",0,texto
+1309,77627448-8,1,anchocodigobarras,,0.4,0,texto
+1310,77627448-8,1,numeroticket,,2,0,texto
+1311,77627448-8,1,RUT,,77627448,0,texto
+1312,77627448-8,1,DVRUT,,8,0,texto
+1313,77627448-8,1,RAZONS_PDF,,"COMERCIAL HAI TIAN GAO SPA",0,texto
+1314,77627448-8,1,RAZONS_PDF2,,,0,texto
+1315,77627448-8,1,GIROE_PDF,,"VENTA AL POR MAYOR DE MATERIALES",0,texto
+1316,77627448-8,1,GIROE_PDF2,," DE CONSTRUCCION, ARTICULOS DE FERRETERIA",1,texto
+1317,76937500-7,1,RUT_PDF,,76937500-7,0,texto
+1318,76937500-7,1,RAZONSOCIAL,,"COM TIAN SHAN LTDA",0,texto
+1319,76937500-7,1,GIROEMISOR,,"IMP. EXP. ART. FERRETERIA, ELECTRODOMESTICOS ELECTRONIC, REPUESTOS, BAZAR",0,texto
+1320,76937500-7,1,DIRECCION,,"Apoquindo 6410 Oficina 212",0,texto
+1321,76937500-7,1,CIUDADORIGEN,,SANTIAGO,0,texto
+1322,76937500-7,1,COMUNAORIGEN,,"LAS CONDES",0,texto
+1323,76937500-7,1,TELEFONOS,,+56948614641,0,texto
+1324,76937500-7,1,correo_desde_correo,,qiuhao_lai@hotmail.com,0,texto
+1325,76937500-7,1,FECHARESCERTIFICACION,,2016-07-09,0,texto
+1326,76937500-7,1,resolucion,,80,0,texto
+1327,76937500-7,1,FECHARESOLUCION,,2014-08-22,0,texto
+1328,76937500-7,1,NOMBRE_SUCSII,,"S.I.I. - SANTIAGO",0,texto
+1329,76937500-7,1,certificado,,QiuhaoLai_2023.pfx,0,texto
+1330,76937500-7,1,certificadolla,,Mp52523232,0,texto
+1331,76937500-7,1,ACTIVIDADECO,,466302,0,texto
+1332,76937500-7,1,RUTENVIA,,14633910,0,texto
+1333,76937500-7,1,DVRUTENVIA,,7,0,texto
+1334,76937500-7,1,WEB,,www.ComTianChan.cl,0,texto
+1335,76937500-7,1,SUCURSALSII,,118,0,texto
+1336,76937500-7,1,AMBIENTE,,0,0,texto
+1337,76937500-7,1,servidor_desa,,maullin,0,texto
+1338,76937500-7,1,servidor_prod,,palena,0,texto
+1339,76937500-7,1,rut_receptor,,60803000-K,0,texto
+1340,76937500-7,1,reinicia,,27;64;,0,texto
+1341,76937500-7,1,salta1linea,,10;,0,texto
+1342,76937500-7,1,negrita,,27;69;1;,0,texto
+1343,76937500-7,1,izquierda,,27;97;0;,0,texto
+1344,76937500-7,1,centro,,27;97;1;,0,texto
+1345,76937500-7,1,derecha,,27;97;2;,0,texto
+1346,76937500-7,1,saltanlineas,,27;100;3;,0,texto
+1347,76937500-7,1,codigo1,,27;97;1;,0,texto
+1348,76937500-7,1,codigo2,,29;107;2;,0,texto
+1349,76937500-7,1,codigo3,,0;,0,texto
+1350,76937500-7,1,corteparcial,,29;86;49;,0,texto
+1351,76937500-7,1,apaganegrita,,27;69;0;,0,texto
+1352,76937500-7,1,altocodigobarras,,29;104;70;,0,texto
+1353,76937500-7,1,tamanoletra,,29;33;0;,0,texto
+1354,76937500-7,1,cbarracolumnas,,3,0,texto
+1355,76937500-7,1,cbarracoancho,,65,0,texto
+1356,76937500-7,1,cbarracoalto,,52,0,texto
+1357,76937500-7,1,cbarrafilas,,5,0,texto
+1358,76937500-7,1,cbarratamtextoprecio,,26,0,texto
+1359,76937500-7,1,cbarrafilapreciodetalle,,35,0,texto
+1360,76937500-7,1,cbarrafilaprecio,,4,0,texto
+1361,76937500-7,1,cbarrafiladesc,,7,0,texto
+1362,76937500-7,1,cbarrafilacodbarra,,11,0,texto
+1363,76937500-7,1,cbarrafilapreciomayor,,26,0,texto
+1364,76937500-7,1,cbarraaltocodigo,,6,0,texto
+1365,76937500-7,1,cbarraanchocodigo,,0.4,0,texto
+1366,76937500-7,1,NUMERO_DECIMALES_PDF,,2,0,texto
+1367,76937500-7,1,pdf417_ancho,,12,0,texto
+1368,76937500-7,1,pdf417_alto,,2,0,texto
+1369,76937500-7,1,casamatriz_termica,,"C.MATRIZ :",0,texto
+1370,76937500-7,1,tamano_letra_razons,,12,0,texto
+1371,76937500-7,1,letra_factura_elec,,9,0,texto
+1372,76937500-7,1,posicion_logo_x,,27,0,texto
+1373,76937500-7,1,posicion_logo_y,,14,0,texto
+1374,76937500-7,1,nombre_logo,,9,0,texto
+1375,76937500-7,1,link_logo,,"	www.facturemas.cl",0,texto
+1376,76937500-7,1,habilita_logo_factura,,0,0,texto
+1377,76937500-7,1,columna_x_datosfactura,,30,0,texto
+1378,76937500-7,1,fila_y_datosfactura,,20,0,texto
+1379,76937500-7,1,casamatriz,,"CENTRAL :",0,texto
+1380,76937500-7,1,anchocodigobarras,,0.4,0,texto
+1381,76937500-7,1,numeroticket,,2,0,texto
+1382,76937500-7,1,RUT,,76937500,0,texto
+1383,76937500-7,1,DVRUT,,7,0,texto
+1384,76937500-7,1,RAZONS_PDF,,"COM TIAN SHAN LTDA",0,texto
+1385,76937500-7,1,RAZONS_PDF2,,,0,texto
+1386,76937500-7,1,GIROE_PDF,,"IMPORTADORA  EXP. ART. FERRETERIA, ",0,texto
+1387,76937500-7,1,GIROE_PDF2,,"ELECTRODOMESTICOS ELECTRONIC, REPUESTOS, BAZAR",0,texto
+1388,77196709-4,1,cotiza_tipo,"Indica tipo de cotizacion, nada o 0  = pdf, 1 = html",1,1,texto
+1389,10548082-2,1,RUT_PDF,,10548082-2,0,texto
+1390,10548082-2,1,RAZONSOCIAL,,"JUANA DEL CARMEN OJEDA MANQUILEPE",0,texto
+1391,10548082-2,1,GIROEMISOR,,"VENTA AL POR MENOR DE ARTICULOS DE PAPELERIA Y ESCRITORIO EN COMERCIOS",0,texto
+1392,10548082-2,1,DIRECCION,,"COCHRANNE 106 PUYEHUE",0,texto
+1393,10548082-2,1,CIUDADORIGEN,,"PUERTO MONTT",0,texto
+1394,10548082-2,1,COMUNAORIGEN,,"PUERTO MONTT",0,texto
+1395,10548082-2,1,TELEFONOS,,+56993590764,0,texto
+1396,10548082-2,1,correo_desde_correo,,glaconta@hotmail.com,0,texto
+1397,10548082-2,1,FECHARESCERTIFICACION,,2018-08-22,0,texto
+1398,10548082-2,1,resolucion,,80,0,texto
+1399,10548082-2,1,FECHARESOLUCION,,2014-08-22,0,texto
+1400,10548082-2,1,NOMBRE_SUCSII,,"S.I.I. - PUERTO MONTT",0,texto
+1401,10548082-2,1,certificado,,firma_10548082-2.pfx,0,texto
+1402,10548082-2,1,certificadolla,,C105480822c,0,texto
+1403,10548082-2,1,ACTIVIDADECO,,476103,0,texto
+1404,10548082-2,1,RUTENVIA,,10548082,0,texto
+1405,10548082-2,1,DVRUTENVIA,,2,0,texto
+1406,10548082-2,1,WEB,,www.papeleria.cl,0,texto
+1407,10548082-2,1,SUCURSALSII,,672,0,texto
+1408,10548082-2,1,AMBIENTE,,0,0,texto
+1409,10548082-2,1,servidor_desa,,maullin,0,texto
+1410,10548082-2,1,servidor_prod,,palena,0,texto
+1411,10548082-2,1,rut_receptor,,60803000-K,0,texto
+1412,10548082-2,1,reinicia,,27;64;,0,texto
+1413,10548082-2,1,salta1linea,,10;,0,texto
+1414,10548082-2,1,negrita,,27;69;1;,0,texto
+1415,10548082-2,1,izquierda,,27;97;0;,0,texto
+1416,10548082-2,1,centro,,27;97;1;,0,texto
+1417,10548082-2,1,derecha,,27;97;2;,0,texto
+1418,10548082-2,1,saltanlineas,,27;100;3;,0,texto
+1419,10548082-2,1,codigo1,,27;97;1;,0,texto
+1420,10548082-2,1,codigo2,,29;107;2;,0,texto
+1421,10548082-2,1,codigo3,,0;,0,texto
+1422,10548082-2,1,corteparcial,,29;86;49;,0,texto
+1423,10548082-2,1,apaganegrita,,27;69;0;,0,texto
+1424,10548082-2,1,altocodigobarras,,29;104;70;,0,texto
+1425,10548082-2,1,tamanoletra,,29;33;0;,0,texto
+1426,10548082-2,1,cbarracolumnas,,3,0,texto
+1427,10548082-2,1,cbarracoancho,,65,0,texto
+1428,10548082-2,1,cbarracoalto,,52,0,texto
+1429,10548082-2,1,cbarrafilas,,5,0,texto
+1430,10548082-2,1,cbarratamtextoprecio,,26,0,texto
+1431,10548082-2,1,cbarrafilapreciodetalle,,35,0,texto
+1432,10548082-2,1,cbarrafilaprecio,,4,0,texto
+1433,10548082-2,1,cbarrafiladesc,,7,0,texto
+1434,10548082-2,1,cbarrafilacodbarra,,11,0,texto
+1435,10548082-2,1,cbarrafilapreciomayor,,26,0,texto
+1436,10548082-2,1,cbarraaltocodigo,,6,0,texto
+1437,10548082-2,1,cbarraanchocodigo,,0.4,0,texto
+1438,10548082-2,1,NUMERO_DECIMALES_PDF,,2,0,texto
+1439,10548082-2,1,pdf417_ancho,,12,0,texto
+1440,10548082-2,1,pdf417_alto,,2,0,texto
+1441,10548082-2,1,casamatriz_termica,,"C.MATRIZ :",0,texto
+1442,10548082-2,1,tamano_letra_razons,,12,0,texto
+1443,10548082-2,1,letra_factura_elec,,9,0,texto
+1444,10548082-2,1,posicion_logo_x,,27,0,texto
+1445,10548082-2,1,posicion_logo_y,,14,0,texto
+1446,10548082-2,1,nombre_logo,,9,0,texto
+1447,10548082-2,1,link_logo,,"	www.facturemas.cl",0,texto
+1448,10548082-2,1,habilita_logo_factura,,0,0,texto
+1449,10548082-2,1,columna_x_datosfactura,,30,0,texto
+1450,10548082-2,1,fila_y_datosfactura,,20,0,texto
+1451,10548082-2,1,casamatriz,,"CENTRAL :",0,texto
+1452,10548082-2,1,anchocodigobarras,,0.4,0,texto
+1453,10548082-2,1,numeroticket,,2,0,texto
+1454,10548082-2,1,RUT,,10548082,0,texto
+1455,10548082-2,1,DVRUT,,2,0,texto
+1456,10548082-2,1,RAZONS_PDF,,"JUANA D.CARMEN OJEDA MANQUILEPE",0,texto
+1457,10548082-2,1,RAZONS_PDF2,,,0,texto
+1458,10548082-2,1,GIROE_PDF,,"VENTA AL POR MENOR DE ARTICULOS",0,texto
+1459,10548082-2,1,GIROE_PDF2,,"DE PAPELERIA Y ESCRITORIO EN COMERCIOS",0,texto
+1460,76411911-8,1,emitefactura,"RESTA inventario x factura ingresada o modificada",1,1,texto
+1461,76411911-8,1,emiteboleta,"RESTA inventario x boleta ingresada",1,1,texto
+1462,76411911-8,1,emiteguia,"RESTA inventario x guia ingresada o modificada",0,0,texto
+1463,76411911-8,1,emitepedido,"RESTA inventario x pedido ingresado en Toma Pedido",1,1,texto
+1464,76411911-8,1,notacredito,"SUMA inventario x Nota de credito ingresada",0,0,texto
+1468,77614859-8,1,emiteboleta,"RESTA inventario x boleta ingresada",1,1,texto
+1467,77614859-8,1,emitefactura,"RESTA inventario x factura ingresada o modificada",1,1,texto
+1469,77614859-8,1,emiteguia,"RESTA inventario x guia ingresada o modificada",0,0,texto
+1470,77614859-8,1,emitepedido,"RESTA inventario x pedido ingresado en Toma Pedido",1,1,texto
+1471,77614859-8,1,notacredito,"SUMA inventario x Nota de credito ingresada",1,1,texto
+1472,77196709-4,1,emitefactura,"RESTA inventario x factura ingresada o modificada",1,1,texto
+1473,77196709-4,1,emiteboleta,"RESTA inventario x boleta ingresada",1,1,texto
+1474,77196709-4,1,emiteguia,"RESTA inventario x guia ingresada o modificada",0,0,texto
+1475,77196709-4,1,emitepedido,"RESTA inventario x pedido ingresado en Toma Pedido",0,0,texto
+1476,77196709-4,1,notacredito,"SUMA inventario x Nota de credito ingresada",1,1,texto
+1477,76411911-8,1,cotiza_tipo,"Habilita cotizacion PDF o HTML",0,1,texto
+1478,78115104-1,1,emitefactura,"RESTA inventario x factura ingresada o modificada",1,1,texto
+1479,78115104-1,1,emiteboleta,"RESTA inventario x boleta ingresada",1,1,texto
+1480,78115104-1,1,emiteguia,"RESTA inventario x guia ingresada o modificada",1,1,texto
+1481,78115104-1,1,emitepedido,"RESTA inventario x pedido ingresado en Toma Pedido",1,1,texto
+1482,78115104-1,1,notacredito,"SUMA inventario x Nota de credito ingresada",1,1,texto
+1483,76968661-4,1,emitefactura,"RESTA inventario x factura ingresada o modificada",1,1,texto
+1484,76968661-4,1,emiteboleta,"RESTA inventario x boleta ingresada",1,1,texto
+1485,76968661-4,1,emiteguia,"RESTA inventario x guia ingresada o modificada",1,1,texto
+1486,76968661-4,1,emitepedido,"RESTA inventario x pedido ingresado en Toma Pedido",1,1,texto
+1487,76968661-4,1,notacredito,"SUMA inventario x Nota de credito ingresada",1,1,texto

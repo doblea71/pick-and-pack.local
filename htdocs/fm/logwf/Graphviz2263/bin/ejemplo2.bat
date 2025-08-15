@@ -1,0 +1,1 @@
+dot -Tpng ejemplo2.dot -o ejemplo2.png

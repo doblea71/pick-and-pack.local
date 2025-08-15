@@ -1,0 +1,28 @@
+[27-Sep-2024 12:30:19 America/Santiago] PHP Warning:  mysqli::__construct(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: YES) in /home/tuinvent/public_html/fm/menunuevo/db.php on line 7
+[17-Oct-2024 11:17:19 America/Santiago] PHP Notice:  Undefined variable: Servidor_l in /home/tuinvent/public_html/fm/menunuevo/auth.php on line 15
+[17-Oct-2024 11:17:19 America/Santiago] PHP Notice:  Undefined variable: Usuario_l in /home/tuinvent/public_html/fm/menunuevo/auth.php on line 15
+[17-Oct-2024 11:17:19 America/Santiago] PHP Notice:  Undefined variable: Password_l in /home/tuinvent/public_html/fm/menunuevo/auth.php on line 15
+[17-Oct-2024 11:17:19 America/Santiago] PHP Notice:  Undefined variable: BaseDeDatos_l in /home/tuinvent/public_html/fm/menunuevo/auth.php on line 15
+[17-Oct-2024 11:17:19 America/Santiago] PHP Warning:  mysqli::__construct(): (HY000/1045): Access denied for user ''@'localhost' (using password: NO) in /home/tuinvent/public_html/fm/menunuevo/auth.php on line 15
+[17-Oct-2024 11:17:19 America/Santiago] PHP Warning:  mysqli::prepare(): Couldn't fetch mysqli in /home/tuinvent/public_html/fm/menunuevo/auth.php on line 17
+[17-Oct-2024 11:17:19 America/Santiago] PHP Fatal error:  Uncaught Error: Call to a member function bind_param() on bool in /home/tuinvent/public_html/fm/menunuevo/auth.php:18
+Stack trace:
+#0 /home/tuinvent/public_html/fm/menunuevo/login.php(1): include()
+#1 {main}
+  thrown in /home/tuinvent/public_html/fm/menunuevo/auth.php on line 18
+[17-Oct-2024 11:17:36 America/Santiago] PHP Notice:  Undefined variable: Servidor_l in /home/tuinvent/public_html/fm/menunuevo/auth.php on line 15
+[17-Oct-2024 11:17:36 America/Santiago] PHP Notice:  Undefined variable: Usuario_l in /home/tuinvent/public_html/fm/menunuevo/auth.php on line 15
+[17-Oct-2024 11:17:36 America/Santiago] PHP Notice:  Undefined variable: Password_l in /home/tuinvent/public_html/fm/menunuevo/auth.php on line 15
+[17-Oct-2024 11:17:36 America/Santiago] PHP Notice:  Undefined variable: BaseDeDatos_l in /home/tuinvent/public_html/fm/menunuevo/auth.php on line 15
+[17-Oct-2024 11:17:36 America/Santiago] PHP Warning:  mysqli::__construct(): (HY000/1045): Access denied for user ''@'localhost' (using password: NO) in /home/tuinvent/public_html/fm/menunuevo/auth.php on line 15
+[17-Oct-2024 11:17:36 America/Santiago] PHP Warning:  mysqli::prepare(): Couldn't fetch mysqli in /home/tuinvent/public_html/fm/menunuevo/auth.php on line 17
+[17-Oct-2024 11:17:36 America/Santiago] PHP Fatal error:  Uncaught Error: Call to a member function bind_param() on bool in /home/tuinvent/public_html/fm/menunuevo/auth.php:18
+Stack trace:
+#0 /home/tuinvent/public_html/fm/menunuevo/login.php(1): include()
+#1 {main}
+  thrown in /home/tuinvent/public_html/fm/menunuevo/auth.php on line 18
+[24-Oct-2024 16:17:22 America/Santiago] PHP Fatal error:  Uncaught Error: Call to undefined function validarRUT() in /home/tuinvent/public_html/fm/menunuevo/auth.php:13
+Stack trace:
+#0 /home/tuinvent/public_html/fm/menunuevo/login.php(1): include()
+#1 {main}
+  thrown in /home/tuinvent/public_html/fm/menunuevo/auth.php on line 13

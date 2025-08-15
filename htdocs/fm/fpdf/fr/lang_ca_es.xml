@@ -1,0 +1,1533 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Reader>
+<Menus>
+<menu id="128">
+<popup id="|0" text="Arxiu(&amp;F)">
+<menuitem id="57601" text="Obrir...(&amp;O)\tCtrl+O"/>
+<menuitem id="33111" text="Convertir a PDF...(&amp;C)"/>
+<menuitem id="57602" text="Tancar(&amp;C)\tCtrl+W"/>
+<menuitem id="57603" text="Desar\tCtrl+S"/>
+<menuitem id="32932" text="Anomenar i desar(&amp;A)\tCtrl+Shift+S"/>
+<menuitem id="57607" text="Imprimir...(&amp;P)\tCtrl+P"/>
+<menuitem id="57606" text="Conf.Impresora...(&amp;r)"/>
+<menuitem id="57616" text="Arxiu recent"/>
+<menuitem id="32776" text="Propietats...(&amp;t)"/>
+<menuitem id="57665" text="Sortir(&amp;x)\tCtrl+Q"/>
+</popup>
+<popup id="|1" text="Editar(&amp;E)">
+<menuitem id="33112" text="Modificar Contingut...(&amp;M)"/>
+<menuitem id="57634" text="Copiar(&amp;C)\tCtrl+C"/>
+<menuitem id="57636" text="Cerca texte(&amp;F)\tCtrl+F"/>
+<menuitem id="32903" text="Cerca següent(&amp;N)\tF3"/>
+<menuitem id="32985" text="Preferències...(&amp;P)\tCtrl+K"/>
+</popup>
+<popup id="|2" text="Veure(&amp;V)">
+<menuitem id="32782" text="Marcador(&amp;B)\tAlt+1"/>
+<menuitem id="32783" text="Pantalla Sencera(&amp;F)\tAlt+2"/>
+<menuitem id="32787" text="Ampliar +(&amp;I)\tCtrl+Num +"/>
+<menuitem id="32788" text="reduir -(&amp;O)\tCtrl+Num -"/>
+<menuitem id="32789" text="Grandària a...(&amp;T)\tCtrl+M"/>
+<menuitem id="32790" text="Tamany actual(&amp;A)\tCtrl+1"/>
+<menuitem id="32791" text="Ajustar pàgina(&amp;P)\tCtrl+2"/>
+<menuitem id="32792" text="Ajustar amplada(&amp;W)\tCtrl+3"/>
+<popup id="|2|12" text="Format de la pàgina(&amp;y)">
+<menuitem id="32925" text="Una pàgina(&amp;g)"/>
+<menuitem id="32926" text="Continuat(&amp;C)"/>
+<menuitem id="32938" text="Dues cares(&amp;F)"/>
+<menuitem id="32939" text="Dues cares continuades(&amp;t)"/>
+</popup>
+<popup id="|2|14" text="Rotació(&amp;V)">
+<menuitem id="32935" text="Sentit agulles rellotge(&amp;C)\tShift+Ctrl+Plus"/>
+<menuitem id="32941" text="Sentit invers agulles rellotge(&amp;w)\tShift+Ctrl+Minus"/>
+</popup>
+<menuitem id="32942" text="Vista Inversa(&amp;R)"/>
+<menuitem id="32930" text="Advertiment(&amp;A)"/>
+<popup id="|2|22" text="Barra d'eines(&amp;T)">
+<menuitem id="33043" text="Arxiu(&amp;F)"/>
+<menuitem id="33044" text="Navegació(&amp;v)"/>
+<menuitem id="33045" text="Rotació(&amp;w)"/>
+<menuitem id="33046" text="Ampliar-Reduir(&amp;Z)"/>
+<menuitem id="33042" text="Bàsic(&amp;s)"/>
+<menuitem id="33104" text="Ajuda(&amp;H)"/>
+<menuitem id="33065" text="Visor de text(&amp;x)"/>
+<menuitem id="33048" text="Resetejar Barra d'eines(&amp;R)\tAlt+F8"/>
+<menuitem id="33049" text="Juntar barres d'eines(&amp;D)\tCtrl+F8"/>
+<menuitem id="33053" text="Ocultar Barra d'eines\tF8"/>
+</popup>
+<menuitem id="32898" text="Menu(&amp;M)"/>
+<menuitem id="59393" text="Barra d'estats(&amp;S)"/>
+</popup>
+<popup id="|3" text="Idioma(&amp;L)">
+<menuitem id="40801" text="Per defecte(&amp;D)"/>
+</popup>
+<popup id="|4" text="Document(&amp;D)">
+<menuitem id="32777" text="Primera pàgina(&amp;F)\tHome"/>
+<menuitem id="32778" text="Pàgina Anterior(&amp;P)\tLeft Arrow"/>
+<menuitem id="32779" text="Pàgina següent(&amp;N)\tRight Arrow"/>
+<menuitem id="32780" text="Última pàgina(&amp;L)\tEnd"/>
+<menuitem id="33097" text="Vista prèvia(&amp;V)\tAlt+Left Arrow "/>
+<menuitem id="33098" text="Vista següent(&amp;w)\tAlt+Right Arrow"/>
+<menuitem id="32781" text="Anar a pàgina...(&amp;G)\tShift+Ctrl+N"/>
+</popup>
+<popup id="|5" text="Eines(&amp;T)">
+<menuitem id="32784" text="Eina manual(&amp;H)\tAlt+3"/>
+<menuitem id="32785" text="Eina, desconectar grandària(&amp;O)\tAlt+4"/>
+<menuitem id="32786" text="Eina, conectar grandària(&amp;I)\tAlt+5"/>
+<menuitem id="32977" text="Seleccionar text(&amp;l)\tAlt+6"/>
+<menuitem id="32987" text="Instantània(&amp;S)\tAlt+7"/>
+<menuitem id="32793" text="Visor de text(&amp;V)\tAlt+9"/>
+</popup>
+<popup id="|6" text="&amp;Advanced">
+<popup id="|6|0" text="&amp;Comments Utilities">
+<popup id="|6|0|0" text="&amp;Export comments data">
+<menuitem id="33137" text="To &amp;form data file (FDF) ..."/>
+<menuitem id="33138" text="To &amp;E-mail address ..."/>
+</popup>
+<menuitem id="33139" text="&amp;Import comments data ..."/>
+</popup>
+<menuitem id="33118" text="JavaScript &amp;Console..."/>
+<menuitem id="33117" text="&amp;Document Javascript..."/>
+<popup id="|6|5" text="&amp;Form Utilities">
+<popup id="|6|5|0" text="&amp;Export form data">
+<menuitem id="33132" text="To &amp;form data file (FDF) ..."/>
+<menuitem id="33133" text="To &amp;E-mail address ..."/>
+</popup>
+<menuitem id="33120" text="&amp;Import form data ..."/>
+<menuitem id="33121" text="&amp;Reset form ..."/>
+<menuitem id="33122" text="Set calculation order ..."/>
+<menuitem id="33135" text="Always &amp;Hide Document Message Bar"/>
+</popup>
+</popup>
+<popup id="|7" text="Finestra(&amp;W)">
+<menuitem id="57648" text="Finestra nova(&amp;N)"/>
+<menuitem id="57650" text="cascada(&amp;C)"/>
+<menuitem id="57651" text="mosaic(&amp;T)"/>
+<menuitem id="57649" text="Ordenar icones(&amp;A)"/>
+<menuitem id="57602" text="Tancar(&amp;o)"/>
+<menuitem id="32795" text="Tancar-ho tot(&amp;l)\tCtrl+Shift+W"/>
+</popup>
+<popup id="|8" text="Ajuda(&amp;H)">
+<menuitem id="32969" text="Establir el lector PDF per defecte(&amp;S)"/>
+<menuitem id="33116" text="Check for Updates Now..."/>
+<menuitem id="33136" text="Install Update..."/>
+<menuitem id="32774" text="Pàgina Web Foxit(&amp;H)"/>
+<menuitem id="57664" text="Sobre Foxit Reader...(&amp;A)"/>
+</popup>
+</menu>
+<menu id="159">
+<popup id="|0" text="Barres">
+<menuitem id="33043" text="Arxiu(&amp;F)"/>
+<menuitem id="33044" text="Navegació(&amp;v)"/>
+<menuitem id="33045" text="Rotació(&amp;w)"/>
+<menuitem id="33046" text="Ampliar-Reduir(&amp;Z)"/>
+<menuitem id="33042" text="Bàsic(&amp;s)"/>
+<menuitem id="33104" text="Ajuda(&amp;H)"/>
+<menuitem id="33065" text="Visor de text(&amp;x)"/>
+<menuitem id="33048" text="Resetejar Barra d'eines(&amp;R)\tAlt+F8"/>
+<menuitem id="33049" text="Juntar barres d'eines(&amp;D)\tCtrl+F8"/>
+<menuitem id="33053" text="Ocultar Barra d'eines\tF8"/>
+<menuitem id="32930" text="Advertiment(&amp;A)"/>
+<menuitem id="33134" text="Hide Document &amp;Message Bar"/>
+<menuitem id="32898" text="Barra de menú(&amp;M)"/>
+<menuitem id="59393" text="Barra d'estat(&amp;S)"/>
+</popup>
+</menu>
+<menu id="164">
+<popup id="|0" text="Ajuda">
+<menuitem id="32969" text="Establir el lector PDF per defecte(&amp;S)"/>
+<menuitem id="33116" text="Check for Updates Now..."/>
+<menuitem id="32774" text="Pàgina Web Foxit(&amp;H)"/>
+<menuitem id="57664" text="Sobre Foxit Reader...(&amp;A)"/>
+</popup>
+</menu>
+<menu id="266">
+<popup id="|0" text="Text seleccionat">
+<menuitem id="57634" text="Copiar(&amp;C)\tCtrl+C"/>
+</popup>
+</menu>
+<menu id="245">
+<popup id="|0" text="Veure(&amp;V)">
+<menuitem id="32782" text="Marcador(&amp;B)\tAlt+1"/>
+<popup id="|0|2" text="Eines de pantalla(&amp;c)">
+<menuitem id="32784" text="Eina manual(&amp;H)\tAlt+3"/>
+<menuitem id="32785" text="Desactiva Zoom(&amp;O)\tAlt+4"/>
+<menuitem id="32786" text="Activa Zoom(&amp;I)\tAlt+5"/>
+<menuitem id="32977" text="Seleccionar text(&amp;S)\tAlt+6"/>
+<menuitem id="32987" text="Instantània(&amp;S)\tAlt+7"/>
+</popup>
+<menuitem id="32930" text="Advertiment(&amp;A)"/>
+<menuitem id="32787" text="Ampliar +(&amp;I)\tCtrl+Num +"/>
+<menuitem id="32788" text="reduir -(&amp;O)\tCtrl+Num -"/>
+<menuitem id="32789" text="Grandària a...(&amp;T)\tCtrl+M"/>
+<menuitem id="32790" text="Tamany actual(&amp;A)\tCtrl+1"/>
+<menuitem id="32791" text="Ajustar pàgina(&amp;P)\tCtrl+2"/>
+<menuitem id="32792" text="Ajustar amplada(&amp;W)\tCtrl+3"/>
+<popup id="|0|14" text="Format de la pàgina(&amp;y)">
+<menuitem id="32925" text="Una pàgina(&amp;g)"/>
+<menuitem id="32926" text="Continuat(&amp;C)"/>
+<menuitem id="32938" text="Dues cares(&amp;F)"/>
+<menuitem id="32939" text="Dues cares continuades(&amp;t)"/>
+</popup>
+<popup id="|0|16" text="Rotació(&amp;V)">
+<menuitem id="32935" text="Sentit agulles rellotge(&amp;C)\tShift+Ctrl+Plus"/>
+<menuitem id="32941" text="Sentit invers agulles rellotge(&amp;w)\tShift+Ctrl+Minus"/>
+</popup>
+<menuitem id="32942" text="Vista Inversa(&amp;R)"/>
+</popup>
+</menu>
+<menu id="623">
+<popup id="|0" text="Veure el Text">
+<menuitem id="57643" text="Desfer(&amp;U)\tCtrl+Z"/>
+<menuitem id="57635" text="Tallar(&amp;t)\tCtrl+X"/>
+<menuitem id="57634" text="Copiar(&amp;C)\tCtrl+C"/>
+<menuitem id="57637" text="Enganxar(&amp;P)\tCtrl+V"/>
+<menuitem id="32901" text="Esborrar(&amp;D)\tDel"/>
+<menuitem id="57636" text="Trobar...(&amp;F)\tCtrl+F"/>
+<menuitem id="32903" text="Buscar següent...(&amp;N)\tF3"/>
+<menuitem id="57641" text="Substituir...(&amp;R)\tCtrl+H"/>
+<menuitem id="57642" text="Seleccionar-ho tot(&amp;A)\tCtrl+A"/>
+</popup>
+</menu>
+<menu id="720">
+<popup id="|0" text="Veure el Text">
+<menuitem id="57634" text="Copiar(&amp;C)\tCtrl+C"/>
+<menuitem id="57636" text="Trobar...(&amp;F)\tCtrl+F"/>
+<menuitem id="32903" text="Buscar següent...(&amp;N)\tF3"/>
+<menuitem id="57642" text="Seleccionar-ho tot(&amp;A)\tCtrl+A"/>
+</popup>
+</menu>
+<menu id="653">
+<popup id="|0" text="Barra d'eines">
+<popup id="|0|0" text="Visualitzar etiquetes botons">
+<menuitem id="33050" text="Etiquetes per defecte(&amp;D)"/>
+<menuitem id="33051" text="Totes les etiquetes(&amp;A)"/>
+<menuitem id="33052" text="Sense etiquetes(&amp;N)"/>
+</popup>
+</popup>
+</menu>
+<menu id="163">
+<popup id="|0" text="Veure(&amp;V)">
+<menuitem id="32782" text="Marcador(&amp;B)\tAlt+1"/>
+<menuitem id="32783" text="Pantalla Sencera(&amp;F)\tAlt+2"/>
+<popup id="|0|2" text="Eines(&amp;l)">
+<menuitem id="32784" text="Eina manual(&amp;H)\tAlt+3"/>
+<menuitem id="32785" text="Desactiva Zoom(&amp;O)\tAlt+4"/>
+<menuitem id="32786" text="Activa Zoom(&amp;I)\tAlt+5"/>
+<menuitem id="32977" text="Seleccionar text(&amp;S)\tAlt+6"/>
+<menuitem id="32987" text="Instantània(&amp;S)\tAlt+7"/>
+<menuitem id="32793" text="Visor de text(&amp;V)\tAlt+9"/>
+</popup>
+<menuitem id="32787" text="Ampliar +(&amp;I)\tCtrl+Num +"/>
+<menuitem id="32788" text="reduir -(&amp;O)\tCtrl+Num -"/>
+<menuitem id="32789" text="Grandària a...(&amp;T)\tCtrl+M"/>
+<menuitem id="32790" text="Tamany actual(&amp;A)\tCtrl+1"/>
+<menuitem id="32791" text="Ajustar pàgina(&amp;P)\tCtrl+2"/>
+<menuitem id="32792" text="Ajustar amplada(&amp;W)\tCtrl+3"/>
+<popup id="|0|12" text="Format de la pàgina(&amp;y)">
+<menuitem id="32925" text="Una pàgina(&amp;g)"/>
+<menuitem id="32926" text="Continuat(&amp;C)"/>
+<menuitem id="32938" text="Dues cares(&amp;F)"/>
+<menuitem id="32939" text="Dues cares continuades(&amp;t)"/>
+</popup>
+<popup id="|0|14" text="Rotació(&amp;V)">
+<menuitem id="32935" text="Sentit agulles rellotge(&amp;C)\tShift+Ctrl+Plus"/>
+<menuitem id="32941" text="Sentit invers agulles rellotge(&amp;w)\tShift+Ctrl+Minus"/>
+</popup>
+<menuitem id="32942" text="Vista Inversa(&amp;R)"/>
+<menuitem id="32930" text="Advertiment(&amp;A)"/>
+<popup id="|0|20" text="Barra d'eines(&amp;T)">
+<menuitem id="33043" text="Arxiu(&amp;F)"/>
+<menuitem id="33044" text="Navegació(&amp;v)"/>
+<menuitem id="33045" text="Rotació(&amp;w)"/>
+<menuitem id="33046" text="Ampliar-Reduir(&amp;Z)"/>
+<menuitem id="33042" text="Bàsic(&amp;s)"/>
+<menuitem id="33104" text="Ajuda(&amp;H)"/>
+<menuitem id="33065" text="Visor de text(&amp;x)"/>
+<menuitem id="33048" text="Resetejar Barra d'eines(&amp;R)\tAlt+F8"/>
+<menuitem id="33049" text="Juntar barres d'eines(&amp;D)\tCtrl+F8"/>
+<menuitem id="33053" text="Ocultar Barra d'eines\tF8"/>
+</popup>
+<menuitem id="59393" text="Barra d'estats(&amp;S)"/>
+<menuitem id="32898" text="Menu(&amp;M)"/>
+</popup>
+</menu>
+<menu id="160">
+<popup id="|0" text="Apropa">
+<menuitem id="32865" text="1600 %"/>
+<menuitem id="32866" text="800 %"/>
+<menuitem id="32867" text="400 %"/>
+<menuitem id="32868" text="200 %"/>
+<menuitem id="32869" text="150 %"/>
+<menuitem id="32870" text="125 %"/>
+<menuitem id="32871" text="100 %"/>
+</popup>
+</menu>
+<menu id="161">
+<popup id="|0" text="Reduir">
+<menuitem id="32871" text="100 %"/>
+<menuitem id="32873" text="50 %"/>
+<menuitem id="32874" text="25 %"/>
+<menuitem id="32875" text="12,5 %"/>
+<menuitem id="32876" text="8,33 %"/>
+</popup>
+</menu>
+<menu id="129">
+<popup id="|1" text="Arxiu(&amp;F)">
+<menuitem id="57601" text="Obrir...(&amp;O)\tCtrl+O"/>
+<menuitem id="33111" text="Convertir a PDF...(&amp;C)"/>
+<menuitem id="57602" text="Tancar(&amp;C)\tCtrl+W"/>
+<menuitem id="57603" text="Desar\tCtrl+S"/>
+<menuitem id="32932" text="Anomenar i desar(&amp;A)\tCtrl+Shift+S"/>
+<menuitem id="57607" text="Imprimir...(&amp;P)\tCtrl+P"/>
+<menuitem id="57606" text="Conf.Impresora...(&amp;r)"/>
+<menuitem id="57616" text="Arxiu recent"/>
+<menuitem id="32776" text="Propietats...(&amp;t)"/>
+<menuitem id="57665" text="Sortir(&amp;x)\tCtrl+Q"/>
+</popup>
+<popup id="|2" text="Editar(&amp;E)">
+<menuitem id="33112" text="Modificar Contingut...(&amp;M)"/>
+<menuitem id="57634" text="Copiar(&amp;C)\tCtrl+C"/>
+<menuitem id="57636" text="Cerca texte(&amp;F)\tCtrl+F"/>
+<menuitem id="32903" text="Cerca següent(&amp;N)\tF3"/>
+<menuitem id="32985" text="Preferències...(&amp;P)\tCtrl+K"/>
+</popup>
+<popup id="|3" text="Veure(&amp;V)">
+<menuitem id="32782" text="Marcador(&amp;B)\tAlt+1"/>
+<menuitem id="32783" text="Pantalla Sencera(&amp;F)\tAlt+2"/>
+<menuitem id="32787" text="Ampliar +(&amp;I)\tCtrl+Num +"/>
+<menuitem id="32788" text="reduir -(&amp;O)\tCtrl+Num -"/>
+<menuitem id="32789" text="Grandària a...(&amp;T)\tCtrl+M"/>
+<menuitem id="32790" text="Tamany actual(&amp;A)\tCtrl+1"/>
+<menuitem id="32791" text="Ajustar pàgina(&amp;P)\tCtrl+2"/>
+<menuitem id="32792" text="Ajustar amplada(&amp;W)\tCtrl+3"/>
+<popup id="|3|12" text="Format de la pàgina(&amp;y)">
+<menuitem id="32925" text="Una pàgina(&amp;g)"/>
+<menuitem id="32926" text="Continuat(&amp;C)"/>
+<menuitem id="32938" text="Dues cares(&amp;F)"/>
+<menuitem id="32939" text="Dues cares continuades(&amp;t)"/>
+</popup>
+<popup id="|3|14" text="Rotació(&amp;V)">
+<menuitem id="32935" text="Sentit agulles rellotge(&amp;C)\tShift+Ctrl+Plus"/>
+<menuitem id="32941" text="Sentit invers agulles rellotge(&amp;w)\tShift+Ctrl+Minus"/>
+</popup>
+<menuitem id="32942" text="Vista Inversa(&amp;R)"/>
+<menuitem id="32930" text="Advertiment(&amp;A)"/>
+<menuitem id="33134" text="Hide Document &amp;Message Bar"/>
+<popup id="|3|22" text="Barra d'eines(&amp;T)">
+<menuitem id="33043" text="Arxiu(&amp;F)"/>
+<menuitem id="33044" text="Navegació(&amp;v)"/>
+<menuitem id="33045" text="Rotació(&amp;w)"/>
+<menuitem id="33046" text="Ampliar-Reduir(&amp;Z)"/>
+<menuitem id="33042" text="Bàsic(&amp;s)"/>
+<menuitem id="33104" text="Ajuda(&amp;H)"/>
+<menuitem id="33065" text="Visor de text(&amp;x)"/>
+<menuitem id="33048" text="Resetejar Barra d'eines(&amp;R)\tAlt+F8"/>
+<menuitem id="33049" text="Juntar barres d'eines(&amp;D)\tCtrl+F8"/>
+<menuitem id="33053" text="Ocultar Barra d'eines\tF8"/>
+</popup>
+<menuitem id="32898" text="Menu(&amp;M)"/>
+<menuitem id="59393" text="Barra d'estats(&amp;S)"/>
+</popup>
+<popup id="|4" text="Idioma(&amp;L)">
+<menuitem id="40801" text="Per defecte(&amp;D)"/>
+</popup>
+<popup id="|5" text="Document(&amp;D)">
+<menuitem id="32777" text="Primera pàgina(&amp;F)\tHome"/>
+<menuitem id="32778" text="Pàgina Anterior(&amp;P)\tLeft Arrow"/>
+<menuitem id="32779" text="Pàgina següent(&amp;N)\tRight Arrow"/>
+<menuitem id="32780" text="Última pàgina(&amp;L)\tEnd"/>
+<menuitem id="33097" text="Vista prèvia(&amp;V)\tAlt+Left Arrow "/>
+<menuitem id="33098" text="Vista següent(&amp;w)\tAlt+Right Arrow"/>
+<menuitem id="32781" text="Anar a pàgina...(&amp;G)\tShift+Ctrl+N"/>
+</popup>
+<popup id="|6" text="Eines(&amp;T)">
+<menuitem id="32784" text="Eina manual(&amp;H)\tAlt+3"/>
+<menuitem id="32785" text="Eina, desconectar grandària(&amp;O)\tAlt+4"/>
+<menuitem id="32786" text="Eina, conectar grandària(&amp;I)\tAlt+5"/>
+<menuitem id="32977" text="Seleccionar text(&amp;l)\tAlt+6"/>
+<menuitem id="32987" text="Instantània(&amp;S)\tAlt+7"/>
+<menuitem id="32793" text="Visor de text(&amp;V)\tAlt+9"/>
+</popup>
+<popup id="|7" text="&amp;Advanced">
+<popup id="|7|0" text="&amp;Comments Utilities">
+<popup id="|7|0|0" text="&amp;Export comments data">
+<menuitem id="33137" text="To &amp;form data file (FDF) ..."/>
+<menuitem id="33138" text="To &amp;E-mail address ..."/>
+</popup>
+<menuitem id="33139" text="&amp;Import comments data ..."/>
+</popup>
+<menuitem id="33118" text="JavaScript &amp;Console..."/>
+<menuitem id="33117" text="Document Javascript..."/>
+<popup id="|7|5" text="&amp;Form Utilities">
+<popup id="|7|5|0" text="&amp;Export form data">
+<menuitem id="33132" text="To &amp;form data file (FDF) ..."/>
+<menuitem id="33133" text="To &amp;E-mail address ..."/>
+</popup>
+<menuitem id="33120" text="&amp;Import form data from ..."/>
+<menuitem id="33121" text="&amp;Reset form ..."/>
+<menuitem id="33122" text="Set calculation order ..."/>
+<menuitem id="33135" text="Always &amp;Hide Document Message Bar"/>
+</popup>
+</popup>
+<popup id="|8" text="Finestra(&amp;W)">
+<menuitem id="57648" text="Finestra nova(&amp;N)"/>
+<menuitem id="57650" text="cascada(&amp;C)"/>
+<menuitem id="57651" text="mosaic(&amp;T)"/>
+<menuitem id="57649" text="Ordenar icones(&amp;A)"/>
+<menuitem id="57602" text="Tancar(&amp;o)"/>
+<menuitem id="32795" text="Tancar-ho tot(&amp;l)\tCtrl+Shift+W"/>
+</popup>
+<popup id="|9" text="Ajuda(&amp;H)">
+<menuitem id="32969" text="Establir el lector PDF per defecte(&amp;S)"/>
+<menuitem id="33116" text="Check for Updates Now..."/>
+<menuitem id="33136" text="Install Update..."/>
+<menuitem id="32774" text="Pàgina Web Foxit(&amp;H)"/>
+<menuitem id="57664" text="Sobre Foxit Reader...(&amp;A)"/>
+</popup>
+</menu>
+<menu id="209">
+<popup id="|0" text="Arxiu(&amp;F)">
+<menuitem id="57601" text="Obrir...(&amp;O)\tCtrl+O"/>
+<menuitem id="57602" text="Tancar(&amp;C)\tCtrl+W"/>
+<menuitem id="57603" text="Desar\tCtrl+S"/>
+<menuitem id="32932" text="Anomenar i desar(&amp;A)\tCtrl+Shift+S"/>
+<menuitem id="57607" text="Imprimir...(&amp;P)\tCtrl+P"/>
+<menuitem id="57606" text="Conf.Impresora...(&amp;r)"/>
+<menuitem id="57616" text="Arxiu recent"/>
+<menuitem id="32776" text="Propietats...(&amp;t)"/>
+<menuitem id="57665" text="Sortir(&amp;x)\tCtrl+Q"/>
+</popup>
+<popup id="|1" text="Editar(&amp;E)">
+<menuitem id="57634" text="Copiar(&amp;C)\tCtrl+C"/>
+<menuitem id="57636" text="Cerca texte(&amp;F)\tCtrl+F"/>
+<menuitem id="32903" text="Cerca següent(&amp;N)\tF3"/>
+<menuitem id="32985" text="Preferències...(&amp;P)\tCtrl+K"/>
+</popup>
+<popup id="|2" text="Veure(&amp;V)">
+<menuitem id="32782" text="Marcador(&amp;B)\tAlt+1"/>
+<menuitem id="32783" text="Pantalla Sencera(&amp;F)\tAlt+2"/>
+<menuitem id="32787" text="Ampliar +(&amp;I)\tCtrl+Num +"/>
+<menuitem id="32788" text="reduir -(&amp;O)\tCtrl+Num -"/>
+<menuitem id="32789" text="Grandària a...(&amp;T)\tCtrl+M"/>
+<menuitem id="32790" text="Tamany actual(&amp;A)\tCtrl+1"/>
+<menuitem id="32791" text="Ajustar pàgina(&amp;P)\tCtrl+2"/>
+<menuitem id="32792" text="Ajustar amplada(&amp;W)\tCtrl+3"/>
+<popup id="|2|12" text="Format de la pàgina(&amp;y)">
+<menuitem id="32925" text="Una pàgina(&amp;g)"/>
+<menuitem id="32926" text="Continuat(&amp;C)"/>
+<menuitem id="32938" text="Dues cares(&amp;F)"/>
+<menuitem id="32939" text="Dues cares continuades(&amp;t)"/>
+</popup>
+<popup id="|2|14" text="Rotació(&amp;V)">
+<menuitem id="32935" text="Sentit agulles rellotge(&amp;C)\tShift+Ctrl+Plus"/>
+<menuitem id="32941" text="Sentit invers agulles rellotge(&amp;w)\tShift+Ctrl+Minus"/>
+</popup>
+<menuitem id="32942" text="Vista Inversa(&amp;R)"/>
+<menuitem id="32930" text="Advertiment(&amp;A)"/>
+<popup id="|2|20" text="Barra d'eines(&amp;T)">
+<menuitem id="33043" text="Arxiu(&amp;F)"/>
+<menuitem id="33044" text="Navegació(&amp;v)"/>
+<menuitem id="33045" text="Rotació(&amp;w)"/>
+<menuitem id="33046" text="Ampliar-Reduir(&amp;Z)"/>
+<menuitem id="33042" text="Bàsic(&amp;s)"/>
+<menuitem id="33104" text="Ajuda(&amp;H)"/>
+<menuitem id="33065" text="Visor de text(&amp;x)"/>
+<menuitem id="33048" text="Resetejar Barra d'eines(&amp;R)\tAlt+F8"/>
+<menuitem id="33049" text="Juntar barres d'eines(&amp;D)\tCtrl+F8"/>
+<menuitem id="33053" text="Ocultar Barra d'eines\tF8"/>
+</popup>
+<menuitem id="32898" text="Menu(&amp;M)"/>
+<menuitem id="59393" text="Barra d'estats(&amp;S)"/>
+</popup>
+<popup id="|3" text="Document(&amp;D)">
+<menuitem id="32777" text="Primera pàgina(&amp;F)\tHome"/>
+<menuitem id="32778" text="Pàgina Anterior(&amp;P)\tLeft Arrow"/>
+<menuitem id="32779" text="Pàgina següent(&amp;N)\tRight Arrow"/>
+<menuitem id="32780" text="Última pàgina(&amp;L)\tEnd"/>
+<menuitem id="33097" text="Vista prèvia(&amp;V)\tAlt+Left Arrow "/>
+<menuitem id="33098" text="Vista següent(&amp;w)\tAlt+Right Arrow"/>
+<menuitem id="32781" text="Anar a pàgina...(&amp;G)\tShift+Ctrl+N"/>
+</popup>
+<popup id="|4" text="Eines(&amp;T)">
+<menuitem id="32784" text="Eina manual(&amp;H)\tAlt+3"/>
+<menuitem id="32785" text="Eina, desconectar grandària(&amp;O)\tAlt+4"/>
+<menuitem id="32786" text="Eina, conectar grandària(&amp;I)\tAlt+5"/>
+<menuitem id="32977" text="Seleccionar text(&amp;l)\tAlt+6"/>
+<menuitem id="32987" text="Instantània(&amp;S)\tAlt+7"/>
+<menuitem id="32793" text="Visor de text(&amp;V)\tAlt+9"/>
+</popup>
+<popup id="|5" text="Finestra(&amp;W)">
+<menuitem id="57648" text="Finestra nova(&amp;N)"/>
+<menuitem id="57650" text="cascada(&amp;C)"/>
+<menuitem id="57651" text="mosaic(&amp;T)"/>
+<menuitem id="57649" text="Ordenar icones(&amp;A)"/>
+<menuitem id="57602" text="Tancar(&amp;o)"/>
+<menuitem id="32795" text="Tancar-ho tot(&amp;l)\tCtrl+Shift+W"/>
+</popup>
+<popup id="|6" text="Ajuda(&amp;H)">
+<menuitem id="32969" text="Establir el lector PDF per defecte(&amp;S)"/>
+<menuitem id="32774" text="Pàgina Web Foxit(&amp;H)"/>
+<menuitem id="57664" text="Sobre Foxit Reader...(&amp;A)"/>
+</popup>
+</menu>
+<menu id="205">
+<popup id="|0" text="Arxiu(&amp;F)">
+<menuitem id="57601" text="Obrir...(&amp;O)\tCtrl+O"/>
+<menuitem id="57602" text="Tancar(&amp;C)\tCtrl+W"/>
+<menuitem id="57603" text="Desar\tCtrl+S"/>
+<menuitem id="32932" text="Anomenar i desar(&amp;A)\tCtrl+Shift+S"/>
+<menuitem id="57607" text="Imprimir...(&amp;P)\tCtrl+P"/>
+<menuitem id="57606" text="Conf.Impresora...(&amp;r)"/>
+<menuitem id="57616" text="Arxiu recent"/>
+<menuitem id="32776" text="Propietats...(&amp;t)"/>
+<menuitem id="57665" text="Sortir(&amp;x)\tCtrl+Q"/>
+</popup>
+<popup id="|1" text="Editar(&amp;E)">
+<menuitem id="57634" text="Copiar(&amp;C)\tCtrl+C"/>
+<menuitem id="57636" text="Cerca texte(&amp;F)\tCtrl+F"/>
+<menuitem id="32903" text="Cerca següent(&amp;N)\tF3"/>
+<menuitem id="32985" text="Preferències...(&amp;P)\tCtrl+K"/>
+</popup>
+<popup id="|2" text="Veure(&amp;V)">
+<menuitem id="32782" text="Marcador(&amp;B)\tAlt+1"/>
+<menuitem id="32783" text="Pantalla Sencera(&amp;F)\tAlt+2"/>
+<menuitem id="32787" text="Ampliar +(&amp;I)\tCtrl+Num +"/>
+<menuitem id="32788" text="reduir -(&amp;O)\tCtrl+Num -"/>
+<menuitem id="32789" text="Grandària a...(&amp;T)\tCtrl+M"/>
+<menuitem id="32790" text="Tamany actual(&amp;A)\tCtrl+1"/>
+<menuitem id="32791" text="Ajustar pàgina(&amp;P)\tCtrl+2"/>
+<menuitem id="32792" text="Ajustar amplada(&amp;W)\tCtrl+3"/>
+<popup id="|2|12" text="Format de la pàgina(&amp;y)">
+<menuitem id="32925" text="Una pàgina(&amp;g)"/>
+<menuitem id="32926" text="Continuat(&amp;C)"/>
+<menuitem id="32938" text="Dues cares(&amp;F)"/>
+<menuitem id="32939" text="Dues cares continuades(&amp;t)"/>
+</popup>
+<popup id="|2|14" text="Rotació(&amp;V)">
+<menuitem id="32935" text="Sentit agulles rellotge(&amp;C)\tShift+Ctrl+Plus"/>
+<menuitem id="32941" text="Sentit invers agulles rellotge(&amp;w)\tShift+Ctrl+Minus"/>
+</popup>
+<menuitem id="32942" text="Vista Inversa(&amp;R)"/>
+<menuitem id="32930" text="Advertiment(&amp;A)"/>
+<popup id="|2|20" text="Barra d'eines(&amp;T)">
+<menuitem id="33043" text="Arxiu(&amp;F)"/>
+<menuitem id="33044" text="Navegació(&amp;v)"/>
+<menuitem id="33045" text="Rotació(&amp;w)"/>
+<menuitem id="33046" text="Ampliar-Reduir(&amp;Z)"/>
+<menuitem id="33042" text="Bàsic(&amp;s)"/>
+<menuitem id="33104" text="Ajuda(&amp;H)"/>
+<menuitem id="33065" text="Visor de text(&amp;x)"/>
+<menuitem id="33048" text="Resetejar Barra d'eines(&amp;R)\tAlt+F8"/>
+<menuitem id="33049" text="Juntar barres d'eines(&amp;D)\tCtrl+F8"/>
+<menuitem id="33053" text="Ocultar Barra d'eines\tF8"/>
+</popup>
+<menuitem id="32898" text="Menu(&amp;M)"/>
+<menuitem id="59393" text="Barra d'estats(&amp;S)"/>
+</popup>
+<popup id="|3" text="Document(&amp;D)">
+<menuitem id="32777" text="Primera pàgina(&amp;F)\tHome"/>
+<menuitem id="32778" text="Pàgina Anterior(&amp;P)\tLeft Arrow"/>
+<menuitem id="32779" text="Pàgina següent(&amp;N)\tRight Arrow"/>
+<menuitem id="32780" text="Última pàgina(&amp;L)\tEnd"/>
+<menuitem id="33097" text="Vista prèvia(&amp;V)\tAlt+Left Arrow "/>
+<menuitem id="33098" text="Vista següent(&amp;w)\tAlt+Right Arrow"/>
+<menuitem id="32781" text="Anar a pàgina...(&amp;G)\tShift+Ctrl+N"/>
+</popup>
+<popup id="|4" text="Eines(&amp;T)">
+<menuitem id="32784" text="Eina manual(&amp;H)\tAlt+3"/>
+<menuitem id="32785" text="Eina, desconectar grandària(&amp;O)\tAlt+4"/>
+<menuitem id="32786" text="Eina, conectar grandària(&amp;I)\tAlt+5"/>
+<menuitem id="32977" text="Seleccionar text(&amp;l)\tAlt+6"/>
+<menuitem id="32987" text="Instantània(&amp;S)\tAlt+7"/>
+<menuitem id="32793" text="Visor de text(&amp;V)\tAlt+9"/>
+</popup>
+<popup id="|5" text="Finestra(&amp;W)">
+<menuitem id="57648" text="Finestra nova(&amp;N)"/>
+<menuitem id="57650" text="cascada(&amp;C)"/>
+<menuitem id="57651" text="mosaic(&amp;T)"/>
+<menuitem id="57649" text="Ordenar icones(&amp;A)"/>
+<menuitem id="57602" text="Tancar(&amp;o)"/>
+<menuitem id="32795" text="Tancar-ho tot(&amp;l)\tCtrl+Shift+W"/>
+</popup>
+<popup id="|6" text="Ajuda(&amp;H)">
+<menuitem id="32969" text="Establir el lector PDF per defecte(&amp;S)"/>
+<menuitem id="32774" text="Pàgina Web Foxit(&amp;H)"/>
+<menuitem id="57664" text="Sobre Foxit Reader...(&amp;A)"/>
+</popup>
+</menu>
+<menu id="9032">
+<popup id="|0" text="Zoom Horitzontal">
+<menuitem id="9061" text="200 %"/>
+<menuitem id="9067" text="150 %"/>
+<menuitem id="9066" text="125 %"/>
+<menuitem id="9062" text="100 %"/>
+<menuitem id="9063" text="75 %"/>
+<menuitem id="9064" text="50 %"/>
+<menuitem id="9065" text="Més..."/>
+</popup>
+</menu>
+<menu id="828">
+<popup id="|0" text="highlight">
+<menuitem id="33131" text="&amp;All Fields"/>
+<menuitem id="33129" text="&amp;Combo Box"/>
+<menuitem id="33125" text="C&amp;heck Box"/>
+<menuitem id="33130" text="&amp;List Box"/>
+<menuitem id="33126" text="P&amp;ush Button"/>
+<menuitem id="33127" text="&amp;Radio Button"/>
+<menuitem id="33128" text="&amp;Text Field"/>
+<menuitem id="33134" text="Hide Document &amp;Message Bar"/>
+</popup>
+</menu>
+<menu id="10002">
+<popup id="|0" text="Annot">
+<popup id="|0|0" text="&amp;Set Status">
+<popup id="|0|0|0" text="&amp;Review">
+<menuitem id="10032" text="&amp;None"/>
+<menuitem id="10033" text="&amp;Accepted"/>
+<menuitem id="10034" text="&amp;Rejected"/>
+<menuitem id="10035" text="&amp;Cancelled"/>
+<menuitem id="10036" text="C&amp;ompleted"/>
+</popup>
+<popup id="|0|0|1" text="&amp;Migration">
+<menuitem id="10037" text="&amp;None"/>
+<menuitem id="10038" text="N&amp;ot Confirmed"/>
+<menuitem id="10039" text="&amp;Confirmed"/>
+</popup>
+</popup>
+<menuitem id="10101" text="&amp;Mark with Checkmark"/>
+<menuitem id="10115" text="Remo&amp;ve Checkmark"/>
+<menuitem id="10109" text="&amp;Open Popup Note"/>
+<menuitem id="10113" text="&amp;Close Popup Note"/>
+<menuitem id="10040" text="&amp;Reset Popup Note"/>
+<menuitem id="10041" text="&amp;Delete"/>
+<menuitem id="10110" text="Repl&amp;y"/>
+<menuitem id="10099" text="M&amp;erge"/>
+<menuitem id="10112" text="&amp;Flip"/>
+<menuitem id="10100" text="&amp;Group"/>
+<menuitem id="10108" text="&amp;Ungroup"/>
+<menuitem id="10111" text="Se&amp;t Current Properties as Default"/>
+<menuitem id="10042" text="O&amp;pen Properties ..."/>
+<menuitem id="10114" text="C&amp;lose Properties"/>
+</popup>
+</menu>
+<menu id="5000">
+<popup id="|0" text="_ITEMTITLE">
+<menuitem id="5006" text="&amp;Reply this topic"/>
+<menuitem id="5007" text="&amp;Delete this topic"/>
+</popup>
+</menu>
+</Menus>
+<Dialogs>
+<Dialog id="147">
+<dlgitem id="1002" text="Guardar tot el document"/>
+<dlgitem id="1003" text="Guardar la pàgina actual"/>
+<dlgitem id="1004" text="Guarda-la com a..."/>
+<dlgitem id="1191" text="a"/>
+<dlgitem id="1190" text="Guarda el..."/>
+</Dialog>
+<Dialog id="727" text="Progressió">
+<dlgitem id="2" text="Cancel·lar"/>
+<dlgitem id="1256" text="Progressió 1"/>
+<dlgitem id="1255" text="Recerca..."/>
+</Dialog>
+<Dialog id="274" text="Trobar text...">
+<dlgitem id="1192" text="Troba...(&amp;n)"/>
+<dlgitem id="1067" text="Només Paraula Complerta(&amp;w)"/>
+<dlgitem id="1068" text="Paraula Exacte(&amp;c)"/>
+<dlgitem id="1193" text="Direcció"/>
+<dlgitem id="1069" text="Amunt(&amp;U)"/>
+<dlgitem id="1070" text="Avall(&amp;D)"/>
+<dlgitem id="1153" text="Trobar text(&amp;F)"/>
+<dlgitem id="2" text="Cancel·lar(&amp;C)"/>
+</Dialog>
+<Dialog id="157" text="Anar a la pagina">
+<dlgitem id="1194" text="Pàgina(&amp;P)"/>
+<dlgitem id="1195" text="de"/>
+<dlgitem id="1" text="Ok"/>
+<dlgitem id="2" text="Cancel·lar"/>
+</Dialog>
+<Dialog id="130" text="Contrasenya">
+<dlgitem id="1196" text="Entrar contrasenya"/>
+<dlgitem id="1" text="Ok"/>
+<dlgitem id="2" text="Cancel·lar"/>
+<dlgitem id="1121" text="Aquest arxiu està protegit. Introdueixi una contrasenya vàlida per a obrir el document"/>
+</Dialog>
+<Dialog id="276">
+<dlgitem id="1197" text="Opcions de Color pel Document"/>
+<dlgitem id="1074" text="Canvia els Colors del Document(&amp;R)"/>
+<dlgitem id="1075" text="Utilitza la Configuració de Color de Windows(&amp;W)"/>
+<dlgitem id="1076" text="Colors Personalitzats(&amp;C)"/>
+<dlgitem id="1102" text="Peu de Pàgina(&amp;B)"/>
+<dlgitem id="1103" text="Document de Text(&amp;T)"/>
+<dlgitem id="1078" text="Canvia només el color que sigui blanc o negre(&amp;o)"/>
+</Dialog>
+<Dialog id="300">
+<dlgitem id="1198" text="Selecció"/>
+<dlgitem id="1108" text="Utilitza la resolució predifinida per la Previsualització(&amp;n)"/>
+<dlgitem id="1200" text="Resolució(&amp;u)"/>
+<dlgitem id="1199" text="Impressora"/>
+<dlgitem id="1253" text="Imprimeix text i gràfics (ignora les fonts substituïdes)(&amp;g)"/>
+</Dialog>
+<Dialog id="278">
+<dlgitem id="1201" text="Mostra la Pàgina"/>
+<dlgitem id="1202" text="Format de pàgina per defecte(&amp;a)"/>
+<dlgitem id="1101" text="Mostra la graella de transparència(&amp;t)"/>
+<dlgitem id="1105" text="Aparença personalitzada(&amp;c)"/>
+<dlgitem id="1204" text="Pàgines"/>
+<dlgitem id="1252" text="Marge Personalitzat(&amp;M)"/>
+<dlgitem id="1205" text="Píxels"/>
+<dlgitem id="1111" text="Mostra Text Optimitzat per Pantalles LCD"/>
+<dlgitem id="1203" text="Augment"/>
+<dlgitem id="1206" text="Zoom per defecte(&amp;z)"/>
+<dlgitem id="1207" text="Zoom acotat a Pantalla(&amp;V)"/>
+</Dialog>
+<Dialog id="275" text="Preferències">
+<dlgitem id="1" text="Ok"/>
+<dlgitem id="2" text="Cancel·lar"/>
+<dlgitem id="1104" text="Objecte"/>
+</Dialog>
+<Dialog id="778" text="Progressió">
+<dlgitem id="1152" text="Progressió 1"/>
+<dlgitem id="1255" text="Imprimint..."/>
+<dlgitem id="2" text="Cancel·lar"/>
+</Dialog>
+<Dialog id="530" text="Impressora">
+<dlgitem id="1199" text="Impressora"/>
+<dlgitem id="1208" text="Nom(&amp;N)"/>
+<dlgitem id="1120" text="Propietats(&amp;P)"/>
+<dlgitem id="1209" text="Estat"/>
+<dlgitem id="1141" text="Preparat"/>
+<dlgitem id="1122" text="Imprimir en un fixter...(&amp;f)"/>
+<dlgitem id="1210" text="Tipus"/>
+<dlgitem id="1142" text="Impressora Foxit PDF"/>
+<dlgitem id="1139" text="Consells Impressió(&amp;T)"/>
+<dlgitem id="1140" text="Avançat(&amp;d)"/>
+<dlgitem id="1211" text="Camp Impressió"/>
+<dlgitem id="1123" text="Tot(&amp;A)"/>
+<dlgitem id="1127" text="Vista actual(&amp;v)"/>
+<dlgitem id="1130" text="Pàgina actual(&amp;u)"/>
+<dlgitem id="1216" text="Des de pàgina:(&amp;g)"/>
+<dlgitem id="1191" text="fins a:(&amp;t)"/>
+<dlgitem id="1212" text="Subconjunt(&amp;b)"/>
+<dlgitem id="1226" text="Inverteix les pàgines(&amp;e)"/>
+<dlgitem id="1213" text="Impressió Manual"/>
+<dlgitem id="1214" text="Còpies:(&amp;C)"/>
+<dlgitem id="1163" text="Marges(&amp;M)"/>
+<dlgitem id="1228" text="a"/>
+<dlgitem id="1229" text="Intercalar(&amp;o)"/>
+<dlgitem id="1215" text="Escalar Pàgina(&amp;S)"/>
+<dlgitem id="1217" text="Arreglar la Pàgina(&amp;r)"/>
+<dlgitem id="1219" text="Rotació pàgina(&amp;R)"/>
+<dlgitem id="1164" text="Composició de Pàgina(&amp;d)"/>
+<dlgitem id="1165" text="Pàgines per fulla(&amp;s)"/>
+<dlgitem id="1166" text="per(&amp;y)"/>
+<dlgitem id="1133" text="Auto-rotació(&amp;R)"/>
+<dlgitem id="1151" text="Auto-centrat(&amp;t)"/>
+<dlgitem id="1156" text="Impremeix els Marges(&amp;B)"/>
+<dlgitem id="1221" text="Imprimeix el...(&amp;W)"/>
+<dlgitem id="1135" text="Especifica el tipus de Pàgina per la mida del PDF(&amp;z)"/>
+<dlgitem id="1154" text="Previsualització"/>
+<dlgitem id="1222" text="Document"/>
+<dlgitem id="1223" text="Paper"/>
+<dlgitem id="1225" text="Unitats"/>
+<dlgitem id="1144" text="Estàtic"/>
+<dlgitem id="1" text="Ok"/>
+<dlgitem id="2" text="Cancel·lar"/>
+<dlgitem id="1143" text="Visualitzar pàgina"/>
+</Dialog>
+<Dialog id="791" text="Lector Foxit">
+<dlgitem id="1" text="Ok"/>
+<dlgitem id="1227" text="El vostre  document PDF utilitza  caràcters CJK (Xinès/Japonès/Koreà). Necessiteu intal·lar FPDFCJK.BIN dins la carpeta de Foxit, del contrari aquests caràcters no es veuran correctament."/>
+<dlgitem id="1148" text="http://www.foxitsoftware.com/pdf/rd_intro.php"/>
+<dlgitem id="1228" text="Podeu descarregar-vos aquest arxiu de"/>
+</Dialog>
+<Dialog id="723" text="Lector Foxit">
+<dlgitem id="1" text="Ok"/>
+<dlgitem id="1227" text="Gràcies per a utilitzar Foxit Reader! Això és una versió d'evaluació amb les següents limitacions:"/>
+<dlgitem id="1231" text="Si voleu comprar el Foxit Reader podeu fer-ho  directament a la nostra pàgina web"/>
+<dlgitem id="1232" text="o per e-mail a:  sales@foxitsoftware.com."/>
+<dlgitem id="1148" text="http://www.foxitsoftware.com"/>
+<dlgitem id="1106" text="No tornar a visualitzar aquest missatge"/>
+</Dialog>
+<Dialog id="252" text="Lector Foxit">
+<dlgitem id="1064" text="Executar sempre aquesta comprovació abans d'iniciar Foxit Reader"/>
+<dlgitem id="1" text="Sí(&amp;Y)"/>
+<dlgitem id="2" text="No(&amp;N)"/>
+<dlgitem id="1065" text="Actualment, Foxit Reader no és el visor per defecte d'arxius PDF en el teu sistema. Vols establir Foxit Reader com al visor PDF per defecte"/>
+<dlgitem id="1228" text="Un cop hàgiu posat el Foxit Reader com a visualitzador per defecte de PDF, tots els PDF s’obriran automàticament amb el Foxit Reader, inclosos els que us mireu per Internet a través de Internet Explorer."/>
+<dlgitem id="1229" text="Per retornar el control dels arxius PDF a un altre programa, us caldrà obrir el programa en qüestió i escollir-lo com a visualitzador per defecte de PDF."/>
+</Dialog>
+<Dialog id="285" text="Lector Foxit">
+<dlgitem id="1" text="Ok"/>
+<dlgitem id="1065" text="L'àrea seleccionada ha estat copiada a l'escriptori"/>
+<dlgitem id="1106" text="No tornar a visualitzar aquest missatge"/>
+</Dialog>
+<Dialog id="150" text="Propietats">
+<dlgitem id="1244" text="General"/>
+<dlgitem id="1032" text="Estàtic"/>
+<dlgitem id="1201" text="Estàtic"/>
+<dlgitem id="1241" text="Avançat"/>
+<dlgitem id="1243" text="Número de pàgines:"/>
+<dlgitem id="1057" text="Versió PDF:"/>
+<dlgitem id="1208" text="Més..."/>
+<dlgitem id="1" text="Ok"/>
+<dlgitem id="2" text="Cancel·lar"/>
+<dlgitem id="1242" text="Tamany pàgina:"/>
+<dlgitem id="1233" text="Títol:"/>
+<dlgitem id="1234" text="Assumpte:"/>
+<dlgitem id="1235" text="Autor:"/>
+<dlgitem id="1238" text="Paraules clau:"/>
+<dlgitem id="1236" text="Creador:"/>
+<dlgitem id="1237" text="Productor:"/>
+<dlgitem id="1239" text="Creat:"/>
+<dlgitem id="1240" text="Modificat:"/>
+<dlgitem id="1205" text="Estàtic"/>
+<dlgitem id="1207" text="Estàtic"/>
+<dlgitem id="1203" text="Estàtic"/>
+</Dialog>
+<Dialog id="788" text="Lector Foxit">
+<dlgitem id="1" text="Ok"/>
+<dlgitem id="1245" text="Gràcies per a utilitzar Foxit Reader"/>
+<dlgitem id="1246" text="L´eina que voleu emprar ara forma part de la versió professional del Foxi Reader. La podeu utilitzar, però quan guardeu l´arxiu PDF, les pàgines que hàgiu modificat tindran unes maques d´avaluació."/>
+<dlgitem id="1106" text="No tornar a visualitzar aquest missatge"/>
+<dlgitem id="1228" text="Quan compreu la Versió Professional de Foxit Reader podreu esborrar fàcilment les marques d´avaluació."/>
+<dlgitem id="1270" text="Si us plau visiteu la web de  Foxit Sofrware ( www.foxitsoftware.com) per obtenir més informació sobre com comprar una llicència de la Versió Professional de Foxit Reader"/>
+</Dialog>
+<Dialog id="786" text="Lector Foxit">
+<dlgitem id="1" text="Ok"/>
+<dlgitem id="1245" text="Gràcies per a utilitzar Foxit Reader"/>
+<dlgitem id="1228" text="L’eina que voleu emprar és part de la Versió Professional de Foxit Reader  i no està disponible pels usuaris de la Versió Estàndard."/>
+<dlgitem id="1106" text="No tornar a visualitzar aquest missatge"/>
+<dlgitem id="1270" text="Si us plau visiteu la web de  Foxit Sofrware ( www.foxitsoftware.com) per obtenir més informació sobre com comprar una llicència de la Versió Professional de Foxit Reader"/>
+</Dialog>
+<Dialog id="787" text="Lector Foxit">
+<dlgitem id="1" text="Ok"/>
+<dlgitem id="1245" text="Gràcies per a utilitzar Foxit Reader"/>
+<dlgitem id="1246" text="Heu modificat aquest document i el podeu guardar, però contindrà algunes marques d´avaluació."/>
+<dlgitem id="1106" text="No tornar a visualitzar aquest missatge"/>
+<dlgitem id="1057" text="(Versió estàndard)"/>
+<dlgitem id="1228" text="Quan compreu la Versió Professional de Foxit Reader podreu esborrar fàcilment les marques d´avaluació."/>
+<dlgitem id="1270" text="Si us plau visiteu la web de  Foxit Sofrware ( www.foxitsoftware.com) per obtenir més informació sobre com comprar una llicència de la Versió Professional de Foxit Reader"/>
+</Dialog>
+<Dialog id="165" text="Veure els Colors del Text">
+<dlgitem id="1254" text="Primer Pla"/>
+<dlgitem id="1251" text="vermell:"/>
+<dlgitem id="1202" text="Diapositiva 1"/>
+<dlgitem id="1252" text="verd:"/>
+<dlgitem id="1206" text="Diapositiva 1"/>
+<dlgitem id="1253" text="blau:"/>
+<dlgitem id="1204" text="Diapositiva 1"/>
+<dlgitem id="1084" text="Color de fons"/>
+<dlgitem id="1255" text="vermell:"/>
+<dlgitem id="1210" text="Diapositiva 1"/>
+<dlgitem id="1256" text="verd:"/>
+<dlgitem id="1212" text="Diapositiva 1"/>
+<dlgitem id="1257" text="blau:"/>
+<dlgitem id="1214" text="Diapositiva 1"/>
+<dlgitem id="1" text="Ok"/>
+<dlgitem id="2" text="Cancel·lar"/>
+</Dialog>
+<Dialog id="708"/>
+<Dialog id="673" text="PDF Caràcter...">
+<dlgitem id="1048" text="Llista 1"/>
+<dlgitem id="1258" text="Objectiu"/>
+<dlgitem id="1051" text="Previsualització"/>
+<dlgitem id="1" text="Ok"/>
+<dlgitem id="2" text="Cancel·lar"/>
+</Dialog>
+<Dialog id="672" text="Opcions del Visualitzador de Text">
+<dlgitem id="1259" text="Amplada de la Pàgina Actual"/>
+<dlgitem id="1264" text="Amplada mínima"/>
+<dlgitem id="1043" text="Amplada Automàtica"/>
+<dlgitem id="1045" text="Rotació Automàtica"/>
+<dlgitem id="1242" text="Mantenir la Columna"/>
+<dlgitem id="1260" text="Amplada del document actual"/>
+<dlgitem id="1263" text="Amplada mínima"/>
+<dlgitem id="1058" text="Amplada Automàtica"/>
+<dlgitem id="1061" text="Rotació Automàtica"/>
+<dlgitem id="1060" text="Mantenir la Columna"/>
+<dlgitem id="1261" text="Amplàda per defecte del Sistema"/>
+<dlgitem id="1262" text="Amplada mínima"/>
+<dlgitem id="1240" text="Amplada Automàtica"/>
+<dlgitem id="1062" text="Rotació Automàtica"/>
+<dlgitem id="1056" text="Mantenir la Columna"/>
+<dlgitem id="1" text="Ok"/>
+<dlgitem id="2" text="Cancel·lar"/>
+</Dialog>
+<Dialog id="158" text="Zoom a">
+<dlgitem id="1203" text="Amplifica(&amp;M)"/>
+<dlgitem id="1" text="Ok"/>
+<dlgitem id="2" text="Cancel·lar"/>
+</Dialog>
+<Dialog id="9026" text="Espaiat entre Caràcters">
+<dlgitem id="1" text="Ok"/>
+<dlgitem id="2" text="Cancel·lar"/>
+<dlgitem id="9018" text="Expandit"/>
+<dlgitem id="9011" text="Contret"/>
+<dlgitem id="9027" text="Per"/>
+<dlgitem id="9029" text="Per"/>
+<dlgitem id="9014" text="Previsualització"/>
+<dlgitem id="9021" text="Podeu expandir o contraure la línia de text emprant diferents espais dels caràcters"/>
+<dlgitem id="9023" text="Punt"/>
+<dlgitem id="9025" text="Punt"/>
+</Dialog>
+<Dialog id="9024" text="Escala Horitzontal">
+<dlgitem id="1" text="Ok"/>
+<dlgitem id="2" text="Cancel·lar"/>
+<dlgitem id="9008" text="Previsualització"/>
+<dlgitem id="9031" text="Escala Horitzontal(&amp;H)"/>
+<dlgitem id="9033" text="%"/>
+</Dialog>
+<Dialog id="9054" text="Símbol">
+<dlgitem id="1" text="Insertar(&amp;I)"/>
+<dlgitem id="2" text="Cancel·lar(&amp;C)"/>
+</Dialog>
+<Dialog id="9020" text="Personalitza...">
+<dlgitem id="1" text="Ok(&amp;O)"/>
+<dlgitem id="2" text="Cancel·lar(&amp;n)"/>
+<dlgitem id="9035" text="Nom del Tipus de Lletra per Defecte(&amp;n)"/>
+<dlgitem id="9039" text="Mida del Tipus de Lletra per Defecte(&amp;s)"/>
+<dlgitem id="9047" text="Color del Fons(&amp;k)"/>
+<dlgitem id="9010" text="Canviar(&amp;g)"/>
+<dlgitem id="9041" text="Escala Horitzontal per defecte(&amp;H)"/>
+<dlgitem id="65535" text="%"/>
+<dlgitem id="9043" text="Espaiat per defecte pel gràfic(&amp;c)"/>
+<dlgitem id="9045" text="Color per defecte del gràfic(&amp;o)"/>
+<dlgitem id="9017" text="Canviar(&amp;a)"/>
+<dlgitem id="9037" text="Tipus de lletra per Defecte"/>
+<dlgitem id="9005" text="Negreta(&amp;B)"/>
+<dlgitem id="9019" text="Cursiva(&amp;I)"/>
+</Dialog>
+<Dialog id="9022">
+<dlgitem id="9049" text="Tipus de Lletra"/>
+</Dialog>
+<Dialog id="793" text="Gestor d´Actualitzacions del Foxit Reader">
+<dlgitem id="1185" text="Descarregar(&amp;D)"/>
+<dlgitem id="2" text="Cancel·lar(&amp;C)"/>
+<dlgitem id="1178" text="Progressió 1"/>
+<dlgitem id="1187" text="Nom de l'arxiu"/>
+<dlgitem id="1188" text="Ubicació"/>
+<dlgitem id="1189" text="Temps Restant"/>
+<dlgitem id="1186" text="Descripció"/>
+</Dialog>
+<Dialog id="792" text="Trobat el Component Necessari">
+<dlgitem id="1" text="Sí(&amp;Y)"/>
+<dlgitem id="2" text="No(&amp;N)"/>
+<dlgitem id="1186" text="Us falta un component per poder veure correctament aquest PDF, per aconseguir-lo actualitzeu el programa des de la nostra pàgina web."/>
+<dlgitem id="1226" text="Vols visitar la nostra pàgina web per a obtenir més informació?"/>
+</Dialog>
+<Dialog id="796" text="Lector Foxit">
+<dlgitem id="1" text="Baixada"/>
+<dlgitem id="2" text="Cancel·lar"/>
+<dlgitem id="1265" text="Actualització Actual"/>
+<dlgitem id="1266" text="Sel·leccioneu l´Actualització"/>
+<dlgitem id="1269" text="0,0"/>
+<dlgitem id="1169" text="Afegir(&amp;A)"/>
+<dlgitem id="1170" text="Eliminar(&amp;R)"/>
+<dlgitem id="1186" text="Descripció"/>
+<dlgitem id="1209" text="Estat"/>
+<dlgitem id="1267" text="Mida"/>
+<dlgitem id="1174" text="Progressió 1"/>
+</Dialog>
+<Dialog id="815" text="Calculation Order">
+<dlgitem id="1312" text="Form fields:"/>
+<dlgitem id="1287" text="&amp;Up"/>
+<dlgitem id="1288" text="&amp;Down"/>
+<dlgitem id="1" text="OK"/>
+<dlgitem id="2" text="Cancel"/>
+</Dialog>
+<Dialog id="810" text="Progress">
+<dlgitem id="1271" text="Progress1"/>
+</Dialog>
+<Dialog id="812" text="Foxit Reader">
+<dlgitem id="2" text="Cancel"/>
+<dlgitem id="1313" text="Checking for updates..."/>
+</Dialog>
+<Dialog id="816">
+<dlgitem id="1290" text="Highlight fields"/>
+<dlgitem id="1312" text="This document contains interactive form fields."/>
+</Dialog>
+<Dialog id="814" text="JavaScript Editor">
+<dlgitem id="1317" text="Create and Edit JavaScripts:"/>
+<dlgitem id="1286" text="&amp;Font ..."/>
+<dlgitem id="1285" text="&amp;Reload"/>
+<dlgitem id="1284" text="&amp;Save"/>
+<dlgitem id="1283" text="&amp;Close"/>
+</Dialog>
+<Dialog id="813" text="Java Script Functions">
+<dlgitem id="2" text="&amp;Close"/>
+<dlgitem id="1275" text="Script &amp;Name:"/>
+<dlgitem id="1279" text="&amp;Add"/>
+<dlgitem id="1280" text="&amp;Edit"/>
+<dlgitem id="1281" text="&amp;Delete"/>
+</Dialog>
+<Dialog id="819">
+<dlgitem id="1314" text="Highlight Color"/>
+<dlgitem id="1301" text="&amp;Highlight all fields"/>
+<dlgitem id="1303" text="C&amp;heck Box"/>
+<dlgitem id="1302" text="&amp;Combo Box"/>
+<dlgitem id="14009" text="&amp;Radio Button"/>
+<dlgitem id="14010" text="&amp;List Box"/>
+<dlgitem id="14011" text="&amp;Text Field"/>
+<dlgitem id="14012" text="P&amp;ush Button"/>
+<dlgitem id="1316" text="Classified fields highlight :"/>
+<dlgitem id="1315" text="O&amp;pacity:"/>
+<dlgitem id="1304" text="Slider1"/>
+<dlgitem id="1319" text="Set highlight la&amp;yer:"/>
+</Dialog>
+<Dialog id="10061" text="Please wait ...">
+<dlgitem id="10118" text="Here is the information message."/>
+</Dialog>
+<Dialog id="10055" text="Create Link">
+<dlgitem id="10086" text="Appearance"/>
+<dlgitem id="10095" text="Th&amp;ickness:"/>
+<dlgitem id="10097" text="Spin1"/>
+<dlgitem id="10089" text="Border &amp;Style:"/>
+<dlgitem id="10091" text="&amp;Highlight:"/>
+<dlgitem id="10093" text="C&amp;olor:"/>
+<dlgitem id="10098" text="Destination"/>
+<dlgitem id="10104" text="Go to a page &amp;view"/>
+<dlgitem id="10105" text="Go to a named &amp;position"/>
+<dlgitem id="10102" text="Open / &amp;execute a file"/>
+<dlgitem id="10103" text="Open a &amp;web page"/>
+<dlgitem id="10106" text="Others (use action property page)"/>
+<dlgitem id="10100" text="Ne&amp;xt ..."/>
+<dlgitem id="10108" text="&amp;Cancel"/>
+</Dialog>
+<Dialog id="10058" text="Go to a page view">
+<dlgitem id="10110" text="&amp;Set this position"/>
+<dlgitem id="10111" text="&amp;Cancel"/>
+<dlgitem id="10109" text="Move the document to the new position you want to set. You may scroll the page or  change the current zoom setting. 
+
+You may also open or activate another PDF document to apply."/>
+</Dialog>
+<Dialog id="10057" text="Go to a named position">
+<dlgitem id="10112" text="Select a named position from the below list:"/>
+<dlgitem id="1" text="&amp;OK"/>
+<dlgitem id="2" text="&amp;Cancel"/>
+</Dialog>
+<Dialog id="10059" text="URL Edition">
+<dlgitem id="10114" text="Enter a web site or other URL address:"/>
+<dlgitem id="1" text="&amp;OK"/>
+<dlgitem id="2" text="&amp;Cancel"/>
+</Dialog>
+<Dialog id="10000" text="Appearance">
+<dlgitem id="10000" text="&amp;Thickness:"/>
+<dlgitem id="10018" text="Spin1"/>
+<dlgitem id="10009" text="Border st&amp;yle:"/>
+<dlgitem id="10030" text="&amp;pattern:"/>
+<dlgitem id="10001" text="Colo&amp;r:"/>
+<dlgitem id="10003" text="&amp;Fill color:"/>
+<dlgitem id="10005" text="Line &amp;starting:"/>
+<dlgitem id="10007" text="Line &amp;ending:"/>
+<dlgitem id="10019" text="&amp;Opacity:"/>
+<dlgitem id="10027" text="%"/>
+<dlgitem id="10017" text="Slider1"/>
+<dlgitem id="10011" text="Sho&amp;w text in line"/>
+</Dialog>
+<Dialog id="10028" text="Dash Pattern">
+<dlgitem id="10030" text="&amp;Dash pattern:"/>
+<dlgitem id="10029" text="List2"/>
+<dlgitem id="10119" text="Edit Pattern"/>
+<dlgitem id="10120" text="&amp;Length:"/>
+<dlgitem id="10037" text="Spin1"/>
+<dlgitem id="10121" text="&amp;Gap:"/>
+<dlgitem id="10039" text="Spin1"/>
+<dlgitem id="4294967295" text="&amp;Phase:"/>
+<dlgitem id="10041" text="Spin1"/>
+<dlgitem id="1" text="&amp;OK"/>
+<dlgitem id="2" text="&amp;Cancel"/>
+</Dialog>
+<Dialog id="10001" text="General">
+<dlgitem id="10020" text="&amp;Author:"/>
+<dlgitem id="10021" text="S&amp;ubject:"/>
+<dlgitem id="10025" text="&amp;Description:"/>
+<dlgitem id="10027" text="Name:"/>
+<dlgitem id="10022" text="Created:"/>
+<dlgitem id="10024" text="Modified:"/>
+</Dialog>
+<Dialog id="10047" text="Info">
+<dlgitem id="10085" text="Property Controller
+
+All rights reserved
+Copyright(C) by Foxit Software Inc. 2005-2006"/>
+</Dialog>
+<Dialog id="10002" text="Review History">
+<dlgitem id="10025" text="Tree1"/>
+<dlgitem id="10039" text="Any change of the status will be record in the above list for this markup. Status can be changed from popup menu."/>
+</Dialog>
+<Dialog id="4006" text="Note Type">
+<dlgitem id="4007" text="Note type:"/>
+</Dialog>
+</Dialogs>
+<Strings>
+<string id="100" text="La inicialització OLE ha fallat. Comproveu que la versió de totes les llibreries OLE sigui correcta."/>
+<string id="128" text="Foxit Rader 1.3"/>
+<string id="129" text="&#10;Foxit Reader&#10;PDF&#10;PDF Files(*.pdf)&#10;.pdf&#10;FoxitReader.Document&#10;PDF Document"/>
+<string id="1022" text="                                                  "/>
+<string id="2015" text="2005-2006 Foxit Software"/>
+<string id="2016" text="1.3 Muntatge 1625"/>
+<string id="2017" text="Per retornar el control dels arxius PDF a un altre programa, us caldrà obrir el programa en qüestió i escollir-lo com a visualitzador per defecte de PDF."/>
+<string id="2020" text="Està protegit. Si us plau entreu la Contrassenya per obrir el Document"/>
+<string id="2021" text="Feu clic aquí per veure com podeu emprar les eines avançades del Foxit Reader!"/>
+<string id="2022" text="Feu clic aquí per veure com utilitzar el nostra Eina d’Escriptura LLIURE per escriure qualsevol document PDF."/>
+<string id="2023" text="Feu clic aquí per veure com podeu moficar un arxiu PDF ja existent!"/>
+<string id="2024" text="Ara podeu utilitzar la nostra Eina d´Escriptura LLIURE per escriure en un document PDF. &#10;&#10;Teniu dos opcions, una és fer clic directament sobre el botó de la Barra d´Eines, l´altra és buscar al menú l´opció d´escriptura a “Edició”. &#10;&#10;Després feu clic a qualsevol lloc del document i comenceu a escriure! &#10;&#10;Podreu imprimir el vostre document amb les anotacions que hi hàgiu fet."/>
+<string id="2026" text="S´ha produït un error en intentar obrir aquest document. Aquest arxiu està malmès i no s´ha pogut reparar."/>
+<string id="2027" text="No s´ha pogut trobar la pàgina:"/>
+<string id="2028" text="No s´ha pogut obrir el programa."/>
+<string id="2029" text="No hi ha cap pàgina enumerada ´%s´ en aquest document"/>
+<string id="2031" text="Copyright (C)"/>
+<string id="2032" text="Web: http://www.foxitsoftware.com"/>
+<string id="2033" text="Tots els drets reservats"/>
+<string id="2034" text="Versió"/>
+<string id="2035" text="No s´ha pogut trobar la cadena."/>
+<string id="2036" text="Foxit Reader ha acabat de buscar en el document"/>
+<string id="2037" text="Ens sap greu, no és pot imprimir aquest document. Els permisos de seguretat no ho permeten."/>
+<string id="2038" text="Ens sap greu, però no és pot copiar el text d´aquest document. Els permisos de seguretat no ho permeten."/>
+<string id="2039" text="Ens sap greu, no es pot imprimir aquest document.&#10;&#10; La raó: els permisos de seguretat prohibeixen la seva impressió."/>
+<string id="2040" text="El document no s´ha pogut desar. Aquest arxiu encara és obert."/>
+<string id="2041" text="Abans de poder fer cap treball d´impressió o configuració per la impressió us cal tenir instal•lada una impressora."/>
+<string id="2042" text="Aquest document no s´ha pogut desar. Segurament l´arxiu és de només lectura o un altre usuari el té obert en aquest moment. Si us plau deseu aquest document amb un altre nom o en una altra capeta."/>
+<string id="2043" text="Document"/>
+<string id="2044" text="Document i Anotacions"/>
+<string id="2045" text="Document i Anotacions"/>
+<string id="2046" text="Document"/>
+<string id="2047" text="Voleu desar els canvis a...  abans de tancar?"/>
+<string id="2050" text="Una pàgina"/>
+<string id="2051" text="Continuat"/>
+<string id="2052" text="Llibret"/>
+<string id="2053" text="LLibret Continuat"/>
+<string id="2054" text="Mida Actual"/>
+<string id="2055" text="Ajustat a Pàgina"/>
+<string id="2056" text="Ajustat a Amplada"/>
+<string id="2057" text="Arxiu Barra d´Eines"/>
+<string id="2058" text="Navegació"/>
+<string id="2059" text="Zoom Barra d´Eines"/>
+<string id="2060" text="Rotació Barra d´Eines"/>
+<string id="2061" text="Bàsic Barra d´Eines"/>
+<string id="2062" text="Visualitzador de Text"/>
+<string id="2063" text="Pantalla Sencera"/>
+<string id="2064" text="Ajuda"/>
+<string id="2070" text="Al Foxit Reader li falten alguns components. Per poder visualitzar correctament aquest arxiu els haureu de baixar de la nostra web."/>
+<string id="2071" text="Fail to download..."/>
+<string id="2072" text="Buscant Actualitzacions..."/>
+<string id="2073" text="Baixant les Actualitzacions"/>
+<string id="2074" text="Instal·lant Actualitzacions."/>
+<string id="2075" text="Pausa(&amp;P)"/>
+<string id="2076" text="Continua(&amp;C)"/>
+<string id="2077" text="Fet(&amp;D)"/>
+<string id="2078" text="hora"/>
+<string id="2079" text="minut"/>
+<string id="2080" text="segon"/>
+<string id="2081" text="Versió Professional"/>
+<string id="2082" text="ocupat"/>
+<string id="2083" text="porta oberta"/>
+<string id="2084" text="error d´estat"/>
+<string id="2085" text="començant"/>
+<string id="2086" text="estat d´entrada/sortida actiu"/>
+<string id="2087" text="en posició manual"/>
+<string id="2088" text="falta toner"/>
+<string id="2089" text="no vàlid per imprimir"/>
+<string id="2090" text="apagat"/>
+<string id="2091" text="falta memòria"/>
+<string id="2092" text="la sortida està plena"/>
+<string id="2093" text="no es pot imprimir aquesta pàgina"/>
+<string id="2094" text="el paper s´ha embossat a l´impressora"/>
+<string id="2095" text="sense paper"/>
+<string id="2096" text="hi ha un problema amb el paper"/>
+<string id="2097" text="en pausa"/>
+<string id="2098" text="esborrant el treball d´impressió"/>
+<string id="2099" text="engegada en mode segur"/>
+<string id="2100" text="imprimint"/>
+<string id="2101" text="Processament del treball d´impressió"/>
+<string id="2102" text="estat desconegut"/>
+<string id="2103" text="toner baix"/>
+<string id="2104" text="s´ha produït un error, cal que l´usuari faci quelcom"/>
+<string id="2105" text="esperant"/>
+<string id="2106" text="Processant..."/>
+<string id="2107" text="Apunt"/>
+<string id="2108" text="Preferits"/>
+<string id="2109" text="Pàgina"/>
+<string id="2110" text="Amaga la Barra"/>
+<string id="2111" text="Mostra la Barra"/>
+<string id="2112" text="Arxiu PDF"/>
+<string id="2113" text="Tots els arxius"/>
+<string id="2114" text="Eines Bàsiques"/>
+<string id="2115" text="Eines de Comentaris"/>
+<string id="2116" text="Eines de Formularis"/>
+<string id="2117" text="Eines de Dibuix"/>
+<string id="2118" text="Eines de Text"/>
+<string id="2119" text="General"/>
+<string id="2120" text="Colors del Document"/>
+<string id="2121" text="Mostra la Pàgina"/>
+<string id="2122" text="Ajustat a Pàgina"/>
+<string id="2123" text="Mida Actual"/>
+<string id="2124" text="Res"/>
+<string id="2125" text="Vàries pàgines en un full"/>
+<string id="2126" text="Normal"/>
+<string id="2127" text="de Dreta a Esquerra"/>
+<string id="2128" text="d´Esquerra a Dreta"/>
+<string id="2129" text="Polzada"/>
+<string id="2130" text="Totes les pàgines de l´interval"/>
+<string id="2131" text="Pàgines Imparelles"/>
+<string id="2132" text="Pàgines Parelles"/>
+<string id="2133" text="Personalitza..."/>
+<string id="2134" text="El valor d´augment ha de ser Midad Actual, Ajustat a Pàgina, Ajustat a Amplada, o un entre %s i %s."/>
+<string id="2135" text="Si us plau entreu un valor entre %s i %s"/>
+<string id="2136" text="Arxiu"/>
+<string id="2137" text="Sobre Foxit Reader...(&amp;A)"/>
+<string id="2138" text="&amp;Sobre Foxit Reader Pro...  "/>
+<string id="2139" text="Horitzontal"/>
+<string id="2140" text="Inversió Horitzontal"/>
+<string id="2141" text="Vertical"/>
+<string id="2142" text="Inversió Vertical"/>
+<string id="2143" text="Buscant %d de %d"/>
+<string id="2144" text="Imprimint %d de %d : %d"/>
+<string id="2145" text="Convertint arxius"/>
+<string id="2146" text="The document is trying to connect to the site:\n\n%s\n\nIf you trust the site, click &quot;Yes&quot;, otherwise click &quot;No&quot;\n"/>
+<string id="2147" text="Security Warning"/>
+<string id="2148" text="Please press &apos;Download&apos; button to start."/>
+<string id="2149" text="Update installing process finished,please press &apos;Done&apos; button to close the window."/>
+<string id="2150" text="Fail to install."/>
+<string id="2151" text="file error: not found or could not be opened."/>
+<string id="2152" text="format error: not a PDF or corrupted."/>
+<string id="2153" text="Invalid password. Please input again."/>
+<string id="2154" text="This document is encrypted by some unsupported security handler. "/>
+<string id="2155" text="Cannot open the file or file is not found!"/>
+<string id="2156" text="Error"/>
+<string id="2157" text="Cannot open the form data file or file is not found!"/>
+<string id="2158" text="Export the form data to the following file:\n\n%s\n\nsuccessfully!"/>
+<string id="2159" text="Information"/>
+<string id="2160" text="Cannot export or access the form data!"/>
+<string id="2161" text="Import the form data from the following file:\n\n%s\n\nsuccessfully!"/>
+<string id="2162" text="Cannot import or access the form data!"/>
+<string id="2163" text="Confirmation"/>
+<string id="2164" text="This option will reset all the form fields to the default values.\nYou may lose some data. Are you sure?\n\nPress &quot;Yes&quot; button to accept, or &quot;No&quot; button to deny."/>
+<string id="2165" text="Cannot reset or access the form data!"/>
+<string id="2166" text="Forms"/>
+<string id="2167" text="*Critical Update"/>
+<string id="2168" text="At default position"/>
+<string id="2169" text="Below field"/>
+<string id="2170" text="Above field"/>
+<string id="4000" text="Text Annotation"/>
+<string id="4001" text="Text"/>
+<string id="4002" text="&amp;Set CheckMark"/>
+<string id="4003" text="&amp;Remove CheckMark"/>
+<string id="4004" text="Note Tool"/>
+<string id="4005" text="Note Type"/>
+<string id="4006" text="Note Tool"/>
+<string id="4007" text="Create note markup"/>
+<string id="4008" text="Unknown"/>
+<string id="4009" text="Comment"/>
+<string id="4010" text="Key"/>
+<string id="4011" text="Note"/>
+<string id="4012" text="Help"/>
+<string id="4013" text="New Paragraph"/>
+<string id="4014" text="Paragraph"/>
+<string id="4015" text="Insert"/>
+<string id="6000" text="Pencil Tool"/>
+<string id="6001" text="Rubber Tool"/>
+<string id="6002" text="Arrow Tool"/>
+<string id="6003" text="Line Tool"/>
+<string id="6004" text="Square Tool"/>
+<string id="6005" text="Circle Tool"/>
+<string id="6006" text="Polygon Tool"/>
+<string id="6007" text="Polygon Line Tool"/>
+<string id="6008" text="Cloudy Tool"/>
+<string id="6009" text="Dimension Tool"/>
+<string id="6010" text="Rectangle Tool"/>
+<string id="6011" text="Ellipse Tool"/>
+<string id="6012" text="Arrow Tool"/>
+<string id="6013" text="Create arrow line markup"/>
+<string id="6014" text="Line Tool"/>
+<string id="6015" text="Create line markup"/>
+<string id="6016" text="Dimension Tool"/>
+<string id="6017" text="Create dimensional line markup"/>
+<string id="6018" text="Square Tool"/>
+<string id="6019" text="Create square markup"/>
+<string id="6020" text="Rectangle Tool"/>
+<string id="6021" text="Create rectangle markup"/>
+<string id="6022" text="Circle Tool"/>
+<string id="6023" text="Create circle markup"/>
+<string id="6024" text="Ellipse Tool"/>
+<string id="6025" text="Create ellipse markup"/>
+<string id="6026" text="Polygon Tool"/>
+<string id="6027" text="Create polygon markup"/>
+<string id="6028" text="Cloudy Tool"/>
+<string id="6029" text="Create cloudy polygon markup"/>
+<string id="6030" text="Polygon line Tool"/>
+<string id="6031" text="Create polygon line markup"/>
+<string id="6032" text="Pencil Tool"/>
+<string id="6033" text="Scribble in freehand in current page"/>
+<string id="6034" text="Pencil rubber Tool"/>
+<string id="6035" text="Erase the path drawed by pencil tool"/>
+<string id="8576" text="Highlight"/>
+<string id="8577" text="Highlight Annotation"/>
+<string id="8578" text="Highlight Annotation"/>
+<string id="8579" text="Highlight Annotation Tool"/>
+<string id="8580" text="Highlight Annotation Tool"/>
+<string id="8581" text="Underline"/>
+<string id="8582" text="Underline Annotation"/>
+<string id="8583" text="Underline Annotation"/>
+<string id="8584" text="Underline Annotation Tool"/>
+<string id="8585" text="Underline Annotation Tool"/>
+<string id="8586" text="Strikeout"/>
+<string id="8587" text="Strikeout Annotation"/>
+<string id="8588" text="Strikeout Annotation"/>
+<string id="8589" text="Strikeout Annotation Tool"/>
+<string id="8590" text="Strikeout Annotation Tool"/>
+<string id="8600" text="Squiggly Annotation"/>
+<string id="8601" text="Squiggly Annotation"/>
+<string id="8602" text="Squiggly Annotation"/>
+<string id="8603" text="Squiggly Annotation Tool"/>
+<string id="8604" text="Squiggly Annotation Tool"/>
+<string id="8605" text="Caret Annotation Tool"/>
+<string id="8606" text="Caret Annotation Tool"/>
+<string id="8607" text="Highlight Tool"/>
+<string id="8608" text="Create highlight markup"/>
+<string id="8609" text="Underline Tool"/>
+<string id="8610" text="Create underline markup"/>
+<string id="8611" text="Strikeout Tool"/>
+<string id="8612" text="Create strikeout markup"/>
+<string id="8613" text="Squiggly Tool"/>
+<string id="8614" text="Create squiggly markup"/>
+<string id="8615" text="Caret Tool"/>
+<string id="8616" text="Create caret markup"/>
+<string id="9000" text="Typewriter"/>
+<string id="9001" text="Sorry, enter value nust between 0-32."/>
+<string id="9002" text="Sorry, enter value nust between %.2f-%.2f."/>
+<string id="10002" text="Length cannot be empty, please enter valid value!"/>
+<string id="10003" text="Gap cannot be empty, please enter valid value!"/>
+<string id="10004" text="There is no item selected!"/>
+<string id="10005" text="Are you sure to delete this dash pattern item?"/>
+<string id="10006" text="Error"/>
+<string id="10007" text="Confirmation"/>
+<string id="10008" text="Length"/>
+<string id="10009" text="Gap"/>
+<string id="10010" text="Annotation"/>
+<string id="10011" text="Markup"/>
+<string id="10012" text=" Properties"/>
+<string id="10013" text="Text"/>
+<string id="10014" text="Link"/>
+<string id="10015" text="Free Text"/>
+<string id="10016" text="Line"/>
+<string id="10017" text="Square"/>
+<string id="10018" text="Circle"/>
+<string id="10019" text="Polygon"/>
+<string id="10020" text="Polygon Line"/>
+<string id="10021" text="Highlight"/>
+<string id="10022" text="Underline"/>
+<string id="10023" text="Squiggly"/>
+<string id="10024" text="Strikeout"/>
+<string id="10025" text="Stamp"/>
+<string id="10026" text="Caret"/>
+<string id="10027" text="Ink"/>
+<string id="10028" text="Popup"/>
+<string id="10029" text="File Attachment"/>
+<string id="10030" text="Sound"/>
+<string id="10031" text="Movie"/>
+<string id="10032" text="Widget"/>
+<string id="10033" text="Screen"/>
+<string id="10034" text="Printer Mark"/>
+<string id="10035" text="Trap Network"/>
+<string id="10036" text="Watermark"/>
+<string id="10037" text="3D"/>
+<string id="10038" text="Note"/>
+<string id="10039" text="Link"/>
+<string id="10040" text="Text Box"/>
+<string id="10041" text="Line"/>
+<string id="10042" text="Rectangle"/>
+<string id="10043" text="Oval"/>
+<string id="10044" text="Polygon"/>
+<string id="10045" text="Polygon Line"/>
+<string id="10046" text="Highlight"/>
+<string id="10047" text="Underline"/>
+<string id="10048" text="Underline"/>
+<string id="10049" text="Cross-out"/>
+<string id="10050" text="Stamp"/>
+<string id="10051" text="Insertion Caret"/>
+<string id="10052" text="Pencil"/>
+<string id="10053" text="Popup"/>
+<string id="10054" text="File Attachment"/>
+<string id="10055" text="Sound"/>
+<string id="10056" text="Movie"/>
+<string id="10057" text="Push Button"/>
+<string id="10058" text="Check Box"/>
+<string id="10059" text="Radio Button"/>
+<string id="10060" text="Combo Box"/>
+<string id="10061" text="List Box"/>
+<string id="10062" text="Text Field"/>
+<string id="10063" text="Widget"/>
+<string id="10064" text="Multimedia"/>
+<string id="10065" text="Printer Mark"/>
+<string id="10066" text="Trap Network"/>
+<string id="10067" text="Watermark"/>
+<string id="10068" text="3D"/>
+<string id="10069" text="Signature"/>
+<string id="10070" text="Solid"/>
+<string id="10071" text="Dashed"/>
+<string id="10072" text="Beveled"/>
+<string id="10073" text="Inset"/>
+<string id="10074" text="Underline"/>
+<string id="10075" text="Cloudy"/>
+<string id="10076" text="Dashed 1\nDashed 2\nDashed 3\nDashed 4\nDashed 5\nDashed 6\nCustomized ..."/>
+<string id="10077" text="Cloudy 1\nCloudy 2"/>
+<string id="10078" text="Dashed &amp;pattern:"/>
+<string id="10079" text="Cloudy &amp;pattern:"/>
+<string id="10080" text="&amp;Lock the annotation"/>
+<string id="10081" text="&amp;Close"/>
+<string id="10082" text="Review history"/>
+<string id="10083" text="Migration history"/>
+<string id="10084" text="None\nOpen\nClosed\nOpen (Reverse)\nClosed (Reverse)\nButt\nDiamond\nRound\nSquare\nSlash"/>
+<string id="10085" text="(not identical)"/>
+<string id="10095" text="Note"/>
+<string id="10096" text="Typewriter"/>
+<string id="10097" text="Line"/>
+<string id="10098" text="Rectangle"/>
+<string id="10099" text="Ellipse"/>
+<string id="10100" text="Polygon"/>
+<string id="10101" text="Polygon Line"/>
+<string id="10102" text="Highlight"/>
+<string id="10103" text="Underline"/>
+<string id="10104" text="Underline"/>
+<string id="10105" text="Cross-out"/>
+<string id="10106" text="Stamp"/>
+<string id="10107" text="Inserted Text"/>
+<string id="10108" text="Pencil"/>
+<string id="10109" text="File Attachment"/>
+<string id="10110" text="Sound Attachment"/>
+<string id="10111" text="Markup"/>
+<string id="10112" text="No Color"/>
+<string id="10113" text="Other Color ..."/>
+<string id="10114" text="Annotation Selection Tool"/>
+<string id="10115" text="Annotation Selection Tool"/>
+<string id="10116" text="Select any annotation"/>
+<string id="10117" text="Rectangle Link Tool"/>
+<string id="10118" text="Quadrilateral Link Tool"/>
+<string id="10119" text="Rectangle Link Tool"/>
+<string id="10120" text="Create rectangle link annotation"/>
+<string id="10121" text="Quadrilateral Link Tool"/>
+<string id="10122" text="Create quadrilateral link annotation"/>
+<string id="10123" text="None"/>
+<string id="10124" text="Invert"/>
+<string id="10125" text="Outline"/>
+<string id="10126" text="Inset"/>
+<string id="10127" text="Enumerate all named positions in the current PDF document.\nThis may take your several minutes, please wait ..."/>
+<string id="10128" text="Info"/>
+<string id="10129" text="Appearance"/>
+<string id="10130" text="General"/>
+<string id="10131" text="Review History"/>
+<string id="16640" text="Feu clic aquí per apendre´n més&#10;Feu clic aquí"/>
+<string id="32773" text="Gràcies per comprar els productes Foxit Software!&#10;Comprar"/>
+<string id="32774" text="Visiteu la nostra pàgina de Foxit Software."/>
+<string id="32775" text="Obtingeu suport  via web per Foxit Sortware"/>
+<string id="32776" text="Mostreu les propietats de l´arxiu PDF &#10;Propietats"/>
+<string id="32777" text="Primera Pàgina&#10;Primera Pàgina"/>
+<string id="32778" text="Pàgina Anterior&#10;Pàgina Anterior"/>
+<string id="32779" text="Pàgina Següent&#10;Pàgina Següent"/>
+<string id="32780" text="Darrera Pàgina&#10;Darrera Pàgina"/>
+<string id="32782" text="Mostra/Amaga Preferències&#10;Preferències"/>
+<string id="32783" text="Pantalla Sencera&#10;Pantalla Sencera"/>
+<string id="32784" text="Eina Manual&#10;Manual"/>
+<string id="32785" text="Eina de Reduir Zoom&#10;Reduir Zoom"/>
+<string id="32786" text="Eina d´Augmentar Zoom&#10;Augmentar Zoom"/>
+<string id="32787" text="Zoom +&#10; Zoom+"/>
+<string id="32788" text="Zoom -&#10;Zoom -"/>
+<string id="32789" text="Zoom a&#10;Zoom a"/>
+<string id="32790" text="Mida Actual&#10;Mida Actual"/>
+<string id="32791" text="Ajustat a Pàgina&#10;Ajustat a Pàgina"/>
+<string id="32792" text="Ajustat a Amplada&#10;Ajustat a Amplada"/>
+<string id="32793" text="Visualitzador de Text&#10;Visualitzador de Text"/>
+<string id="32795" text="Tanca tots els documents&#10;Tanca´ls tots"/>
+<string id="32796" text="Visualitzador de Text&#10;Visualitzador de Text"/>
+<string id="32802" text="Canvia el document amb el nou Tipus de Lletra&#10;Tipus de Lletra"/>
+<string id="32862" text="Desa el document amb el nom de...&#10;Desa´l com a..."/>
+<string id="32898" text="Mostra o Amaba la Barra de Menús&#10;Interruptor de la Barra de Menús"/>
+<string id="32925" text="Una sóla Pàgina&#10;Una sóla Pàgina"/>
+<string id="32926" text="Continuat&#10;Continuat"/>
+<string id="32932" text="Desa el document amb el nom de...&#10;Desa´l com a..."/>
+<string id="32935" text="Gira de Dreta a Esquerra&#10;Gira de Dreta a Esquerra"/>
+<string id="32938" text="Llibret&#10;Llibret"/>
+<string id="32939" text="Llibret Continuat&#10;Llibret Continuat"/>
+<string id="32941" text="Gira d´Esquerra a Dreta&#10;Gira d´Esquerra a Dreta"/>
+<string id="32942" text="Inverteix&#10;Inverteix"/>
+<string id="32977" text="Eina de Sel·lecció de Text.&#10;Sel·lecciona el Text"/>
+<string id="32985" text="Prefències&#10;Preferències"/>
+<string id="32987" text="Instantànica&#10;Instantània"/>
+<string id="33060" text="Negreta&#10;Negreta"/>
+<string id="33061" text="Cursiva&#10;Cursiva"/>
+<string id="33064" text="Preferències de Visualització&#10;Preferències de Visualització"/>
+<string id="33066" text="Tipus de Lletra&#10;Tipus de Lletra"/>
+<string id="33069" text="Color&#10;Color"/>
+<string id="33071" text="Tipus PDF&#10;Tipus PDF"/>
+<string id="33097" text="Vista Anterior&#10;Vistat Anterior"/>
+<string id="33098" text="Vista Següent&#10;Vista Següent"/>
+<string id="33124" text="Highlight\nHighlight"/>
+<string id="57600" text="Crea un nou document&#10;Nou"/>
+<string id="57601" text="Obre un document ja existent&#10;Obre"/>
+<string id="57602" text="Tanca el document actiu&#10;Tanca"/>
+<string id="57603" text="Desa el document actiu&#10;Desa"/>
+<string id="57604" text="Desa el document amb el nom de...&#10;Desa´l com a..."/>
+<string id="57605" text="Canvia les opcions d´impressió&#10;Configuració de Pàgina"/>
+<string id="57606" text="Canvia la impressora i les seves opcions&#10;Configuració de la impressora."/>
+<string id="57607" text="Imprimeix el document actiu&#10;Imprimeix"/>
+<string id="57609" text="Mostra les Pàgines abans d´imprimir/nVisualització prèvia d´impressió"/>
+<string id="57616" text="Obre aquest document"/>
+<string id="57617" text="Obre aquest document"/>
+<string id="57618" text="Obre aquest document"/>
+<string id="57619" text="Obre aquest document"/>
+<string id="57620" text="Obre aquest document"/>
+<string id="57621" text="Obre aquest document"/>
+<string id="57622" text="Obre aquest document"/>
+<string id="57623" text="Obre aquest document"/>
+<string id="57624" text="Obre aquest document"/>
+<string id="57625" text="Obre aquest document"/>
+<string id="57626" text="Obre aquest document"/>
+<string id="57627" text="Obre aquest document"/>
+<string id="57628" text="Obre aquest document"/>
+<string id="57629" text="Obre aquest document"/>
+<string id="57630" text="Obre aquest document"/>
+<string id="57631" text="Obre aquest document"/>
+<string id="57632" text="Elimina la sel·leció&#10;Elimina"/>
+<string id="57633" text="Elimina-ho tot&#10;Elimina-ho tot"/>
+<string id="57634" text="Còpia la sel·lecció al porta-retalls&#10;Còpia"/>
+<string id="57635" text="Talla i enganxa la sel·lecció al porta-retalls&#10;Talla"/>
+<string id="57636" text="Busca el text...&#10;Cerca.."/>
+<string id="57637" text="Enganxa el contingut del porta-retalls&#10;Enganxa"/>
+<string id="57640" text="Repeteix la darrera acció&#10;Repeteix"/>
+<string id="57641" text="Substitueix el text&#10;Substitueix"/>
+<string id="57642" text="Sel·lecciona el document sencer&#10;Sel·lecciona-ho Tot"/>
+<string id="57643" text="Desfés la darrera acció&#10;Desfés"/>
+<string id="57644" text="Torna a desfer&#10;Torna a desfer"/>
+<string id="57648" text="Obre una altra finestra pel document actiu&#10;Nova Finestra"/>
+<string id="57649" text="Posa les icones a la part de baix de la finestra&#10;Recol·loca les Icones"/>
+<string id="57650" text="Disposa totes les finestres en cascada&#10;Finestres en Cascada"/>
+<string id="57651" text="Disposa les finestres en mosaic&#10;Finestres en Mosaic"/>
+<string id="57652" text="Disposa les finestres en mosaic&#10;Finestres en Mosaic"/>
+<string id="57653" text="Divideix la Finestra Activa&#10;Divideix"/>
+<string id="57664" text="Mostra la informació sobre el programa; la versió i el copyright&#10;Quant a.."/>
+<string id="57665" text="Tanca l´Amplicació; Pregunta si vol desar els documents&#10;Sortir"/>
+<string id="57680" text="Salta a la següent subfinestra&#10;Següent Subfinestra"/>
+<string id="57681" text="Retorna a la Subfinestra Anterior&#10;Subfinestra Anterior"/>
+<string id="59136" text="EXT"/>
+<string id="59137" text="CAP"/>
+<string id="59138" text="NUM"/>
+<string id="59139" text="SCRL"/>
+<string id="59140" text="OVR"/>
+<string id="59141" text="REC"/>
+<string id="59392" text="Mostra o amaba la Barra d´Eines&#10;Interuptor Barra d´Eines"/>
+<string id="59393" text="Mostra o amaba la Barra d´Estat&#10;Interruptor Barra d´Estat"/>
+<string id="61184" text="Canviar el tamany de la finestra"/>
+<string id="61185" text="Canviar la posició de la finestra"/>
+<string id="61186" text="Redueix la finestra a una icona"/>
+<string id="61187" text="Ajustar a pantalla"/>
+<string id="61188" text="Anar al següent document"/>
+<string id="61189" text="Salta al document anterior"/>
+<string id="61190" text="Tanca la finestra activa i pregunta si vol desar el document"/>
+<string id="61202" text="Restaura la finestra a una mida normal"/>
+<string id="61203" text="Activa la Llista de Tasques"/>
+<string id="61215" text="Activa aquesta Finestra"/>
+<string id="61445" text="Tanca la Previsualització d´Impressió&#10;Tanca la Previsualització"/>
+</Strings>
+</Reader>

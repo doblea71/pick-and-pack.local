@@ -1,0 +1,264 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<EnvioDTE xmlns="http://www.sii.cl/SiiDte" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sii.cl/SiiDte EnvioDTE_v10.xsd" version="1.0">
+<SetDTE ID="EnlaceFactura_SetDoc">
+	<Caratula version="1.0">
+		<RutEmisor>78115104-1</RutEmisor>
+		<RutEnvia>26822475-0</RutEnvia>
+		<RutReceptor>60803000-K</RutReceptor>
+		<FchResol>2014-08-22</FchResol>
+		<NroResol>80</NroResol>
+		<TmstFirmaEnv>2025-05-07T17:01:50</TmstFirmaEnv>
+		<SubTotDTE>
+			<TpoDTE>33</TpoDTE>
+			<NroDTE>1</NroDTE>
+		</SubTotDTE>
+	</Caratula>
+	<DTE version="1.0">
+<Documento ID="EnlaceFactura_T33F61">
+	<Encabezado>
+		<IdDoc>
+			<TipoDTE>33</TipoDTE>
+			<Folio>61</Folio>
+			<FchEmis>2025-05-07</FchEmis>
+			<FmaPago>1</FmaPago>
+			<FchCancel>2025-05-07</FchCancel>
+		<FchVenc>2025-05-07</FchVenc>
+		</IdDoc>
+		<Emisor>
+			<RUTEmisor>78115104-1</RUTEmisor>
+			<RznSoc>PUNTO PREMIUM LIMITADA</RznSoc>
+			<GiroEmis>VENTA ARTICULOS PERFUMERIA TOCADOR Y BELLEZA</GiroEmis>
+			<Acteco>477394</Acteco>
+			<CdgSIISucur>118</CdgSIISucur>
+			<DirOrigen>SALVADOR SANFUENTES 3023</DirOrigen>
+			<CmnaOrigen>SANTIAGO</CmnaOrigen>
+		<CiudadOrigen>SANTIAGO</CiudadOrigen>
+		</Emisor>
+		<Receptor>
+			<RUTRecep>7519476-5</RUTRecep>
+			<RznSocRecep>PERCIVAL MURDEN CAMPOS</RznSocRecep>
+			<GiroRecep>PAQUETERIA</GiroRecep>
+			<DirRecep>MANGANITA 1995</DirRecep>
+			<CmnaRecep>COPIAPO</CmnaRecep>
+		<CiudadRecep>COPIAPO</CiudadRecep>
+		</Receptor>
+		<RUTSolicita>26822475-0</RUTSolicita>
+			<Totales>
+			<MntNeto>30050</MntNeto>
+		<TasaIVA>19</TasaIVA>
+		<IVA>5710</IVA>
+		<MntTotal>35760</MntTotal>
+		</Totales>
+	</Encabezado>
+	<Detalle>
+	<NroLinDet>1</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>ALAN99</VlrCodigo>
+	</CdgItem>
+	<NmbItem>PERFUME MUJER 35ML</NmbItem>
+	<DscItem>PERFUME MUJER 35ML</DscItem>
+	<QtyItem>6.000</QtyItem>
+	<PrcItem>714.290</PrcItem>
+	<MontoItem>4286</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>2</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>3HS</VlrCodigo>
+	</CdgItem>
+	<NmbItem>CREMA DE MANOS ALOE VERA 75ML.12PCS</NmbItem>
+	<DscItem>CREMA DE MANOS ALOE VERA 75ML.12PCS</DscItem>
+	<QtyItem>8.000</QtyItem>
+	<PrcItem>546.220</PrcItem>
+	<MontoItem>4370</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>3</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>C70</VlrCodigo>
+	</CdgItem>
+	<NmbItem>DELINEADOR LIQUIDO COLA SIRENA AZUL</NmbItem>
+	<DscItem>DELINEADOR LIQUIDO COLA SIRENA AZUL</DscItem>
+	<QtyItem>6.000</QtyItem>
+	<PrcItem>420.170</PrcItem>
+	<MontoItem>2521</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>4</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>AN-LU01</VlrCodigo>
+	</CdgItem>
+	<NmbItem>Espejo</NmbItem>
+	<DscItem>Espejo</DscItem>
+	<QtyItem>7.000</QtyItem>
+	<PrcItem>193.280</PrcItem>
+	<MontoItem>1353</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>5</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>XZ41</VlrCodigo>
+	</CdgItem>
+	<NmbItem>SET DE LIMA DE UNAS 600XCAJA</NmbItem>
+	<DscItem>SET DE LIMA DE UNAS 600XCAJA</DscItem>
+	<QtyItem>4.000</QtyItem>
+	<PrcItem>504.200</PrcItem>
+	<MontoItem>2017</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>6</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>G13C</VlrCodigo>
+	</CdgItem>
+	<NmbItem>LAPIZ LABIAL MATE</NmbItem>
+	<DscItem>LAPIZ LABIAL MATE</DscItem>
+	<QtyItem>6.000</QtyItem>
+	<PrcItem>504.200</PrcItem>
+	<MontoItem>3025</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>7</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>B80</VlrCodigo>
+	</CdgItem>
+	<NmbItem>MASCARA DE PESTANA</NmbItem>
+	<DscItem>MASCARA DE PESTANA</DscItem>
+	<QtyItem>6.000</QtyItem>
+	<PrcItem>714.290</PrcItem>
+	<MontoItem>4286</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>8</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>HZS-LY01</VlrCodigo>
+	</CdgItem>
+	<NmbItem>SET BROCHAS DE MAQUILLAJE</NmbItem>
+	<DscItem>SET BROCHAS DE MAQUILLAJE</DscItem>
+	<QtyItem>5.000</QtyItem>
+	<PrcItem>1008.400</PrcItem>
+	<MontoItem>5042</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>9</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>ZHU03</VlrCodigo>
+	</CdgItem>
+	<NmbItem>ENCRESPADOR MANUAL DE PESTANAS</NmbItem>
+	<DscItem>ENCRESPADOR MANUAL DE PESTANAS</DscItem>
+	<QtyItem>5.000</QtyItem>
+	<PrcItem>630.250</PrcItem>
+	<MontoItem>3151</MontoItem>
+	</Detalle>
+	<TED version="1.0"><DD><RE>78115104-1</RE><TD>33</TD><F>61</F><FE>2025-05-07</FE><RR>7519476-5</RR><RSR>PERCIVAL MURDEN CAMPOS</RSR><MNT>35760</MNT><IT1>PERFUME MUJER 35ML</IT1><CAF version="1.0"><DA><RE>78115104-1</RE><RS>PUNTO PREMIUM LIMITADA</RS><TD>33</TD><RNG><D>51</D><H>75</H></RNG><FA>2025-05-05</FA><RSAPK><M>rAXhRP048WXUMpBoWGcxCsxGwTi9symDy1BTyJgiwwTwS478I4q6vaCVQEUq1UQaZQDzNoGlA43ExvLPfjOkAw==</M><E>Aw==</E></RSAPK><IDK>300</IDK></DA><FRMA algoritmo="SHA1withRSA">FQ3KpQsbupBv1VrHhryn26kY8iC3AOHrUxssVg5W1bBLQFLTep0wqFVhxKxv/F0s9dJLKY29P3pclVRBwPp8ag==</FRMA></CAF><TSTED>2025-05-07T17:01:50</TSTED></DD><FRMT algoritmo="SHA1withRSA">ZwNKaSLqucWBVy+mBQKnyWrU+RWkiIrZUlxHIYzOFanBqYYsP9uuEu+7A1ZIrRNYRVo5AQCueePHj+vCurSBlQ==</FRMT></TED>
+<TmstFirma>2025-05-07T17:01:50</TmstFirma></Documento>
+<Signature xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo xmlns="http://www.w3.org/2000/09/xmldsig#"><CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1"/><Reference URI="#EnlaceFactura_T33F61"><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1"/><DigestValue>bkCXKfHEuPSA6gUOct+QfEpISoU=</DigestValue></Reference></SignedInfo><SignatureValue>uiKrufwRMUrm01q2PUchE78do+RZ7rBnD82vjDFj86k34EOuhu4HaAGrSibCxZWp
+7hegay1iUkJWqFdPTOW7B+cGhE0ebwxGrf0nzj0Lc6nRR4AXzIlmEtMBuATfpzNa
+XtCgMfyeP+uiDp1SpSeaJICNqkoHIJsv4UCbMhNBAfrIAsznAoZS3uM6XV7CJJ6W
+s3/PbWE1n+esCthCYABHmFpkHlEeVrqsjxhYlwt8drUxUqmaenYZ58M+tLlY58G/
+Hkij0RgGqfIOp/5G5G/AWY/FFahejO3NBJq63cdTd+J6hV14IKoWkzUMup4OGznn
+VqxqPYdO6cNsxRF2KcvXbA==</SignatureValue><KeyInfo><KeyValue><RSAKeyValue><Modulus>1cwkvKE48/BA1HsgZ5iNOELDADcYj2Kl4dH3IOy4T13t4xPeIwX0KImeZ0qfoEJJ
+WsRTMkarhbi4atREcKVWR6gbbHsMqJCci6EjdMKdvO96QYRW7NnIzF8AQiO8Oz1l
+Hbh6xTLOV89CP42gXPFiW1r6f33K+rWGxWgsQUWlZjRmTWS8MB/2WoSCiWRs8LVY
+/us6hJcbtlHj5sxHL4GY8TdLHDanfCXl4AGblX87zSBcojr0/Qh4/0waCUBw1Ked
+4c7hDDN6gnHeaazjpSoqxDfqkQdwGb9f2VhRoUBgwci4rfEpK1jCtdY98kvtdGGh
+NZSOR6swdW9I9y54y8h5rQ==</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><X509Data><X509Certificate>MIIHrDCCBZSgAwIBAgIKG7B0zAABAA3egTANBgkqhkiG9w0BAQsFADCBvzELMAkG
+A1UEBhMCQ0wxHTAbBgNVBAgTFFJlZ2lvbiBNZXRyb3BvbGl0YW5hMREwDwYDVQQH
+EwhTYW50aWFnbzEUMBIGA1UEChMLRS1DRVJUQ0hJTEUxIDAeBgNVBAsTF0F1dG9y
+aWRhZCBDZXJ0aWZpY2Fkb3JhMR4wHAYDVQQDExVFLUNFUlRDSElMRSBDQSBGRVMg
+MDIxJjAkBgkqhkiG9w0BCQEWF3NjbGllbnRlQGUtY2VydGNoaWxlLmNsMB4XDTI1
+MDQwNzE3MDMxN1oXDTI4MDQwNjE3MDMxN1owgagxCzAJBgNVBAYTAkNMMSIwIAYD
+VQQIExlNRVRST1BPTElUQU5BIERFIFNBTlRJQUdPMREwDwYDVQQHEwhTQU5USUFH
+TzERMA8GA1UEChMISFVBTkNIT1UxCjAIBgNVBAsMASoxGDAWBgNVBAMTD0hVQU5D
+SE9VIExJQU5HIDEpMCcGCSqGSIb3DQEJARYaT1NDQVJQSVpBUlJPQ1JVWkBHTUFJ
+TC5DT00wggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIBAQDVzCS8oTjz8EDU
+eyBnmI04QsMANxiPYqXh0fcg7LhPXe3jE94jBfQoiZ5nSp+gQklaxFMyRquFuLhq
+1ERwpVZHqBtsewyokJyLoSN0wp2873pBhFbs2cjMXwBCI7w7PWUduHrFMs5Xz0I/
+jaBc8WJbWvp/fcr6tYbFaCxBRaVmNGZNZLwwH/ZahIKJZGzwtVj+6zqElxu2UePm
+zEcvgZjxN0scNqd8JeXgAZuVfzvNIFyiOvT9CHj/TBoJQHDUp53hzuEMM3qCcd5p
+rOOlKirEN+qRB3AZv1/ZWFGhQGDByLit8SkrWMK11j3yS+10YaE1lI5HqzB1b0j3
+LnjLyHmtAgMBAAGjggK9MIICuTCCAV8GA1UdIASCAVYwggFSMIIBTgYIKwYBBAHD
+UgUwggFAMD0GCCsGAQUFBwIBFjFodHRwczovL3d3dy5lLWNlcnRjaGlsZS5jbC9w
+b2xpdGljYXMteS1wcmFjdGljYXMvMIH+BggrBgEFBQcCAjCB8R6B7gBFAGwAIABy
+AGUAcwBwAG8AbgBkAGUAcgAgAGUAcwB0AGUAIABmAG8AcgBtAHUAbABhAHIAaQBv
+ACAAZQBzACAAdQBuACAAcgBlAHEAdQBpAHMAaQB0AG8AIABpAG4AZABpAHMAcABl
+AG4AcwBhAGIAbABlACAAcABhAHIAYQAgAGQAYQByACAAaQBuAGkAYwBpAG8AIABh
+AGwAIABwAHIAbwBjAGUAcwBvACAAZABlACAAYwBlAHIAdABpAGYAaQBjAGEAYwBp
+APMAbgAuACAAUABvAHMAdABlAHIAaQBvAHIAbQBlAG4AdABlACwwHQYDVR0OBBYE
+FBtpfRYA9V47I2HjIwDYCo5FNQxmMAsGA1UdDwQEAwIE8DAjBgNVHREEHDAaoBgG
+CCsGAQQBwQEBoAwWCjI2ODIyNDc1LTAwHwYDVR0jBBgwFoAUdNYhs/Ra6C18u1kG
+Y0PvabQ6kwQwQAYDVR0fBDkwNzA1oDOgMYYvaHR0cDovL2NybC5lY2VydGNoaWxl
+LmNsL0UtQ0VSVENISUxFQ0FGRVMwMi5jcmwwPQYIKwYBBQUHAQEEMTAvMC0GCCsG
+AQUFBzABhiFodHRwOi8vb2NzcGZlcy5lY2VydGNoaWxlLmNsL29jc3AwPAYJKwYB
+BAGCNxUHBC8wLQYlKwYBBAGCNxUIgd3STZfUOoaJnQaHiM5vg6/MYEWG0uwIhsfK
+fQIBZAIBBzAjBgNVHRIEHDAaoBgGCCsGAQQBwQECoAwWCjk2OTI4MTgwLTUwDQYJ
+KoZIhvcNAQELBQADggIBACh7dEG926HzEBc0yko0WaPVxIPhGYjruf5SmByJxpfo
+GlcG6eFoPYH/Ls8aavIfc0mx8OElmP3/ZLD4CRh1b3raK1FCMAQcS9+N2PPCaTAu
+CEfhln/BJa7cVsl16/elenGslB8DXYJwAm6S6Uspq69s6UjuaDs3Qx+yTTF3yG67
+FRgN7ApF5osaDm6ym+WIQitFsfA9KakVVBNuvJppjdGJueFDl9iJ+Bfv9g9m9wvt
+GGUJ5c3nn4v+zD9w3aDm4wPqqEbmX46toSG7sbecVWMY9HkWZ3rdZQHzRF2DhSvp
+8kIUqYfZ4jOoxDjHNwctcms5cWmRxT0GFPJAiKlIRIskWmOJOvGM6ivf2Jk/9eLu
+buji3ppsJ2qqMRChFsj2I/45xhYsRMPuhDzHPPFdcIgyzVIgbuaK44ZFOuo/KpCu
+jgwE/y7bLCau6zEW/ugg/9l4ySn4ZRxzod9rQNzfQSZq1vExZ/vkJsYKINYy6Ft9
+AteY8nQPnYEjTHea5YMgbF7bYEHlS7eDIIHs5UxmdM505oycJDCqdfqOyvCheR9l
+l+qeZPZdN9yIWIqOKoVyaSyMm7nayH1n6fOa78fyPgg4zxiHbIFNdQt85b50rl/z
+dvqMu210tCUN4NW0kh/8XDMor/V6S3vtLTlEujRXcJWbrHfZX+q0/1505tIywVlV</X509Certificate></X509Data></KeyInfo></Signature></DTE>
+	</SetDTE><Signature xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo xmlns="http://www.w3.org/2000/09/xmldsig#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"><CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1"/><Reference URI="#EnlaceFactura_SetDoc"><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1"/><DigestValue>F/Z5tVTYP5O9oGqWJnHP6+EvtKk=</DigestValue></Reference></SignedInfo><SignatureValue>SNOb1e/Br1kLxB3ronnMoJmFl5omcrWDJYf7PToed0p8ROHOwoMq3BYh/kIz37CB
+8qy1fkMbiEvXvdq8LN5Cj/rLdwdMC2Rd3bR2S3itTUTejwzh/+C2EMzpPiTPmd+x
+ASxBrafV4hjSdUsfoQiwF+RdJaQlTbsUF/vBKV1/S2/IaK5Qd9eujp4k2OH9EwrC
+JsziAtE0KAGoEhn91ROEv2+jG8GLQI+hfJ96hzEVeELjxZSQfUQk+hZSHWEQhIGR
+w5Pz48ABNvcjv6hq7aMfPUKzG7MnXvCIpYjaOUdH53iDGOTp7tkcHOFWwn9Z7XTu
+KycqXhdgRUMVV80xL1v0uA==</SignatureValue><KeyInfo><KeyValue><RSAKeyValue><Modulus>1cwkvKE48/BA1HsgZ5iNOELDADcYj2Kl4dH3IOy4T13t4xPeIwX0KImeZ0qfoEJJ
+WsRTMkarhbi4atREcKVWR6gbbHsMqJCci6EjdMKdvO96QYRW7NnIzF8AQiO8Oz1l
+Hbh6xTLOV89CP42gXPFiW1r6f33K+rWGxWgsQUWlZjRmTWS8MB/2WoSCiWRs8LVY
+/us6hJcbtlHj5sxHL4GY8TdLHDanfCXl4AGblX87zSBcojr0/Qh4/0waCUBw1Ked
+4c7hDDN6gnHeaazjpSoqxDfqkQdwGb9f2VhRoUBgwci4rfEpK1jCtdY98kvtdGGh
+NZSOR6swdW9I9y54y8h5rQ==</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><X509Data><X509Certificate>MIIHrDCCBZSgAwIBAgIKG7B0zAABAA3egTANBgkqhkiG9w0BAQsFADCBvzELMAkG
+A1UEBhMCQ0wxHTAbBgNVBAgTFFJlZ2lvbiBNZXRyb3BvbGl0YW5hMREwDwYDVQQH
+EwhTYW50aWFnbzEUMBIGA1UEChMLRS1DRVJUQ0hJTEUxIDAeBgNVBAsTF0F1dG9y
+aWRhZCBDZXJ0aWZpY2Fkb3JhMR4wHAYDVQQDExVFLUNFUlRDSElMRSBDQSBGRVMg
+MDIxJjAkBgkqhkiG9w0BCQEWF3NjbGllbnRlQGUtY2VydGNoaWxlLmNsMB4XDTI1
+MDQwNzE3MDMxN1oXDTI4MDQwNjE3MDMxN1owgagxCzAJBgNVBAYTAkNMMSIwIAYD
+VQQIExlNRVRST1BPTElUQU5BIERFIFNBTlRJQUdPMREwDwYDVQQHEwhTQU5USUFH
+TzERMA8GA1UEChMISFVBTkNIT1UxCjAIBgNVBAsMASoxGDAWBgNVBAMTD0hVQU5D
+SE9VIExJQU5HIDEpMCcGCSqGSIb3DQEJARYaT1NDQVJQSVpBUlJPQ1JVWkBHTUFJ
+TC5DT00wggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIBAQDVzCS8oTjz8EDU
+eyBnmI04QsMANxiPYqXh0fcg7LhPXe3jE94jBfQoiZ5nSp+gQklaxFMyRquFuLhq
+1ERwpVZHqBtsewyokJyLoSN0wp2873pBhFbs2cjMXwBCI7w7PWUduHrFMs5Xz0I/
+jaBc8WJbWvp/fcr6tYbFaCxBRaVmNGZNZLwwH/ZahIKJZGzwtVj+6zqElxu2UePm
+zEcvgZjxN0scNqd8JeXgAZuVfzvNIFyiOvT9CHj/TBoJQHDUp53hzuEMM3qCcd5p
+rOOlKirEN+qRB3AZv1/ZWFGhQGDByLit8SkrWMK11j3yS+10YaE1lI5HqzB1b0j3
+LnjLyHmtAgMBAAGjggK9MIICuTCCAV8GA1UdIASCAVYwggFSMIIBTgYIKwYBBAHD
+UgUwggFAMD0GCCsGAQUFBwIBFjFodHRwczovL3d3dy5lLWNlcnRjaGlsZS5jbC9w
+b2xpdGljYXMteS1wcmFjdGljYXMvMIH+BggrBgEFBQcCAjCB8R6B7gBFAGwAIABy
+AGUAcwBwAG8AbgBkAGUAcgAgAGUAcwB0AGUAIABmAG8AcgBtAHUAbABhAHIAaQBv
+ACAAZQBzACAAdQBuACAAcgBlAHEAdQBpAHMAaQB0AG8AIABpAG4AZABpAHMAcABl
+AG4AcwBhAGIAbABlACAAcABhAHIAYQAgAGQAYQByACAAaQBuAGkAYwBpAG8AIABh
+AGwAIABwAHIAbwBjAGUAcwBvACAAZABlACAAYwBlAHIAdABpAGYAaQBjAGEAYwBp
+APMAbgAuACAAUABvAHMAdABlAHIAaQBvAHIAbQBlAG4AdABlACwwHQYDVR0OBBYE
+FBtpfRYA9V47I2HjIwDYCo5FNQxmMAsGA1UdDwQEAwIE8DAjBgNVHREEHDAaoBgG
+CCsGAQQBwQEBoAwWCjI2ODIyNDc1LTAwHwYDVR0jBBgwFoAUdNYhs/Ra6C18u1kG
+Y0PvabQ6kwQwQAYDVR0fBDkwNzA1oDOgMYYvaHR0cDovL2NybC5lY2VydGNoaWxl
+LmNsL0UtQ0VSVENISUxFQ0FGRVMwMi5jcmwwPQYIKwYBBQUHAQEEMTAvMC0GCCsG
+AQUFBzABhiFodHRwOi8vb2NzcGZlcy5lY2VydGNoaWxlLmNsL29jc3AwPAYJKwYB
+BAGCNxUHBC8wLQYlKwYBBAGCNxUIgd3STZfUOoaJnQaHiM5vg6/MYEWG0uwIhsfK
+fQIBZAIBBzAjBgNVHRIEHDAaoBgGCCsGAQQBwQECoAwWCjk2OTI4MTgwLTUwDQYJ
+KoZIhvcNAQELBQADggIBACh7dEG926HzEBc0yko0WaPVxIPhGYjruf5SmByJxpfo
+GlcG6eFoPYH/Ls8aavIfc0mx8OElmP3/ZLD4CRh1b3raK1FCMAQcS9+N2PPCaTAu
+CEfhln/BJa7cVsl16/elenGslB8DXYJwAm6S6Uspq69s6UjuaDs3Qx+yTTF3yG67
+FRgN7ApF5osaDm6ym+WIQitFsfA9KakVVBNuvJppjdGJueFDl9iJ+Bfv9g9m9wvt
+GGUJ5c3nn4v+zD9w3aDm4wPqqEbmX46toSG7sbecVWMY9HkWZ3rdZQHzRF2DhSvp
+8kIUqYfZ4jOoxDjHNwctcms5cWmRxT0GFPJAiKlIRIskWmOJOvGM6ivf2Jk/9eLu
+buji3ppsJ2qqMRChFsj2I/45xhYsRMPuhDzHPPFdcIgyzVIgbuaK44ZFOuo/KpCu
+jgwE/y7bLCau6zEW/ugg/9l4ySn4ZRxzod9rQNzfQSZq1vExZ/vkJsYKINYy6Ft9
+AteY8nQPnYEjTHea5YMgbF7bYEHlS7eDIIHs5UxmdM505oycJDCqdfqOyvCheR9l
+l+qeZPZdN9yIWIqOKoVyaSyMm7nayH1n6fOa78fyPgg4zxiHbIFNdQt85b50rl/z
+dvqMu210tCUN4NW0kh/8XDMor/V6S3vtLTlEujRXcJWbrHfZX+q0/1505tIywVlV</X509Certificate></X509Data></KeyInfo></Signature></EnvioDTE>

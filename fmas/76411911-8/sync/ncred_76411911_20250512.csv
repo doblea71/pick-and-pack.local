@@ -1,0 +1,5 @@
+coddoc,codfactura,fecha,iva,codcliente,coddir,estado,totaldoc,borrado,codvendedor,codtransporte,codformapago,descuentototal,numdocimpreso,observacion,tipodoc,fechavencimiento,cuotas,boleta,local,tipodte,trackid,codref,dice,debedecir,rut_emi,loc_emi
+1,6,2025-04-16,19,2410,2410,3,900,0,7,,1,37.000000,1,Devolucion,A,,1,0,1,61,0239238208,1,,,,0
+2,3,2025-04-16,19,7586,7586,0,47481,0,7,,1,0.000000,2,devolucion,A,,1,0,1,61,,0,,,,0
+3,6,2025-04-16,19,2410,2410,3,900,0,7,,1,37.000000,3,Devolucion,A,,1,0,1,61,0239238314,1,,,,0
+4,17,2025-04-17,19,7467,7467,3,8000,0,7,,1,0.000000,4,devolucion,A,,1,0,1,61,0239257730,1,,,,0

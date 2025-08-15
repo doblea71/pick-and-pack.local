@@ -1,0 +1,11 @@
+UPDATE clientes 
+        SET 
+        nombre='ASESORIAS INFORMATICAS OSCAR PIZARRO CRUZ EIR', 
+        girocliente='DESARROLLO INFORMATICO', 
+        movil='+56993590764', 
+        telefono='+56993590764', 
+        email='oscarpizarrocruz@facturemas.cl', 
+        direccion='Antuhuenu 7277' 
+        WHERE 
+        codcliente='18707'
+    

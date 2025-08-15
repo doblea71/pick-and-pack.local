@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<EnvioDTE xmlns="http://www.sii.cl/SiiDte" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sii.cl/SiiDte EnvioDTE_v10.xsd" version="1.0">
+<SetDTE ID="EnlaceFactura_SetDoc">
+	<Caratula version="1.0">
+		<RutEmisor>78115104-1</RutEmisor>
+		<RutEnvia>26822475-0</RutEnvia>
+		<RutReceptor>60803000-K</RutReceptor>
+		<FchResol>2014-08-22</FchResol>
+		<NroResol>80</NroResol>
+		<TmstFirmaEnv>2025-05-19T12:03:14</TmstFirmaEnv>
+		<SubTotDTE>
+			<TpoDTE>33</TpoDTE>
+			<NroDTE>1</NroDTE>
+		</SubTotDTE>
+	</Caratula>
+	<DTE version="1.0">
+<Documento ID="EnlaceFactura_T33F132">
+	<Encabezado>
+		<IdDoc>
+			<TipoDTE>33</TipoDTE>
+			<Folio>132</Folio>
+			<FchEmis>2025-05-19</FchEmis>
+			<FmaPago>1</FmaPago>
+			<FchCancel>2025-05-19</FchCancel>
+		<FchVenc>2025-05-19</FchVenc>
+		</IdDoc>
+		<Emisor>
+			<RUTEmisor>78115104-1</RUTEmisor>
+			<RznSoc>PUNTO PREMIUM LIMITADA</RznSoc>
+			<GiroEmis>VENTA ARTICULOS PERFUMERIA TOCADOR Y BELLEZA</GiroEmis>
+			<Acteco>477394</Acteco>
+			<CdgSIISucur>118</CdgSIISucur>
+			<DirOrigen>SALVADOR SANFUENTES 3023</DirOrigen>
+			<CmnaOrigen>SANTIAGO</CmnaOrigen>
+		<CiudadOrigen>SANTIAGO</CiudadOrigen>
+		</Emisor>
+		<Receptor>
+			<RUTRecep>22790982-K</RUTRecep>
+			<RznSocRecep>SABINA MARGARITA SOLANO VALLADARES</RznSocRecep>
+			<GiroRecep>VENTA AL POR MAYOR DE PRODUCTOS TEXTILE</GiroRecep>
+			<DirRecep>avenida conche toro 9009</DirRecep>
+			<CmnaRecep>santiago</CmnaRecep>
+		<CiudadRecep>santiago</CiudadRecep>
+		</Receptor>
+		<RUTSolicita>26822475-0</RUTSolicita>
+			<Totales>
+			<MntNeto>136134</MntNeto>
+		<TasaIVA>19</TasaIVA>
+		<IVA>25866</IVA>
+		<MntTotal>162000</MntTotal>
+		</Totales>
+	</Encabezado>
+	<Detalle>
+	<NroLinDet>1</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>S211</VlrCodigo>
+	</CdgItem>
+	<NmbItem>Cortaunas</NmbItem>
+	<DscItem>Cortaunas</DscItem>
+	<QtyItem>48.000</QtyItem>
+	<PrcItem>420.170</PrcItem>
+	<MontoItem>20168</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>2</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>S602</VlrCodigo>
+	</CdgItem>
+	<NmbItem>SET DE UNAS POSTIZAS NINA 100 PACK DE 12</NmbItem>
+	<DscItem>SET DE UNAS POSTIZAS NINA 100 PACK DE 12</DscItem>
+	<QtyItem>72.000</QtyItem>
+	<PrcItem>210.080</PrcItem>
+	<MontoItem>15126</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>3</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>JMJSK02</VlrCodigo>
+	</CdgItem>
+	<NmbItem>ENCRESPADOR DE PESTANAS</NmbItem>
+	<DscItem>ENCRESPADOR DE PESTANAS</DscItem>
+	<QtyItem>36.000</QtyItem>
+	<PrcItem>588.240</PrcItem>
+	<MontoItem>21177</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>4</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>JMJSK13</VlrCodigo>
+	</CdgItem>
+	<NmbItem>Rizador de pestañas mango solido con di</NmbItem>
+	<DscItem>Rizador de pestañas mango solido con di</DscItem>
+	<QtyItem>36.000</QtyItem>
+	<PrcItem>420.170</PrcItem>
+	<MontoItem>15126</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>5</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>H114</VlrCodigo>
+	</CdgItem>
+	<NmbItem>PEGAMENTO PARA PESTANAS</NmbItem>
+	<DscItem>PEGAMENTO PARA PESTANAS</DscItem>
+	<QtyItem>24.000</QtyItem>
+	<PrcItem>210.080</PrcItem>
+	<MontoItem>5042</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>6</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>H114W</VlrCodigo>
+	</CdgItem>
+	<NmbItem>PEGAMENTO PARA PESTANAS</NmbItem>
+	<DscItem>PEGAMENTO PARA PESTANAS</DscItem>
+	<QtyItem>24.000</QtyItem>
+	<PrcItem>210.080</PrcItem>
+	<MontoItem>5042</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>7</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>F129</VlrCodigo>
+	</CdgItem>
+	<NmbItem>Brillo labial 15ml</NmbItem>
+	<DscItem>Brillo labial 15ml</DscItem>
+	<QtyItem>48.000</QtyItem>
+	<PrcItem>462.180</PrcItem>
+	<MontoItem>22185</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>8</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>S12</VlrCodigo>
+	</CdgItem>
+	<NmbItem>LABIAL BALSAMO INCOLORO X24PCS</NmbItem>
+	<DscItem>LABIAL BALSAMO INCOLORO X24PCS</DscItem>
+	<QtyItem>24.000</QtyItem>
+	<PrcItem>294.120</PrcItem>
+	<MontoItem>7059</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>9</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>Z03</VlrCodigo>
+	</CdgItem>
+	<NmbItem>QUITA ESMALTE LIQUIDO</NmbItem>
+	<DscItem>QUITA ESMALTE LIQUIDO</DscItem>
+	<QtyItem>24.000</QtyItem>
+	<PrcItem>210.080</PrcItem>
+	<MontoItem>5042</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>10</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>C47-3</VlrCodigo>
+	</CdgItem>
+	<NmbItem>DELINEADOR LAPIZ Y CEJAS</NmbItem>
+	<DscItem>DELINEADOR LAPIZ Y CEJAS</DscItem>
+	<QtyItem>8.000</QtyItem>
+	<PrcItem>2521.010</PrcItem>
+	<MontoItem>20168</MontoItem>
+	</Detalle>
+	<TED version="1.0"><DD><RE>78115104-1</RE><TD>33</TD><F>132</F><FE>2025-05-19</FE><RR>22790982-K</RR><RSR>SABINA MARGARITA SOLANO VALLADARES</RSR><MNT>162000</MNT><IT1>Cortaunas                               </IT1><CAF version="1.0"><DA><RE>78115104-1</RE><RS>PUNTO PREMIUM LIMITADA</RS><TD>33</TD><RNG><D>117</D><H>216</H></RNG><FA>2025-05-13</FA><RSAPK><M>wdj1Af9os/cwCqyoD6cPlVTQ1yj+oE4OAc7mR4mpub9FP8LC+i+GG0PuZxBIpqJvXzew3Y3po8oN/egCIRqPrw==</M><E>Aw==</E></RSAPK><IDK>300</IDK></DA><FRMA algoritmo="SHA1withRSA">ABHXICujBXXtHtVj6be7CxBuAEF6cV/Yp7iOEWyq35hMEM6dAhYXorU0D4CuncKx40tTT8nHPAYd7oaoXYFokg==</FRMA></CAF><TSTED>2025-05-19T12:03:14</TSTED></DD><FRMT algoritmo="SHA1withRSA">i16bQ/R6xtLOxDwesRepMg3dHhxRikgWIMiSUvTJ3X/06YQHMSA7AC2MUh6CoE42/fDLl67HkGDLq09cK5w7Rg==</FRMT></TED>
+<TmstFirma>2025-05-19T12:03:14</TmstFirma></Documento>
+<Signature xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo xmlns="http://www.w3.org/2000/09/xmldsig#"><CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1"/><Reference URI="#EnlaceFactura_T33F132"><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1"/><DigestValue>3hWplv6Ymu5HK71XqtkqfyxAu1k=</DigestValue></Reference></SignedInfo><SignatureValue>JBkeM6vQnBTqazsHI4JsAU2B81WphY0zqpN+R+5ZF9TdbemB1MuMNmLcewSVNVlw
+OBqrgW2ehE5ldaYccriehwSCWpxJRrOInQDc4DOGUZIRS2RhidIbOLVUo40JTkhR
+XbM9pSzpXVI1AXvJccikCUwzF+EteAc15EpdwBd2dmMiEavDT2Aqb1Zpw6wU0KZV
+7gHMtPDWQo99w21I2DrGZVY59xQxYiphyqCPMwaajMPjNRPJM7gqZDZJHSQM/BTa
+KYxYfYqbelxTjQhhkwnOkK953q8DvJ7HA+ubAy39R/1chNjJZhFKqpUYF1Ks9mxz
+5b+d4Q4E3xyIVX7aM9UX7A==</SignatureValue><KeyInfo><KeyValue><RSAKeyValue><Modulus>1cwkvKE48/BA1HsgZ5iNOELDADcYj2Kl4dH3IOy4T13t4xPeIwX0KImeZ0qfoEJJ
+WsRTMkarhbi4atREcKVWR6gbbHsMqJCci6EjdMKdvO96QYRW7NnIzF8AQiO8Oz1l
+Hbh6xTLOV89CP42gXPFiW1r6f33K+rWGxWgsQUWlZjRmTWS8MB/2WoSCiWRs8LVY
+/us6hJcbtlHj5sxHL4GY8TdLHDanfCXl4AGblX87zSBcojr0/Qh4/0waCUBw1Ked
+4c7hDDN6gnHeaazjpSoqxDfqkQdwGb9f2VhRoUBgwci4rfEpK1jCtdY98kvtdGGh
+NZSOR6swdW9I9y54y8h5rQ==</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><X509Data><X509Certificate>MIIHrDCCBZSgAwIBAgIKG7B0zAABAA3egTANBgkqhkiG9w0BAQsFADCBvzELMAkG
+A1UEBhMCQ0wxHTAbBgNVBAgTFFJlZ2lvbiBNZXRyb3BvbGl0YW5hMREwDwYDVQQH
+EwhTYW50aWFnbzEUMBIGA1UEChMLRS1DRVJUQ0hJTEUxIDAeBgNVBAsTF0F1dG9y
+aWRhZCBDZXJ0aWZpY2Fkb3JhMR4wHAYDVQQDExVFLUNFUlRDSElMRSBDQSBGRVMg
+MDIxJjAkBgkqhkiG9w0BCQEWF3NjbGllbnRlQGUtY2VydGNoaWxlLmNsMB4XDTI1
+MDQwNzE3MDMxN1oXDTI4MDQwNjE3MDMxN1owgagxCzAJBgNVBAYTAkNMMSIwIAYD
+VQQIExlNRVRST1BPTElUQU5BIERFIFNBTlRJQUdPMREwDwYDVQQHEwhTQU5USUFH
+TzERMA8GA1UEChMISFVBTkNIT1UxCjAIBgNVBAsMASoxGDAWBgNVBAMTD0hVQU5D
+SE9VIExJQU5HIDEpMCcGCSqGSIb3DQEJARYaT1NDQVJQSVpBUlJPQ1JVWkBHTUFJ
+TC5DT00wggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIBAQDVzCS8oTjz8EDU
+eyBnmI04QsMANxiPYqXh0fcg7LhPXe3jE94jBfQoiZ5nSp+gQklaxFMyRquFuLhq
+1ERwpVZHqBtsewyokJyLoSN0wp2873pBhFbs2cjMXwBCI7w7PWUduHrFMs5Xz0I/
+jaBc8WJbWvp/fcr6tYbFaCxBRaVmNGZNZLwwH/ZahIKJZGzwtVj+6zqElxu2UePm
+zEcvgZjxN0scNqd8JeXgAZuVfzvNIFyiOvT9CHj/TBoJQHDUp53hzuEMM3qCcd5p
+rOOlKirEN+qRB3AZv1/ZWFGhQGDByLit8SkrWMK11j3yS+10YaE1lI5HqzB1b0j3
+LnjLyHmtAgMBAAGjggK9MIICuTCCAV8GA1UdIASCAVYwggFSMIIBTgYIKwYBBAHD
+UgUwggFAMD0GCCsGAQUFBwIBFjFodHRwczovL3d3dy5lLWNlcnRjaGlsZS5jbC9w
+b2xpdGljYXMteS1wcmFjdGljYXMvMIH+BggrBgEFBQcCAjCB8R6B7gBFAGwAIABy
+AGUAcwBwAG8AbgBkAGUAcgAgAGUAcwB0AGUAIABmAG8AcgBtAHUAbABhAHIAaQBv
+ACAAZQBzACAAdQBuACAAcgBlAHEAdQBpAHMAaQB0AG8AIABpAG4AZABpAHMAcABl
+AG4AcwBhAGIAbABlACAAcABhAHIAYQAgAGQAYQByACAAaQBuAGkAYwBpAG8AIABh
+AGwAIABwAHIAbwBjAGUAcwBvACAAZABlACAAYwBlAHIAdABpAGYAaQBjAGEAYwBp
+APMAbgAuACAAUABvAHMAdABlAHIAaQBvAHIAbQBlAG4AdABlACwwHQYDVR0OBBYE
+FBtpfRYA9V47I2HjIwDYCo5FNQxmMAsGA1UdDwQEAwIE8DAjBgNVHREEHDAaoBgG
+CCsGAQQBwQEBoAwWCjI2ODIyNDc1LTAwHwYDVR0jBBgwFoAUdNYhs/Ra6C18u1kG
+Y0PvabQ6kwQwQAYDVR0fBDkwNzA1oDOgMYYvaHR0cDovL2NybC5lY2VydGNoaWxl
+LmNsL0UtQ0VSVENISUxFQ0FGRVMwMi5jcmwwPQYIKwYBBQUHAQEEMTAvMC0GCCsG
+AQUFBzABhiFodHRwOi8vb2NzcGZlcy5lY2VydGNoaWxlLmNsL29jc3AwPAYJKwYB
+BAGCNxUHBC8wLQYlKwYBBAGCNxUIgd3STZfUOoaJnQaHiM5vg6/MYEWG0uwIhsfK
+fQIBZAIBBzAjBgNVHRIEHDAaoBgGCCsGAQQBwQECoAwWCjk2OTI4MTgwLTUwDQYJ
+KoZIhvcNAQELBQADggIBACh7dEG926HzEBc0yko0WaPVxIPhGYjruf5SmByJxpfo
+GlcG6eFoPYH/Ls8aavIfc0mx8OElmP3/ZLD4CRh1b3raK1FCMAQcS9+N2PPCaTAu
+CEfhln/BJa7cVsl16/elenGslB8DXYJwAm6S6Uspq69s6UjuaDs3Qx+yTTF3yG67
+FRgN7ApF5osaDm6ym+WIQitFsfA9KakVVBNuvJppjdGJueFDl9iJ+Bfv9g9m9wvt
+GGUJ5c3nn4v+zD9w3aDm4wPqqEbmX46toSG7sbecVWMY9HkWZ3rdZQHzRF2DhSvp
+8kIUqYfZ4jOoxDjHNwctcms5cWmRxT0GFPJAiKlIRIskWmOJOvGM6ivf2Jk/9eLu
+buji3ppsJ2qqMRChFsj2I/45xhYsRMPuhDzHPPFdcIgyzVIgbuaK44ZFOuo/KpCu
+jgwE/y7bLCau6zEW/ugg/9l4ySn4ZRxzod9rQNzfQSZq1vExZ/vkJsYKINYy6Ft9
+AteY8nQPnYEjTHea5YMgbF7bYEHlS7eDIIHs5UxmdM505oycJDCqdfqOyvCheR9l
+l+qeZPZdN9yIWIqOKoVyaSyMm7nayH1n6fOa78fyPgg4zxiHbIFNdQt85b50rl/z
+dvqMu210tCUN4NW0kh/8XDMor/V6S3vtLTlEujRXcJWbrHfZX+q0/1505tIywVlV</X509Certificate></X509Data></KeyInfo></Signature></DTE>
+	</SetDTE><Signature xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo xmlns="http://www.w3.org/2000/09/xmldsig#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"><CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1"/><Reference URI="#EnlaceFactura_SetDoc"><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1"/><DigestValue>XM+bPi6w7TPFcRflZG8VDDzlXOg=</DigestValue></Reference></SignedInfo><SignatureValue>NakB1hPWkIQa0tA1GH5DANnP11TI/2xwRTOyZBlyJHrLfGk0hPwY1n2SrEKdOGMR
+o8sgBuW0UmttwWV5dGdUsLxK5cJP5ya5y84eCtzjTdMKHyqFXQ2FDEr8haZtT9oi
+FjD1xlycSvuw3DFFmCRuNPTG6x6ktVKLVZWtxSpmTnyCBnQ4KqMLofSFKp4FcqqE
+hflKjUDsG4BVXjvCE9lm63sGqrBsrl5S3LRK/MWzQt3qvP3dWF0FWT5eUh32JInl
+xf5lfTRidY0HlH05ULvgOWtsdVP6QwL74VWMQUK1T5osvPjtjH7L6T/1FRNj2wBm
+NbvwU5yNZVEeoKN1Nib0pA==</SignatureValue><KeyInfo><KeyValue><RSAKeyValue><Modulus>1cwkvKE48/BA1HsgZ5iNOELDADcYj2Kl4dH3IOy4T13t4xPeIwX0KImeZ0qfoEJJ
+WsRTMkarhbi4atREcKVWR6gbbHsMqJCci6EjdMKdvO96QYRW7NnIzF8AQiO8Oz1l
+Hbh6xTLOV89CP42gXPFiW1r6f33K+rWGxWgsQUWlZjRmTWS8MB/2WoSCiWRs8LVY
+/us6hJcbtlHj5sxHL4GY8TdLHDanfCXl4AGblX87zSBcojr0/Qh4/0waCUBw1Ked
+4c7hDDN6gnHeaazjpSoqxDfqkQdwGb9f2VhRoUBgwci4rfEpK1jCtdY98kvtdGGh
+NZSOR6swdW9I9y54y8h5rQ==</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><X509Data><X509Certificate>MIIHrDCCBZSgAwIBAgIKG7B0zAABAA3egTANBgkqhkiG9w0BAQsFADCBvzELMAkG
+A1UEBhMCQ0wxHTAbBgNVBAgTFFJlZ2lvbiBNZXRyb3BvbGl0YW5hMREwDwYDVQQH
+EwhTYW50aWFnbzEUMBIGA1UEChMLRS1DRVJUQ0hJTEUxIDAeBgNVBAsTF0F1dG9y
+aWRhZCBDZXJ0aWZpY2Fkb3JhMR4wHAYDVQQDExVFLUNFUlRDSElMRSBDQSBGRVMg
+MDIxJjAkBgkqhkiG9w0BCQEWF3NjbGllbnRlQGUtY2VydGNoaWxlLmNsMB4XDTI1
+MDQwNzE3MDMxN1oXDTI4MDQwNjE3MDMxN1owgagxCzAJBgNVBAYTAkNMMSIwIAYD
+VQQIExlNRVRST1BPTElUQU5BIERFIFNBTlRJQUdPMREwDwYDVQQHEwhTQU5USUFH
+TzERMA8GA1UEChMISFVBTkNIT1UxCjAIBgNVBAsMASoxGDAWBgNVBAMTD0hVQU5D
+SE9VIExJQU5HIDEpMCcGCSqGSIb3DQEJARYaT1NDQVJQSVpBUlJPQ1JVWkBHTUFJ
+TC5DT00wggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIBAQDVzCS8oTjz8EDU
+eyBnmI04QsMANxiPYqXh0fcg7LhPXe3jE94jBfQoiZ5nSp+gQklaxFMyRquFuLhq
+1ERwpVZHqBtsewyokJyLoSN0wp2873pBhFbs2cjMXwBCI7w7PWUduHrFMs5Xz0I/
+jaBc8WJbWvp/fcr6tYbFaCxBRaVmNGZNZLwwH/ZahIKJZGzwtVj+6zqElxu2UePm
+zEcvgZjxN0scNqd8JeXgAZuVfzvNIFyiOvT9CHj/TBoJQHDUp53hzuEMM3qCcd5p
+rOOlKirEN+qRB3AZv1/ZWFGhQGDByLit8SkrWMK11j3yS+10YaE1lI5HqzB1b0j3
+LnjLyHmtAgMBAAGjggK9MIICuTCCAV8GA1UdIASCAVYwggFSMIIBTgYIKwYBBAHD
+UgUwggFAMD0GCCsGAQUFBwIBFjFodHRwczovL3d3dy5lLWNlcnRjaGlsZS5jbC9w
+b2xpdGljYXMteS1wcmFjdGljYXMvMIH+BggrBgEFBQcCAjCB8R6B7gBFAGwAIABy
+AGUAcwBwAG8AbgBkAGUAcgAgAGUAcwB0AGUAIABmAG8AcgBtAHUAbABhAHIAaQBv
+ACAAZQBzACAAdQBuACAAcgBlAHEAdQBpAHMAaQB0AG8AIABpAG4AZABpAHMAcABl
+AG4AcwBhAGIAbABlACAAcABhAHIAYQAgAGQAYQByACAAaQBuAGkAYwBpAG8AIABh
+AGwAIABwAHIAbwBjAGUAcwBvACAAZABlACAAYwBlAHIAdABpAGYAaQBjAGEAYwBp
+APMAbgAuACAAUABvAHMAdABlAHIAaQBvAHIAbQBlAG4AdABlACwwHQYDVR0OBBYE
+FBtpfRYA9V47I2HjIwDYCo5FNQxmMAsGA1UdDwQEAwIE8DAjBgNVHREEHDAaoBgG
+CCsGAQQBwQEBoAwWCjI2ODIyNDc1LTAwHwYDVR0jBBgwFoAUdNYhs/Ra6C18u1kG
+Y0PvabQ6kwQwQAYDVR0fBDkwNzA1oDOgMYYvaHR0cDovL2NybC5lY2VydGNoaWxl
+LmNsL0UtQ0VSVENISUxFQ0FGRVMwMi5jcmwwPQYIKwYBBQUHAQEEMTAvMC0GCCsG
+AQUFBzABhiFodHRwOi8vb2NzcGZlcy5lY2VydGNoaWxlLmNsL29jc3AwPAYJKwYB
+BAGCNxUHBC8wLQYlKwYBBAGCNxUIgd3STZfUOoaJnQaHiM5vg6/MYEWG0uwIhsfK
+fQIBZAIBBzAjBgNVHRIEHDAaoBgGCCsGAQQBwQECoAwWCjk2OTI4MTgwLTUwDQYJ
+KoZIhvcNAQELBQADggIBACh7dEG926HzEBc0yko0WaPVxIPhGYjruf5SmByJxpfo
+GlcG6eFoPYH/Ls8aavIfc0mx8OElmP3/ZLD4CRh1b3raK1FCMAQcS9+N2PPCaTAu
+CEfhln/BJa7cVsl16/elenGslB8DXYJwAm6S6Uspq69s6UjuaDs3Qx+yTTF3yG67
+FRgN7ApF5osaDm6ym+WIQitFsfA9KakVVBNuvJppjdGJueFDl9iJ+Bfv9g9m9wvt
+GGUJ5c3nn4v+zD9w3aDm4wPqqEbmX46toSG7sbecVWMY9HkWZ3rdZQHzRF2DhSvp
+8kIUqYfZ4jOoxDjHNwctcms5cWmRxT0GFPJAiKlIRIskWmOJOvGM6ivf2Jk/9eLu
+buji3ppsJ2qqMRChFsj2I/45xhYsRMPuhDzHPPFdcIgyzVIgbuaK44ZFOuo/KpCu
+jgwE/y7bLCau6zEW/ugg/9l4ySn4ZRxzod9rQNzfQSZq1vExZ/vkJsYKINYy6Ft9
+AteY8nQPnYEjTHea5YMgbF7bYEHlS7eDIIHs5UxmdM505oycJDCqdfqOyvCheR9l
+l+qeZPZdN9yIWIqOKoVyaSyMm7nayH1n6fOa78fyPgg4zxiHbIFNdQt85b50rl/z
+dvqMu210tCUN4NW0kh/8XDMor/V6S3vtLTlEujRXcJWbrHfZX+q0/1505tIywVlV</X509Certificate></X509Data></KeyInfo></Signature></EnvioDTE>

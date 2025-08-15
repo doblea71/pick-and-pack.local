@@ -1,0 +1,3 @@
+<?php 	include ("tamanos.php"); 	include ("../conectar.php"); 
+	$ncodigo=$_GET["ncodigo"];		$consulta = " INSERT INTO captura ( codcaptura, codigobarra ) VALUES ( '', '$ncodigo'  ) ";	$rs_tabla = mysql_query($consulta);		echo "<BR>".$ncodigo;?>
+<html>	<head>		<title>Cantidad</title>		<link href="../estilos/tp.css" type="text/css" rel="stylesheet">		<meta http-equiv="content-Type" content="text/html; charset=iso-8859-1" />				<script language="javascript">			function inicio()	{			}		</script>	</head>	<body onload='inicio();'>	</body></html>

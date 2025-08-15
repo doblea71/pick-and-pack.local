@@ -1,0 +1,3 @@
+[27-Jun-2009 18:35:16] PHP Warning:  mysql_num_rows(): supplied argument is not a valid MySQL result resource in /home/puertasd/public_html/fm/monedas/rejilla.php on line 76
+[27-Jun-2009 18:35:38] PHP Warning:  mysql_num_rows(): supplied argument is not a valid MySQL result resource in /home/puertasd/public_html/fm/monedas/rejilla.php on line 76
+[27-Jun-2009 18:35:54] PHP Warning:  mysql_num_rows(): supplied argument is not a valid MySQL result resource in /home/puertasd/public_html/fm/monedas/rejilla.php on line 76

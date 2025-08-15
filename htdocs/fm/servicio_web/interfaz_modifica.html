@@ -1,0 +1,191 @@
+
+
+<div class="container mt-2">
+
+    <h2 id="titulo-pvnta" class="text-center mb-4">MODIFICA DTE</h2>
+
+    <div class="card p-4 shadow">
+        <form id="pos-form">
+            <!-- Primera fila: Cliente y venta rápida -->
+            <div class="row align-items-center mb-3">
+                <div class="col-md-2 d-flex align-items-center">
+                    <input type="checkbox" id="venta_rapida" class="form-check-input me-2">
+                    <label for="venta_rapida" class="m-0">Venta rápida</label>
+                </div>
+                <div class="col-md-6">
+                    <input type="text" id="cliente_busqueda" class="form-control" placeholder="Buscar Cliente por RUT o Nombre">
+                    <div id="cliente_sugerencias" class="list-group mt-1" style="max-height: 200px; overflow-y: auto; display: none;"></div>
+                    <input type="hidden" id="cliente" value="0">
+                </div>
+                <div class="col-md-2">
+                    <input type="date" id="fecha_documento" class="form-control">
+                </div>
+                <div class="col-md-2">
+                    <button type="button" id="limpiar_cliente" class="btn btn-warning w-100">Limpiar</button>
+                </div>
+            </div>
+
+            <!-- Segunda fila: Datos del cliente -->
+            <div class="row mb-3">
+                <div class="col-md-2">
+                    <label>RUT</label>
+                    <input type="text" id="rut" class="form-control">
+                </div>
+                <div class="col-md-7">
+                    <label>Razón Social (Nombre)</label>
+                    <input type="text" id="razon_social" class="form-control">
+                </div>
+                <div class="col-md-1">
+                    <label>N° Factura</label>
+                    <input type="text" id="pedido" value="<?php echo $pedido ?>" class="form-control">
+                </div>
+                <div class="col-md-2">
+                    <label>Celular</label>
+                    <input type="text" id="celular" class="form-control">
+                </div>
+            </div>
+
+            <!-- Tercera fila: Dirección y contacto -->
+            <div class="row mb-3">
+                <div class="col-md-7">
+                    <label>Dirección</label>
+                    <input type="text" id="direccion" class="form-control">
+                </div>
+                <div class="col-md-3">
+                    <label>Comuna</label>
+                    <input type="text" id="comuna" class="form-control">
+                </div>
+                <div class="col-md-2">
+                    <label>Ciudad</label>
+                    <input type="text" id="ciudad" class="form-control">
+                </div>
+            </div>
+
+            <div class="row mb-3">
+                <div class="col-md-7">
+                    <label>Giro</label>
+                    <input type="text" id="giro" class="form-control">
+                </div>
+                <div class="col-md-3">
+                    <label>Correo Electrónico</label>
+                    <input type="text" id="email" class="form-control">
+                </div>
+                <div class="col-md-2 d-flex align-items-end">
+                    <button type="button" id="guardar_cliente" class="btn btn-primary w-100">Guardar Cliente</button>
+                </div>
+            </div>
+
+            <!-- Cuarta fila: Tipo de documento y método de pago -->
+            <div class="row mb-3">
+
+                <div class="col-md-3">
+                </div>
+                <div class="col-md-3">
+                </div>
+
+            </div>
+
+            <!-- Campo de búsqueda de productos -->
+            <div class="input-group mb-3">
+                <input type="text" id="producto_busqueda" class="form-control" placeholder="Busque por Código de Barras / SKU / Descripción">
+                <div id="producto_sugerencias" class="list-group mt-1" style="max-height: 200px; overflow-y: auto; display: none;"></div>
+                <input type="hidden" id="codigo_producto" value="">
+            </div>
+
+            <!-- Tabla de productos -->
+            <table class="table table-striped">
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>Producto</th>
+                        <th>Cantidad</th>
+                        <th>Neto</th>
+                        <th>Con IVA</th>
+                        <th>Total</th>
+                        <th></th>
+                    </tr>
+                </thead>
+                <tbody id="lista_productos">
+                    <!-- Productos agregados dinámicamente -->
+                </tbody>
+            </table>
+
+            <!-- Sección de totales mejorada -->
+            <div class="row mt-3 align-items-start">
+
+                <div class="col-md-4 d-flex justify-content-start align-items-center gap-2">
+                    <button type="button" id="procesar_venta" class="btn btn-success h-80 w-80"
+                        style="aspect-ratio: 1 / 1; font-size: 1.5rem; border-radius: 12px; transition: background-color 0.3s, box-shadow 0.3s;">
+                        GRABA
+                    </button>
+                    <textarea id="observaciones_pago" 
+                        class="form-control h-90" 
+                        style="width: 300px; resize: none;"
+                        placeholder="Observaciones..."
+                        rows="3">
+                    </textarea>
+                </div>
+
+                <div class="col-md-8">
+                    <!-- Línea para los descuentos -->
+                    <div class="row mb-2 justify-content-end">
+                        <label class="col-auto fw-bold align-self-center">Descuento ( $ o % ):</label>
+                        <div class="col-3">
+                            <input type="text" id="descvalor" name="descvalor" class="form-control text-end" placeholder="$" value="0">
+                        </div>
+                        <div class="col-3">
+                            <input type="number" id="descuento" name="descuento" class="form-control text-end" placeholder="%" value="0" min="0" max="100">
+                        </div>
+                    </div>
+
+                    <!-- Totales alineados -->
+                    <div class="row mb-2 justify-content-end">
+                        <label class="col-auto fw-bold align-self-center">Neto:</label>
+                        <div class="col-3 text-end">
+                            <span id="neto">$0</span>
+                        </div>
+                    </div>
+
+                    <div class="row mb-2 justify-content-end">
+                        <label class="col-auto fw-bold align-self-center">IVA (19%):</label>
+                        <div class="col-3 text-end">
+                            <span id="iva">$0</span>
+                        </div>
+                    </div>
+
+                    <div class="row justify-content-end">
+                        <div class="col-auto">
+                            <h4 class="fw-bold">Total c/IVA:</h4>
+                        </div>
+                        <div class="col-3 text-end">
+                            <h4 id="total" class="fw-bold text-success">$0</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <input id="titulo_pagina" name="titulo_pagina" value="<?php echo $titulo_pagina ?>" type="hidden">							
+
+        </form>
+    </div>
+</div>
+
+<!-- Modal de confirmación -->
+<div class="modal fade" id="confirmarVentaModal" tabindex="-1" aria-labelledby="confirmarVentaModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="confirmarVentaModalLabel">Confirmar la venta</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+            </div>
+            <div class="modal-body">
+                ¿Confirma grabar la venta...?
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">ESC para Cancelar</button>
+                <button type="button" class="btn btn-primary" id="confirmarVentaBtn">Aceptar la venta</button>
+            </div>
+        </div>
+    </div>
+</div>
+

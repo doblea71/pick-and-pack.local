@@ -1,0 +1,350 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<EnvioDTE xmlns="http://www.sii.cl/SiiDte" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sii.cl/SiiDte EnvioDTE_v10.xsd" version="1.0">
+<SetDTE ID="EnlaceFactura_SetDoc">
+	<Caratula version="1.0">
+		<RutEmisor>77614859-8</RutEmisor>
+		<RutEnvia>7533795-7</RutEnvia>
+		<RutReceptor>60803000-K</RutReceptor>
+		<FchResol>2014-08-22</FchResol>
+		<NroResol>80</NroResol>
+		<TmstFirmaEnv>2025-05-27T14:07:49</TmstFirmaEnv>
+		<SubTotDTE>
+			<TpoDTE>33</TpoDTE>
+			<NroDTE>1</NroDTE>
+		</SubTotDTE>
+	</Caratula>
+	<DTE version="1.0">
+<Documento ID="EnlaceFactura_T33F12823">
+	<Encabezado>
+		<IdDoc>
+			<TipoDTE>33</TipoDTE>
+			<Folio>12823</Folio>
+			<FchEmis>2025-05-27</FchEmis>
+			<FmaPago>2</FmaPago>
+			<FchCancel>2025-05-27</FchCancel>
+		<FchVenc>2025-05-27</FchVenc>
+		</IdDoc>
+		<Emisor>
+			<RUTEmisor>77614859-8</RUTEmisor>
+			<RznSoc>FERRETERIA MONTES SPA</RznSoc>
+			<GiroEmis>COMERCIALIZACION ARTICULOS DE FERRETERIA</GiroEmis>
+			<Acteco>475201</Acteco>
+			<CdgSIISucur>108</CdgSIISucur>
+			<DirOrigen>CHISCAIHUE LOTE 8 C, RIO BUENO</DirOrigen>
+			<CmnaOrigen>OSORNO</CmnaOrigen>
+		<CiudadOrigen>OSORNO</CiudadOrigen>
+		</Emisor>
+		<Receptor>
+			<RUTRecep>77147172-2</RUTRecep>
+			<RznSocRecep>CONSTRUCTORA Y MAQUINARIAS CONSMAQ SPA</RznSocRecep>
+			<GiroRecep>CONSTRUCCION</GiroRecep>
+			<DirRecep>FDO LA LAJA PC 19</DirRecep>
+			<CmnaRecep>PUERTO VARAS</CmnaRecep>
+		<CiudadRecep>PUERTO VARAS</CiudadRecep>
+		</Receptor>
+		<RUTSolicita>7533795-7</RUTSolicita>
+			<Totales>
+			<MntNeto>194118</MntNeto>
+		<TasaIVA>19</TasaIVA>
+		<IVA>36882</IVA>
+		<MntTotal>231000</MntTotal>
+		</Totales>
+	</Encabezado>
+	<Detalle>
+	<NroLinDet>1</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>CI0056</VlrCodigo>
+	</CdgItem>
+	<NmbItem>PERFIL CUADRADO 30X30X 200 MM 6MT</NmbItem>
+	<DscItem>PERFIL CUADRADO 30X30X 200 MM 6MT</DscItem>
+	<QtyItem>8.000</QtyItem>
+	<PrcItem>13697.480</PrcItem>
+	<MontoItem>109580</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>2</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>42473</VlrCodigo>
+	</CdgItem>
+	<NmbItem>TUBO HIDRAULICO 20MM X MTRS</NmbItem>
+	<DscItem>TUBO HIDRAULICO 20MM X MTRS</DscItem>
+	<QtyItem>1.000</QtyItem>
+	<PrcItem>2016.810</PrcItem>
+	<MontoItem>2017</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>3</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>14483</VlrCodigo>
+	</CdgItem>
+	<NmbItem>BROCHA 2 VALPRUK</NmbItem>
+	<DscItem>BROCHA 2 VALPRUK</DscItem>
+	<QtyItem>2.000</QtyItem>
+	<PrcItem>756.300</PrcItem>
+	<MontoItem>1513</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>4</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>51647</VlrCodigo>
+	</CdgItem>
+	<NmbItem>ADHESIVO PVC LATA SECADO RAPIDO 60 CC HO</NmbItem>
+	<DscItem>ADHESIVO PVC LATA SECADO RAPIDO 60 CC HO</DscItem>
+	<QtyItem>2.000</QtyItem>
+	<PrcItem>1638.660</PrcItem>
+	<MontoItem>3277</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>5</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>41260</VlrCodigo>
+	</CdgItem>
+	<NmbItem>LIJA METAL 50 NORTON</NmbItem>
+	<DscItem>LIJA METAL 50 NORTON</DscItem>
+	<QtyItem>1.000</QtyItem>
+	<PrcItem>672.270</PrcItem>
+	<MontoItem>672</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>6</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>41444</VlrCodigo>
+	</CdgItem>
+	<NmbItem>GAS BUTANO 190GR</NmbItem>
+	<DscItem>GAS BUTANO 190GR</DscItem>
+	<QtyItem>1.000</QtyItem>
+	<PrcItem>1932.770</PrcItem>
+	<MontoItem>1933</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>7</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>41293</VlrCodigo>
+	</CdgItem>
+	<NmbItem>CODO PVC HIDRAUL 20MM</NmbItem>
+	<DscItem>CODO PVC HIDRAUL 20MM</DscItem>
+	<QtyItem>2.000</QtyItem>
+	<PrcItem>126.050</PrcItem>
+	<MontoItem>252</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>8</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>41125</VlrCodigo>
+	</CdgItem>
+	<NmbItem>COPLA HIDRA 20MM PVC</NmbItem>
+	<DscItem>COPLA HIDRA 20MM PVC</DscItem>
+	<QtyItem>2.000</QtyItem>
+	<PrcItem>84.030</PrcItem>
+	<MontoItem>168</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>9</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>ST0178</VlrCodigo>
+	</CdgItem>
+	<NmbItem>COPLA HIDRAULICA 50MM</NmbItem>
+	<DscItem>COPLA HIDRAULICA 50MM</DscItem>
+	<QtyItem>6.000</QtyItem>
+	<PrcItem>420.170</PrcItem>
+	<MontoItem>2521</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>10</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>40499</VlrCodigo>
+	</CdgItem>
+	<NmbItem>CODO PVC HIDRA 40MM</NmbItem>
+	<DscItem>CODO PVC HIDRA 40MM</DscItem>
+	<QtyItem>2.000</QtyItem>
+	<PrcItem>378.150</PrcItem>
+	<MontoItem>756</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>11</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>SU4119</VlrCodigo>
+	</CdgItem>
+	<NmbItem>ESM AGUA SUPERIOR MATE BCO 1GL</NmbItem>
+	<DscItem>ESM AGUA SUPERIOR MATE BCO 1GL</DscItem>
+	<QtyItem>1.000</QtyItem>
+	<PrcItem>18487.390</PrcItem>
+	<MontoItem>18487</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>12</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>64115</VlrCodigo>
+	</CdgItem>
+	<NmbItem>ELECTRODO P AZUL 6011 18</NmbItem>
+	<DscItem>ELECTRODO P AZUL 6011 18</DscItem>
+	<QtyItem>5.000</QtyItem>
+	<PrcItem>4453.780</PrcItem>
+	<MontoItem>22269</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>13</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>20160</VlrCodigo>
+	</CdgItem>
+	<NmbItem>Broca Tooltek SDS+ 2-C 12x160mm</NmbItem>
+	<DscItem>Broca Tooltek SDS+ 2-C 12x160mm</DscItem>
+	<QtyItem>2.000</QtyItem>
+	<PrcItem>6638.660</PrcItem>
+	<MontoItem>13277</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>14</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>20851</VlrCodigo>
+	</CdgItem>
+	<NmbItem>PERNO ANCLAJE 12 X 3.34</NmbItem>
+	<DscItem>PERNO ANCLAJE 12 X 3.34</DscItem>
+	<QtyItem>16.000</QtyItem>
+	<PrcItem>672.270</PrcItem>
+	<MontoItem>10756</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>15</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>211151</VlrCodigo>
+	</CdgItem>
+	<NmbItem>DISCO CORTE INOX W-MAX 115MM</NmbItem>
+	<DscItem>DISCO CORTE INOX W-MAX 115MM</DscItem>
+	<QtyItem>10.000</QtyItem>
+	<PrcItem>588.240</PrcItem>
+	<MontoItem>5882</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>16</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>443.3</VlrCodigo>
+	</CdgItem>
+	<NmbItem>BROCA HSS 30mm BAHCO</NmbItem>
+	<DscItem>BROCA HSS 30mm BAHCO</DscItem>
+	<QtyItem>1.000</QtyItem>
+	<PrcItem>756.300</PrcItem>
+	<MontoItem>756</MontoItem>
+	</Detalle>
+	<TED version="1.0"><DD><RE>77614859-8</RE><TD>33</TD><F>12823</F><FE>2025-05-27</FE><RR>77147172-2</RR><RSR>CONSTRUCTORA Y MAQUINARIAS CONSMAQ SPA</RSR><MNT>231000</MNT><IT1>PERFIL CUADRADO 30X30X 200 MM 6MT</IT1><CAF version="1.0"><DA><RE>77614859-8</RE><RS>FERRETERIA MONTES SPA</RS><TD>33</TD><RNG><D>10884</D><H>13883</H></RNG><FA>2025-01-18</FA><RSAPK><M>ughFkwjcRiNPUdyzb4Sxq4AJWVGwq/4w9Du7Q1z+tDsROpbMgiuJCCdlgWtj2wiFtvIKceRzAV/9awBscoXyzw==</M><E>Aw==</E></RSAPK><IDK>300</IDK></DA><FRMA algoritmo="SHA1withRSA">WVEV0gREUM/PpWDVZ298FTJcpNER2hAZaLzQJDXoBXwC91aOxF4UMM2qM8tDj0jqqY/r9dBL6O4f/93SaW07Pg==</FRMA></CAF><TSTED>2025-05-27T14:07:49</TSTED></DD><FRMT algoritmo="SHA1withRSA">CGko5/866tXdK0caX9oWBPPZfn+wS2YfeatG21Jb3nSOwosrdLd71Hx2agUxnKc6UKGj1PJghRn+A+dcByWUjg==</FRMT></TED>
+<TmstFirma>2025-05-27T14:07:49</TmstFirma></Documento>
+<Signature xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo xmlns="http://www.w3.org/2000/09/xmldsig#"><CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1"/><Reference URI="#EnlaceFactura_T33F12823"><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1"/><DigestValue>C2ySLm5ccuDC1/peUIWytiijjhw=</DigestValue></Reference></SignedInfo><SignatureValue>A0ehi53HL6eKCincz3/EcUDklfH93RdzFpWjJCxiRtSjGoTp8wQ8R9n03KByC7TJ
+NPnvZdrx9nIP3qKuldv9pJ/IyXfplNU79/p3O4XtWgs1YqgTTuICsYIPeSoRkKqR
+GXhLAJd/wKwrxhXsVxaeOej+149/xHOQMXDgOrPs9ggqVMXWJ1GCcdfG+AK3dmKf
+as5tX6Gtmgdm5QNfeWn8OV49GFNpji9C0hD2OJNSLVBYaPwcjzBPpsKDaZYvxEgB
+rUKyyyUfHnZFcmkcG6TNi4AizK4Y+UPqdw8UstuafYFNPH+0EOjXe+OxnOgbPvqb
+ZFXFtgqEuXUKj9cnZrApXQ==</SignatureValue><KeyInfo><KeyValue><RSAKeyValue><Modulus>kp3sXujXPY/Mv+NZKu+CGlb8C2Hh3tiXoj1zdKJDwZewwFS/hWl40a+RKhXAGAOC
+iqBNkEktPi70DoEy5RnLy7FgHFae0O6XIg8i8/ToHOJ2/IjoAgpc/rC+2Mfxspis
+mJ6PxXSOfifyOFdb8zGHHfW+v70Izh3I2MQ9rQ+uGhlJeNyL2Zk4Gi7nR0D3HPNg
+QG/U6Jr54GZDeaxa14MlUz4lEvAYOA0lNdV/STCU3c8dazNMROaBoZOLhYrS0w45
+fw9OgrwezweFOoEUHyWXUC/EoWKEzDHa1/qZlkL9gSBvZGTmgwN8k6okR+3MppT0
+MMDRjSOrrDNXDsg2zsOWZQ==</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><X509Data><X509Certificate>MIIHrjCCBZagAwIBAgIKHKZrJwABAAaaXzANBgkqhkiG9w0BAQsFADCBvzELMAkG
+A1UEBhMCQ0wxHTAbBgNVBAgTFFJlZ2lvbiBNZXRyb3BvbGl0YW5hMREwDwYDVQQH
+EwhTYW50aWFnbzEUMBIGA1UEChMLRS1DRVJUQ0hJTEUxIDAeBgNVBAsTF0F1dG9y
+aWRhZCBDZXJ0aWZpY2Fkb3JhMR4wHAYDVQQDExVFLUNFUlRDSElMRSBDQSBGRVMg
+MDIxJjAkBgkqhkiG9w0BCQEWF3NjbGllbnRlQGUtY2VydGNoaWxlLmNsMB4XDTIz
+MDcxMTE0NDYyMFoXDTI2MDcxMDE0NDYyMFowgaoxCzAJBgNVBAYTAkNMMRIwEAYD
+VQQIEwlMT1MgTEFHT1MxDzANBgNVBAcTBk9TT1JOTzEiMCAGA1UEChMZRkVSTkFO
+RE8gTU9OVEVTIFJPRFJJR1VFWjEKMAgGA1UECwwBKjEiMCAGA1UEAxMZRkVSTkFO
+RE8gTU9OVEVTIFJPRFJJR1VFWjEiMCAGCSqGSIb3DQEJARYTRk1PTlRFUzQ1QEdN
+QUlMLkNPTTCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBAJKd7F7o1z2P
+zL/jWSrvghpW/Ath4d7Yl6I9c3SiQ8GXsMBUv4VpeNGvkSoVwBgDgoqgTZBJLT4u
+9A6BMuUZy8uxYBxWntDulyIPIvP06BzidvyI6AIKXP6wvtjH8bKYrJiej8V0jn4n
+8jhXW/Mxhx31vr+9CM4dyNjEPa0PrhoZSXjci9mZOBou50dA9xzzYEBv1Oia+eBm
+Q3msWteDJVM+JRLwGDgNJTXVf0kwlN3PHWszTETmgaGTi4WK0tMOOX8PToK8Hs8H
+hTqBFB8ll1AvxKFihMwx2tf6mZZC/YEgb2Rk5oMDfJOqJEftzKaU9DDA0Y0jq6wz
+Vw7INs7DlmUCAwEAAaOCAr0wggK5MIIBXwYDVR0gBIIBVjCCAVIwggFOBggrBgEE
+AcNSBTCCAUAwPQYIKwYBBQUHAgEWMWh0dHBzOi8vd3d3LmUtY2VydGNoaWxlLmNs
+L3BvbGl0aWNhcy15LXByYWN0aWNhcy8wgf4GCCsGAQUFBwICMIHxHoHuAEUAbAAg
+AHIAZQBzAHAAbwBuAGQAZQByACAAZQBzAHQAZQAgAGYAbwByAG0AdQBsAGEAcgBp
+AG8AIABlAHMAIAB1AG4AIAByAGUAcQB1AGkAcwBpAHQAbwAgAGkAbgBkAGkAcwBw
+AGUAbgBzAGEAYgBsAGUAIABwAGEAcgBhACAAZABhAHIAIABpAG4AaQBjAGkAbwAg
+AGEAbAAgAHAAcgBvAGMAZQBzAG8AIABkAGUAIABjAGUAcgB0AGkAZgBpAGMAYQBj
+AGkA8wBuAC4AIABQAG8AcwB0AGUAcgBpAG8AcgBtAGUAbgB0AGUALDAdBgNVHQ4E
+FgQUeo6O+YR6FJNOG8YIMZ+VoLDVFocwCwYDVR0PBAQDAgTwMCMGA1UdEQQcMBqg
+GAYIKwYBBAHBAQGgDBYKMDc1MzM3OTUtNzAfBgNVHSMEGDAWgBR01iGz9FroLXy7
+WQZjQ+9ptDqTBDBABgNVHR8EOTA3MDWgM6Axhi9odHRwOi8vY3JsLmVjZXJ0Y2hp
+bGUuY2wvRS1DRVJUQ0hJTEVDQUZFUzAyLmNybDA9BggrBgEFBQcBAQQxMC8wLQYI
+KwYBBQUHMAGGIWh0dHA6Ly9vY3NwZmVzLmVjZXJ0Y2hpbGUuY2wvb2NzcDA8Bgkr
+BgEEAYI3FQcELzAtBiUrBgEEAYI3FQiB3dJNl9Q6homdBoeIzm+Dr8xgRYbS7AiG
+x8p9AgFkAgEHMCMGA1UdEgQcMBqgGAYIKwYBBAHBAQKgDBYKOTY5MjgxODAtNTAN
+BgkqhkiG9w0BAQsFAAOCAgEAfX+BUvB6AA5mFI/Y44hVB3p1MVZWKOfz8LK+MTv0
+UFVFOEZHR5MWx/rWR+NZPpzC4QZJlnhtUL/xjI1bfMqgV1evHAHKuzbA6hx+8XNh
+eRImGB/rnW7JlsGI7DkhlzKhRPffnJ4Zmfc2DOlMys/WJp+H7X3lcdjkSziCc8Mz
+mVxTJhFqnmsijq1WkrlfHzYs5iJdt0K2Ei5g19U7sI3Rv/Mi1i7AXRRv8Ff9cAlD
+3IO8dXHnyk9Gr3X+JSJ86Yr9VppPsW0/NyhL43V6TdygKcnbqtqVjDR5MBCPZY/u
+YnKkpOKyMmapgXtutbB+/vWfYZ1k+1yxLsSlpYrHFLLD3W3UKpli5Y5kVP3E0yks
+A9xVPr970hseA38mhyVsGmkmoFjLeLRmh+1ZK8yVffLZ3zJ35lzPNpRCKHs3tkHB
+g7jeKKYYD6fB/yAC+J9vFqw1Et5lA1Luyqk4iaE/YG8JaIh69pSWlbUibraIjh9m
+UaYm/b/08FvqOSjgLf5Zk9vgy6kfOJdHMq8A8LfyVyfSLeSYeXgHwrwATH1uJF/p
+k+lC7gxaNA/GVzS4ZRowsVwVgqLKbPEeZPdVucvElOIriOpIgXb+ibaAOcB5j3yz
+KWJLH7p/bO/vHKM7/VLqHZyAB7JqWjAxbqaNQIig0NMIfmW6ufUsT8UrHBUaCpqx
+Vgw=</X509Certificate></X509Data></KeyInfo></Signature></DTE>
+	</SetDTE><Signature xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo xmlns="http://www.w3.org/2000/09/xmldsig#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"><CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1"/><Reference URI="#EnlaceFactura_SetDoc"><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1"/><DigestValue>vPzlzX8j10MHFZLy4QXmB4CLNl0=</DigestValue></Reference></SignedInfo><SignatureValue>QqazCjIvtL0YbQfSJj6h72BNq4ZxTqICxtYzojj1DTSeDBvtvAJgSo0a/BSGXnV4
+rmzZLQQqR2+nGwuiNmFTKJmdNv5eytq3zSsULBDmaAFtwpZuIwOAp21YAKZyy2Tq
+S9LsSgtJi7XxLOs0CLhSpY7dRMfZ69pjG8zcUXIkYG9i7K8IrN62p3gvhbWhuycF
+LP83mBWyfnRK3R1d/Mnmb9aQDFiVFdCFs0ug/dxRT4r7NxddT+O/97vfX6rI01Mg
+tIh2QRgFtvHL4OCg6PalPIQdclDCZ0Rkizsl07moIX8grRoxczMcMnLqIerGbD7r
+QSuxZhN4B6IxqvIjKZYGYg==</SignatureValue><KeyInfo><KeyValue><RSAKeyValue><Modulus>kp3sXujXPY/Mv+NZKu+CGlb8C2Hh3tiXoj1zdKJDwZewwFS/hWl40a+RKhXAGAOC
+iqBNkEktPi70DoEy5RnLy7FgHFae0O6XIg8i8/ToHOJ2/IjoAgpc/rC+2Mfxspis
+mJ6PxXSOfifyOFdb8zGHHfW+v70Izh3I2MQ9rQ+uGhlJeNyL2Zk4Gi7nR0D3HPNg
+QG/U6Jr54GZDeaxa14MlUz4lEvAYOA0lNdV/STCU3c8dazNMROaBoZOLhYrS0w45
+fw9OgrwezweFOoEUHyWXUC/EoWKEzDHa1/qZlkL9gSBvZGTmgwN8k6okR+3MppT0
+MMDRjSOrrDNXDsg2zsOWZQ==</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><X509Data><X509Certificate>MIIHrjCCBZagAwIBAgIKHKZrJwABAAaaXzANBgkqhkiG9w0BAQsFADCBvzELMAkG
+A1UEBhMCQ0wxHTAbBgNVBAgTFFJlZ2lvbiBNZXRyb3BvbGl0YW5hMREwDwYDVQQH
+EwhTYW50aWFnbzEUMBIGA1UEChMLRS1DRVJUQ0hJTEUxIDAeBgNVBAsTF0F1dG9y
+aWRhZCBDZXJ0aWZpY2Fkb3JhMR4wHAYDVQQDExVFLUNFUlRDSElMRSBDQSBGRVMg
+MDIxJjAkBgkqhkiG9w0BCQEWF3NjbGllbnRlQGUtY2VydGNoaWxlLmNsMB4XDTIz
+MDcxMTE0NDYyMFoXDTI2MDcxMDE0NDYyMFowgaoxCzAJBgNVBAYTAkNMMRIwEAYD
+VQQIEwlMT1MgTEFHT1MxDzANBgNVBAcTBk9TT1JOTzEiMCAGA1UEChMZRkVSTkFO
+RE8gTU9OVEVTIFJPRFJJR1VFWjEKMAgGA1UECwwBKjEiMCAGA1UEAxMZRkVSTkFO
+RE8gTU9OVEVTIFJPRFJJR1VFWjEiMCAGCSqGSIb3DQEJARYTRk1PTlRFUzQ1QEdN
+QUlMLkNPTTCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBAJKd7F7o1z2P
+zL/jWSrvghpW/Ath4d7Yl6I9c3SiQ8GXsMBUv4VpeNGvkSoVwBgDgoqgTZBJLT4u
+9A6BMuUZy8uxYBxWntDulyIPIvP06BzidvyI6AIKXP6wvtjH8bKYrJiej8V0jn4n
+8jhXW/Mxhx31vr+9CM4dyNjEPa0PrhoZSXjci9mZOBou50dA9xzzYEBv1Oia+eBm
+Q3msWteDJVM+JRLwGDgNJTXVf0kwlN3PHWszTETmgaGTi4WK0tMOOX8PToK8Hs8H
+hTqBFB8ll1AvxKFihMwx2tf6mZZC/YEgb2Rk5oMDfJOqJEftzKaU9DDA0Y0jq6wz
+Vw7INs7DlmUCAwEAAaOCAr0wggK5MIIBXwYDVR0gBIIBVjCCAVIwggFOBggrBgEE
+AcNSBTCCAUAwPQYIKwYBBQUHAgEWMWh0dHBzOi8vd3d3LmUtY2VydGNoaWxlLmNs
+L3BvbGl0aWNhcy15LXByYWN0aWNhcy8wgf4GCCsGAQUFBwICMIHxHoHuAEUAbAAg
+AHIAZQBzAHAAbwBuAGQAZQByACAAZQBzAHQAZQAgAGYAbwByAG0AdQBsAGEAcgBp
+AG8AIABlAHMAIAB1AG4AIAByAGUAcQB1AGkAcwBpAHQAbwAgAGkAbgBkAGkAcwBw
+AGUAbgBzAGEAYgBsAGUAIABwAGEAcgBhACAAZABhAHIAIABpAG4AaQBjAGkAbwAg
+AGEAbAAgAHAAcgBvAGMAZQBzAG8AIABkAGUAIABjAGUAcgB0AGkAZgBpAGMAYQBj
+AGkA8wBuAC4AIABQAG8AcwB0AGUAcgBpAG8AcgBtAGUAbgB0AGUALDAdBgNVHQ4E
+FgQUeo6O+YR6FJNOG8YIMZ+VoLDVFocwCwYDVR0PBAQDAgTwMCMGA1UdEQQcMBqg
+GAYIKwYBBAHBAQGgDBYKMDc1MzM3OTUtNzAfBgNVHSMEGDAWgBR01iGz9FroLXy7
+WQZjQ+9ptDqTBDBABgNVHR8EOTA3MDWgM6Axhi9odHRwOi8vY3JsLmVjZXJ0Y2hp
+bGUuY2wvRS1DRVJUQ0hJTEVDQUZFUzAyLmNybDA9BggrBgEFBQcBAQQxMC8wLQYI
+KwYBBQUHMAGGIWh0dHA6Ly9vY3NwZmVzLmVjZXJ0Y2hpbGUuY2wvb2NzcDA8Bgkr
+BgEEAYI3FQcELzAtBiUrBgEEAYI3FQiB3dJNl9Q6homdBoeIzm+Dr8xgRYbS7AiG
+x8p9AgFkAgEHMCMGA1UdEgQcMBqgGAYIKwYBBAHBAQKgDBYKOTY5MjgxODAtNTAN
+BgkqhkiG9w0BAQsFAAOCAgEAfX+BUvB6AA5mFI/Y44hVB3p1MVZWKOfz8LK+MTv0
+UFVFOEZHR5MWx/rWR+NZPpzC4QZJlnhtUL/xjI1bfMqgV1evHAHKuzbA6hx+8XNh
+eRImGB/rnW7JlsGI7DkhlzKhRPffnJ4Zmfc2DOlMys/WJp+H7X3lcdjkSziCc8Mz
+mVxTJhFqnmsijq1WkrlfHzYs5iJdt0K2Ei5g19U7sI3Rv/Mi1i7AXRRv8Ff9cAlD
+3IO8dXHnyk9Gr3X+JSJ86Yr9VppPsW0/NyhL43V6TdygKcnbqtqVjDR5MBCPZY/u
+YnKkpOKyMmapgXtutbB+/vWfYZ1k+1yxLsSlpYrHFLLD3W3UKpli5Y5kVP3E0yks
+A9xVPr970hseA38mhyVsGmkmoFjLeLRmh+1ZK8yVffLZ3zJ35lzPNpRCKHs3tkHB
+g7jeKKYYD6fB/yAC+J9vFqw1Et5lA1Luyqk4iaE/YG8JaIh69pSWlbUibraIjh9m
+UaYm/b/08FvqOSjgLf5Zk9vgy6kfOJdHMq8A8LfyVyfSLeSYeXgHwrwATH1uJF/p
+k+lC7gxaNA/GVzS4ZRowsVwVgqLKbPEeZPdVucvElOIriOpIgXb+ibaAOcB5j3yz
+KWJLH7p/bO/vHKM7/VLqHZyAB7JqWjAxbqaNQIig0NMIfmW6ufUsT8UrHBUaCpqx
+Vgw=</X509Certificate></X509Data></KeyInfo></Signature></EnvioDTE>

@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<DTE version="1.0">
+  <Documento ID="F4T61">
+    <Encabezado>
+      <IdDoc>
+        <TipoDTE>61</TipoDTE>
+        <Folio>4</Folio>
+        <FchEmis>2023-02-10</FchEmis>
+        <FmaPago>1</FmaPago>
+        <FchCancel>2023-02-10</FchCancel>
+        <FchVenc>2023-02-10</FchVenc>
+      </IdDoc>
+      <Emisor>
+        <RUTEmisor>77121887-3</RUTEmisor>
+        <RznSoc>COMERCIAL MUNDO BELLEZA SPA  </RznSoc>
+        <GiroEmis>VENTA DE ARTICULOS DE PERFUMERIA DE TOCADOR Y COSMETICOS0</GiroEmis>
+        <Acteco>464903</Acteco>
+        <CdgSIISucur>667</CdgSIISucur>
+        <DirOrigen>ESTADO 115 DP 808   </DirOrigen>
+        <CmnaOrigen>SANTIAGO</CmnaOrigen>
+        <CiudadOrigen>SANTIAGO</CiudadOrigen>
+      </Emisor>
+      <Receptor>
+        <RUTRecep>66666666-6</RUTRecep>
+        <RznSocRecep>NOMBRE</RznSocRecep>
+        <GiroRecep>giro</GiroRecep>
+        <DirRecep>DIRECCION</DirRecep>
+        <CmnaRecep>COMUNA </CmnaRecep>
+        <CiudadRecep>CIUDAD</CiudadRecep>
+      </Receptor>
+      <RUTSolicita>27036424-1</RUTSolicita>
+      <Totales>
+        <MntNeto>3076</MntNeto>
+        <TasaIVA>19</TasaIVA>
+        <IVA>584</IVA>
+        <MntTotal>3660</MntTotal>
+      </Totales>
+    </Encabezado>
+    <Detalle>
+      <NroLinDet>1</NroLinDet>
+      <CdgItem>
+        <TpoCodigo>ALFA20</TpoCodigo>
+        <VlrCodigo>020100202</VlrCodigo>
+      </CdgItem>
+      <NmbItem>juego ducha swertt</NmbItem>
+      <DscItem>juego ducha swertt</DscItem>
+      <QtyItem>1.000</QtyItem>
+      <UnmdItem>Un</UnmdItem>
+      <PrcItem>3075.63</PrcItem>
+      <MontoItem>3076</MontoItem>
+    </Detalle>
+    <Referencia>
+      <NroLinRef>1</NroLinRef>
+      <TpoDocRef>SET</TpoDocRef>
+      <FolioRef>4</FolioRef>
+      <FchRef>2023-02-10</FchRef>
+      <RazonRef>devolucion</RazonRef>
+    </Referencia>
+    <Referencia>
+      <NroLinRef>2</NroLinRef>
+      <TpoDocRef>33</TpoDocRef>
+      <FolioRef>1</FolioRef>
+      <FchRef>2023-02-10</FchRef>
+      <CodRef>1</CodRef>
+      <RazonRef>Anula Factura de Referencia</RazonRef>
+    </Referencia>
+    <TED version="1.0"><DD><RE>77121887-3</RE><TD>61</TD><F>4</F><FE>2023-02-10</FE><RR>66666666-6</RR><RSR>NOMBRE</RSR><MNT>3660</MNT><IT1>juego ducha swertt</IT1><CAF version="1.0"><DA><RE>77121887-3</RE><RS>COMERCIAL MUNDO BELLEZA SPA</RS><TD>61</TD><RNG><D>1</D><H>25</H></RNG><FA>2023-02-10</FA><RSAPK><M>wRZWhRuWI/Ad5w3Y/nSZTpq2UlqufnDmi/C9r60ARs1Y84f7s8ZRNmxr0hJyGV00I4QceFED1HHxp92JR3kx2Q==</M><E>Aw==</E></RSAPK><IDK>100</IDK></DA><FRMA algoritmo="SHA1withRSA">p3x9F7tRv4D4H1KsUNcgMg5Aor8dUX8RqulUa0ZxTu1gcGqtss1kQN8peALvMfIeonIhDpV2vWziq8XH3Xo9kw==</FRMA></CAF><TSTED>2023-02-10T19:38:15</TSTED></DD><FRMT algoritmo="SHA1withRSA">JZEps8UqinEYYBJ6/Q7c8g5o3GYAoKdhhIoNNFZKId9nukbxZzmMa03JSzHihiWlpPND4eADJ5KXFSh1LQ1q0g==</FRMT></TED>
+    <TmstFirma>2023-02-10T19:38:15</TmstFirma>
+  </Documento>
+  <Signature xmlns="http://www.w3.org/2000/09/xmldsig#">
+    <SignedInfo>
+      <CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/>
+      <SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1"/>
+      <Reference URI="#F4T61">
+        <Transforms>
+          <Transform Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/>
+        </Transforms>
+        <DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1"/>
+        <DigestValue/>
+      </Reference>
+    </SignedInfo>
+    <SignatureValue/>
+    <KeyInfo>
+      <KeyValue/>
+      <X509Data>
+        <X509Certificate/>
+      </X509Data>
+    </KeyInfo>
+  </Signature>
+</DTE>

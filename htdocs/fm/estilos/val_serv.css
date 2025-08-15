@@ -1,0 +1,419 @@
+/** Oscar Pizarro Cruz **/
+/* clases relativas a contenedores       */
+
+body {
+	text-align: center;
+}
+
+#wrapper {
+	background-color: white;
+	width: 95%;
+	margin-right: auto;
+	margin-left: auto;
+	text-align: left;
+}
+
+#frmproductos {
+	position:relative;
+	float:left;
+	top:10px;
+	width:30%;
+	background-color:#f5f5f5;
+	border-top:solid 1px #dcdcdc;
+	border-left:solid 1px #dcdcdc;
+	border-right:solid 1px #696969;
+	border-bottom:solid 1px #696969;
+}
+
+#wrapperpago {
+	background-color: white;
+	width: 95%;
+	margin-right: auto;
+	margin-left: auto;
+	text-align: left;
+}
+
+
+#titulobusqueda {
+	position:relative;
+	top:4%;
+	margin-right: auto;
+	margin-left: auto;
+	border-top:solid 1px #dcdcdc;
+	border-left:solid 1px #dcdcdc;
+	border-right:solid 1px #696969;
+	border-bottom:solid 1px #696969;
+}
+
+#tituloform {
+	position:relative;
+	top:4%;
+	margin-right: auto;
+	margin-left: auto;
+	vertical-align:middle;	
+	border-top:solid 1px #dcdcdc;
+	border-left:solid 1px #dcdcdc;
+	border-right:solid 1px #696969;
+	border-bottom:solid 1px #696969;
+}
+
+#frmBusqueda {
+	position:relative; 
+	top:2px;
+	margin-right: auto;
+	margin-left: auto;	
+	background-color:#f5f5f5;
+	border-top:solid 1px #dcdcdc;
+	border-left:solid 1px #dcdcdc;
+	border-right:solid 1px #696969;
+	border-bottom:solid 1px #696969;
+}
+
+#frmbusquedavnta {
+	position:relative;
+	top:4px;
+	margin-right: auto;
+	margin-left: auto;
+	height:61px;
+}
+
+#pagocaja {
+	position:relative;
+	top:4px;
+	margin-right: auto;
+	margin-left: auto;
+	height:364px;
+	clip: rect(auto,2px,auto,auto);
+}
+
+#frmResultadoVTASM {
+	position:relative;
+	float:left;
+	top:10px;
+	width:69%;
+	margin-left: 4px;
+	background-color:#f5f5f5;
+	border-top:solid 1px #dcdcdc;
+	border-left:solid 1px #dcdcdc;
+	border-right:solid 1px #696969;
+	border-bottom:solid 1px #696969;
+}
+
+#titulodebe {
+	position:relative;
+	float:left;
+	top:18px;
+	width:50%;
+	margin-left: 4px;
+	background-color:#f5f5f5;
+	border-top:solid 1px #dcdcdc;
+	border-left:solid 1px #dcdcdc;
+	border-right:solid 1px #696969;
+	border-bottom:solid 1px #696969;
+}
+
+#titulohaber {
+	position:relative;
+	float:left;
+	top:18px;
+	width:49%;
+	background-color:#f5f5f5;
+	border-top:solid 1px #dcdcdc;
+	border-left:solid 1px #dcdcdc;
+	border-right:solid 1px #696969;
+	border-bottom:solid 1px #696969;
+}
+
+#frmbusvtas {
+	position:relative;
+	float:left;		
+	top:16px;
+	width:30%;
+	margin-right: auto;
+	margin-left: 0px;
+	height: 100px;
+}
+
+#frmbusvtas2 {
+	
+		position:relative;
+	top:16px;
+	float:left;		
+	width:69%;
+	margin-right: auto;
+	margin-left: 4px;
+	height: 100px;
+	
+
+}
+
+#botonBusqueda {
+	position:relative;
+	float:left;	
+	top:25px;
+	margin-right: auto;
+	margin-left: auto;
+	width:100%;
+}
+
+#lineaResultado {
+	top:22px;
+	float:left;
+	position:relative;
+	margin-right: auto;
+	margin-left: auto;
+	width: 49%;
+}
+
+#lineaResultado2 {
+	top:22px;
+	float:left;
+	position:relative;
+	margin-left: 4px;
+	width: 50%;
+}
+
+#lineaResultado3{
+	top:25px;
+	height:50px;	
+	float:left;
+	position:relative;
+	margin-right: auto;
+	margin-left: auto;
+	width: 49%;
+}
+
+#lineaResultado4 {
+	top:25px;
+	height:50px;	
+	float:left;
+	position:relative;
+	margin-left: 4px;
+	width: 50%;
+}
+
+#cabecera {
+	position:relative;
+	top:1%;
+	margin-right: auto;
+	margin-left: auto;
+	border-top:solid 1px #dcdcdc;
+	border-left:solid 1px #dcdcdc;
+	border-right:solid 1px #696969;
+	border-bottom:solid 1px #696969;
+	width: 100%;
+}
+
+#HeaderResultados {
+	position:relative;
+	top:25px;
+	float:left;
+	border-top:solid 1px #dcdcdc;
+	border-left:solid 1px #dcdcdc;
+	border-right:solid 1px #696969;
+	border-bottom:solid 1px #696969;
+	width: 100%;	
+}
+
+#Resultados {
+	position:relative;
+	float:left;
+	width: 100%;
+	top:25px;
+	height:250;
+}
+
+#ztotales {
+	position:relative;
+	float:left;
+	top:26px;
+	width:100%;	
+	height:132px;
+	background-color:#f5f5f5;
+	border-top:solid 1px #dcdcdc;
+	border-left:solid 1px #dcdcdc;
+	border-right:solid 1px #696969;
+	border-bottom:solid 1px #696969;
+}
+
+#xdetalle {
+	position:absolute;
+	top:2px;
+	left:3px;
+	width:99%;
+	height:275px;
+	overflow: auto;
+}
+
+div.navigation {
+	position:relative;
+	top:30px;
+	float:left;
+	background-color: #eee;
+	border: 1px solid #ccc;
+	padding: 5px 1px;
+	white-space: nowrap;
+	font: 12px Georgia;
+	width:100%;
+	height: 18px;
+}
+
+
+/*****************************************/
+/* clases relativas a tablas             */
+#imprimir {
+	position:absolute;
+	left:1cm;
+}
+
+
+.header {
+	background-color:#4ECC17;
+	background-color:#307F17;
+	color:#fff;
+	text-transform:uppercase;
+	text-align:center;
+	font-weight:bold;
+	height:20px;
+	vertical-align:middle;
+	font:10pt verdana,arial;
+}
+
+.cajaTotales {
+	background-color:#FFD9B3;
+	color:#000;
+	width:75px;
+	border-color:#696969;	
+	border-style :solid;
+	border-width :1px;
+	height:15pt;
+	text-align:right;
+}
+
+.aspectomarco {
+	background-color:#f5f5f5;
+	border-top:solid 1px #dcdcdc;
+	border-left:solid 1px #dcdcdc;
+	border-right:solid 1px #696969;
+	border-bottom:solid 1px #696969;
+}
+
+.headermostrador {
+	background-color:#4ECC17;
+	background-color:#307F17;
+	color:#fff;
+	text-transform:uppercase;
+	text-align:center;
+	font-weight:bold;
+	height:30px;
+	font:15pt verdana,arial;
+	vertical-align:middle;
+}
+
+.cabeceraTabla {
+	background-color:#5f5f5f;
+	color:#fff;
+	font-weight:bold;
+	text-align:center;
+	text-transform:uppercase;
+}
+
+.itemParTabla {
+	background-color:#ccc;
+}
+
+.itemImparTabla {
+	background-color:#f5f5f5;
+}
+
+/*****************************************/
+/* clases relativas a la fuente de texto */
+.fuente8 {
+	font:8pt helvetica;		
+}
+
+.fuente7 {
+	font:6pt arial;		
+}
+
+.aDerecha {
+	text-align:right;
+}
+.aCentro {
+	text-align:center;
+}
+
+/*****************************************/
+/* clases relativas a objetos            */
+
+.cajaPequena {
+	background-color:#fff;
+	font:8pt helvetica;	
+	color:#000;
+	width:75px;
+	border-color:#696969;	
+	border-style :solid;
+	border-width :1px;
+	height:15pt;
+}
+
+.cajaMicro {
+	background-color:#fff;
+	font:8pt helvetica;	
+	color:#000;
+	width:20px;
+	border-color:#696969;	
+	border-style :solid;
+	border-width :1px;
+	height:15pt;
+}
+
+
+.cajaMedianaHaber {
+	background-color:#fff;
+	font:8pt helvetica;	
+	color:#000;
+	width:150px;
+	border-color:#696969;	
+	border-style :solid;
+	border-width :1px;
+	height:22px;
+}
+
+.cajaMediana {
+	background-color:#fff;
+	font:8pt helvetica;	
+	color:#000;
+	width:200px;
+	border-color:#696969;	
+	border-style :solid;
+	border-width :1px;
+	height:22px;
+}
+
+.cajaGrande {
+	background-color:#fff;
+	font:8pt helvetica;
+	text-transform:uppercase;
+	color:#000;
+	width:250px;
+	border-color:#696969;
+	border-style :solid;
+	border-width :1px;
+	height:15pt;
+}
+
+/*****************************************/
+/* clases relativas a hiperenlace        */
+a:link {
+	font:8pt verdana,arial;
+	color:#000;
+}
+a:visited {
+	font:8pt verdana,arial;
+	color:#000;
+}
+a:hover {
+	font:8pt verdana,arial;
+	color:#ff8c00;
+}

@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<DTE version="1.0">
+  <Documento ID="F4T61">
+    <Encabezado>
+      <IdDoc>
+        <TipoDTE>61</TipoDTE>
+        <Folio>4</Folio>
+        <FchEmis>2023-02-10</FchEmis>
+        <FmaPago>1</FmaPago>
+        <FchCancel>2023-02-10</FchCancel>
+        <FchVenc>2023-02-10</FchVenc>
+      </IdDoc>
+      <Emisor>
+        <RUTEmisor>77121887-3</RUTEmisor>
+        <RznSoc>COMERCIAL MUNDO BELLEZA SPA  </RznSoc>
+        <GiroEmis>VENTA DE ARTICULOS DE PERFUMERIA DE TOCADOR Y COSMETICOS0</GiroEmis>
+        <Acteco>464903</Acteco>
+        <CdgSIISucur>667</CdgSIISucur>
+        <DirOrigen>ESTADO 115 DP 808   </DirOrigen>
+        <CmnaOrigen>SANTIAGO</CmnaOrigen>
+        <CiudadOrigen>SANTIAGO</CiudadOrigen>
+      </Emisor>
+      <Receptor>
+        <RUTRecep>66666666-6</RUTRecep>
+        <RznSocRecep>NOMBRE</RznSocRecep>
+        <GiroRecep>giro</GiroRecep>
+        <DirRecep>DIRECCION</DirRecep>
+        <CmnaRecep>COMUNA </CmnaRecep>
+        <CiudadRecep>CIUDAD</CiudadRecep>
+      </Receptor>
+      <RUTSolicita>27036424-1</RUTSolicita>
+      <Totales>
+        <MntNeto>3076</MntNeto>
+        <TasaIVA>19</TasaIVA>
+        <IVA>584</IVA>
+        <MntTotal>3660</MntTotal>
+      </Totales>
+    </Encabezado>
+    <Detalle>
+      <NroLinDet>1</NroLinDet>
+      <CdgItem>
+        <TpoCodigo>ALFA20</TpoCodigo>
+        <VlrCodigo>020100202</VlrCodigo>
+      </CdgItem>
+      <NmbItem>juego ducha swertt</NmbItem>
+      <DscItem>juego ducha swertt</DscItem>
+      <QtyItem>1.000</QtyItem>
+      <UnmdItem>Un</UnmdItem>
+      <PrcItem>3075.63</PrcItem>
+      <MontoItem>3076</MontoItem>
+    </Detalle>
+    <Referencia>
+      <NroLinRef>1</NroLinRef>
+      <TpoDocRef>SET</TpoDocRef>
+      <FolioRef>4</FolioRef>
+      <FchRef>2023-02-10</FchRef>
+      <RazonRef>devolucion</RazonRef>
+    </Referencia>
+    <Referencia>
+      <NroLinRef>2</NroLinRef>
+      <TpoDocRef>33</TpoDocRef>
+      <FolioRef>1</FolioRef>
+      <FchRef>2023-02-10</FchRef>
+      <CodRef>1</CodRef>
+      <RazonRef>Anula Factura de Referencia</RazonRef>
+    </Referencia>
+    <TED version="1.0"><DD><RE>77121887-3</RE><TD>61</TD><F>4</F><FE>2023-02-10</FE><RR>66666666-6</RR><RSR>NOMBRE</RSR><MNT>3660</MNT><IT1>juego ducha swertt</IT1><CAF version="1.0"><DA><RE>77121887-3</RE><RS>COMERCIAL MUNDO BELLEZA SPA</RS><TD>61</TD><RNG><D>1</D><H>25</H></RNG><FA>2023-02-10</FA><RSAPK><M>wRZWhRuWI/Ad5w3Y/nSZTpq2UlqufnDmi/C9r60ARs1Y84f7s8ZRNmxr0hJyGV00I4QceFED1HHxp92JR3kx2Q==</M><E>Aw==</E></RSAPK><IDK>100</IDK></DA><FRMA algoritmo="SHA1withRSA">p3x9F7tRv4D4H1KsUNcgMg5Aor8dUX8RqulUa0ZxTu1gcGqtss1kQN8peALvMfIeonIhDpV2vWziq8XH3Xo9kw==</FRMA></CAF><TSTED>2023-02-10T19:38:15</TSTED></DD><FRMT algoritmo="SHA1withRSA">JZEps8UqinEYYBJ6/Q7c8g5o3GYAoKdhhIoNNFZKId9nukbxZzmMa03JSzHihiWlpPND4eADJ5KXFSh1LQ1q0g==</FRMT></TED>
+    <TmstFirma>2023-02-10T19:38:15</TmstFirma>
+  </Documento>
+  <Signature xmlns="http://www.w3.org/2000/09/xmldsig#">
+    <SignedInfo>
+      <CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/>
+      <SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1"/>
+      <Reference URI="#F4T61">
+        <Transforms>
+          <Transform Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/>
+        </Transforms>
+        <DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1"/>
+        <DigestValue>l0B3VtTBywiMK+cWq8POXYYNjPU=</DigestValue>
+      </Reference>
+    </SignedInfo>
+    <SignatureValue>u2MFkOoTMLvSj5dkVgM4HTrfqKzR6OOpmuDwiv0yUlq2ssv5ZkIbqrEQawG/8H7L
+ApdIpBYybsJLP+YO1VghcOixUJVE/paitIN6s4qVlaTucR5vNw5xSWhlGbvCjv+5
+Y452Zpakj3cLCNxiEn7GAJaE/kkJ/Aiyd0fuK9qVoo50Sp2hEqsuBe39/ozS8KXQ
+vZ2rGcRJlVaogjcrakmj3WaVaWVfM0l4RdxLwf4/xj0n9XklSmeywek7sNxtWENa
+V5fP4Fe5XvuI+hP5WcjF7yPt5IsLAy0v2Qqd49Y/2yifIkYgR4S6yuPoLXpeTkkE
+hhn8I5wmpuEnEmHsKRIm4w==</SignatureValue>
+    <KeyInfo>
+      <KeyValue>
+<RSAKeyValue>
+<Modulus>
+0gFDOi5WB+bB62icLrkUCd0hmWjGh953exL8004AegivWfmHOheV7xzNEfVYMxSC
+b7KPGBPSmjJDxvGUFszVmMNbBegjmGKceUvA75IsE+toVMJihMzMyTOjnXFxOhLS
+16pcYJxTlOtZO3o4xJg6ODrcuNuxb8kMSXaFo8pnvlL70VeH+IQa4Pdo4EGnY8EO
+IrNDG3DCEa4JodA8KP4dZJiAS4RWjXrbnIx4ZA/iqyTZBbvLGmo/83DU5Qibj5j/
+MFNkggN7x+lqVQiLjPichTDwDygHR8wKsQQg0eCHsE1rOBmbypOCECQHIQzKIOvv
+yY02dgoqgF/uf5LCyQT7jw==
+</Modulus>
+<Exponent>
+AQAB
+</Exponent>
+</RSAKeyValue>
+</KeyValue>
+      <X509Data>
+        
+      <X509Certificate>MIIGfzCCBWegAwIBAgIDAVYfMA0GCSqGSIb3DQEBCwUAMIGmMQswCQYDVQQGEwJD
+TDEYMBYGA1UEChMPQWNlcHRhLmNvbSBTLkEuMUgwRgYDVQQDEz9BY2VwdGEuY29t
+IEF1dG9yaWRhZCBDZXJ0aWZpY2Fkb3JhIENsYXNlIDMgUGVyc29uYSBOYXR1cmFs
+IC0gRzQxHjAcBgkqhkiG9w0BCQEWD2luZm9AYWNlcHRhLmNvbTETMBEGA1UEBRMK
+OTY5MTkwNTAtODAeFw0yMTA5MTYxNTA4MDVaFw0yNDA5MTYxNTA4MDVaMIGNMQsw
+CQYDVQQGEwJDTDEYMBYGA1UEDBMPUEVSU09OQSBOQVRVUkFMMSYwJAYDVQQDEx1P
+RElOIFJBRkFFTCBQQVJBUVVFSU1PIENJUklMTzEnMCUGCSqGSIb3DQEJARYYT0RJ
+TlBBUkFRVUVJTU9AR01BSUwuQ09NMRMwEQYDVQQFEwoyNzAzNjQyNC0xMIIBIjAN
+BgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA0gFDOi5WB+bB62icLrkUCd0hmWjG
+h953exL8004AegivWfmHOheV7xzNEfVYMxSCb7KPGBPSmjJDxvGUFszVmMNbBegj
+mGKceUvA75IsE+toVMJihMzMyTOjnXFxOhLS16pcYJxTlOtZO3o4xJg6ODrcuNux
+b8kMSXaFo8pnvlL70VeH+IQa4Pdo4EGnY8EOIrNDG3DCEa4JodA8KP4dZJiAS4RW
+jXrbnIx4ZA/iqyTZBbvLGmo/83DU5Qibj5j/MFNkggN7x+lqVQiLjPichTDwDygH
+R8wKsQQg0eCHsE1rOBmbypOCECQHIQzKIOvvyY02dgoqgF/uf5LCyQT7jwIDAQAB
+o4ICyzCCAscwHwYDVR0jBBgwFoAUqv29xek3TfaZTVeOwXEa+evDBuMwHQYDVR0O
+BBYEFCHagBT/j6Q/JO5KcGX9ILYjT/WFMAsGA1UdDwQEAwIE8DAdBgNVHSUEFjAU
+BggrBgEFBQcDAgYIKwYBBQUHAwQwEQYJYIZIAYb4QgEBBAQDAgWgMIH6BgNVHSAE
+gfIwge8wgewGCCsGAQQBtWsCMIHfMDEGCCsGAQUFBwIBFiVodHRwczovL2FjZzQu
+YWNlcHRhLmNvbS9DUFMtQWNlcHRhY29tMIGpBggrBgEFBQcCAjCBnDAWFg9BY2Vw
+dGEuY29tIFMuQS4wAwIBAhqBgUVsIHRpdHVsYXIgaGEgc2lkbyB2YWxpZGFkbyBl
+biBmb3JtYSBwcmVzZW5jaWFsLCBxdWVkYW5kbyBoYWJpbGl0YWRvIGVsIENlcnRp
+ZmljYWRvIHBhcmEgdXNvIHRyaWJ1dGFyaW8sIHBhZ29zLCBjb21lcmNpbyB5IG90
+cm9zLjBaBgNVHRIEUzBRoBgGCCsGAQQBwQECoAwWCjk2OTE5MDUwLTigJAYIKwYB
+BQUHCAOgGDAWDAo5NjkxOTA1MC04BggrBgEEAcEBAoEPaW5mb0BhY2VwdGEuY29t
+MGMGA1UdEQRcMFqgGAYIKwYBBAHBAQGgDBYKMjcwMzY0MjQtMaAkBggrBgEFBQcI
+A6AYMBYMCjI3MDM2NDI0LTEGCCsGAQQBwQECgRhPRElOUEFSQVFVRUlNT0BHTUFJ
+TC5DT00wRwYIKwYBBQUHAQEEOzA5MDcGCCsGAQUFBzABhitodHRwczovL2FjZzQu
+YWNlcHRhLmNvbS9hY2c0L29jc3AvQ2xhc2UzLUc0MD8GA1UdHwQ4MDYwNKAyoDCG
+Lmh0dHBzOi8vYWNnNC5hY2VwdGEuY29tL2FjZzQvY3JsL0NsYXNlMy1HNC5jcmww
+DQYJKoZIhvcNAQELBQADggEBAHnlrRnIuf5ujnU9HYVEbivSj6D/xcEMiT4oHCLq
+y9m6nUFcdLwgGjAHDHCrLJgCJiaHgurjJkU1wdRQZSqFquByQA/1yGGkZL7OgmLc
+gIv9QcOGrUnuitTcypyvmjbViXrvfxi3XDRY0VRcDH8RxhZ7Vosfn+bfxlT7b2jh
+Z9BdxRkoTtdWefCBKV+BVI7BhmdfBbeo4oACsiWFGy/YyGsbRwe1di5QT3ZZGhS5
+R1oP1xJTJkScnvreZVMMQ6RqbkqB6J26Da8HyHX9lglCOXOtWJvYpiAlzVcVqLHx
+DenIthsRJ5MX8pNd9YGEjtXta4IvJ9GJyiVTaFI6OOtCqz4=</X509Certificate>
+</X509Data>
+    </KeyInfo>
+  </Signature>
+</DTE>

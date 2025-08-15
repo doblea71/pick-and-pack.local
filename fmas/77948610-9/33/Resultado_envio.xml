@@ -1,0 +1,20 @@
+HTTP/1.1 200 OK
+Date: Sun, 30 Mar 2025 00:27:04 GMT
+Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+Connection: close
+Content-Type: text/html
+Content-Language: es
+Set-Cookie: TS01060268=016d61e7ae8c8697b577dc71166cd6e0bcd33475f31d7ef8daa0f2cbea32be7fb385b94bd16015de993a41f48696dbaff6f039b6f0; Path=/; Domain=.maullin.sii.cl; 
+
+<?xml version="1.0"?>
+<RECEPCIONDTE>
+ <RUTSENDER>10818171-0</RUTSENDER>
+ <RUTCOMPANY>77948610-9</RUTCOMPANY>
+ <FILE>archivo</FILE>
+ <TIMESTAMP>2025-03-29 21:27:04</TIMESTAMP>
+ <STATUS>0</STATUS>
+
+
+ <TRACKID>0238719670</TRACKID>
+
+</RECEPCIONDTE>

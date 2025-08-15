@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Informe de Caja - 2025-05-07</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: -apple-system, BlinkMacSystemFont, sans-serif; }
+        body { background: #f5f7fa; color: #333; line-height: 1.5; padding: 10px; }
+        .informe { max-width: 100%; background: white; border-radius: 12px; box-shadow: 0 2px 10px rgba(0,0,0,0.05); overflow: hidden; }
+        .header { background: #2c3e50; color: white; padding: 15px; text-align: center; }
+        .header h1 { font-size: 18px; font-weight: 600; margin-bottom: 5px; }
+        .header p { font-size: 13px; opacity: 0.9; }
+        .empresa { padding: 15px; border-bottom: 1px solid #eee; text-align: center; }
+        .empresa h2 { font-size: 16px; font-weight: 600; color: #2c3e50; margin-bottom: 3px; }
+        .empresa p { font-size: 13px; color: #666; }
+        .resumen { padding: 15px; }
+        .resumen h3 { font-size: 15px; color: #2c3e50; margin-bottom: 10px; border-bottom: 1px solid #eee; padding-bottom: 5px; }
+        .total-row { display: flex; justify-content: space-between; padding: 8px 0; }
+        .total-row.total-final { font-weight: 600; border-top: 1px solid #eee; margin-top: 5px; }
+        .movimientos { padding: 0 15px; }
+        .movimiento { border-bottom: 1px solid #f0f0f0; padding: 10px 0; }
+        .movimiento:last-child { border-bottom: none; }
+        .mov-header { display: flex; justify-content: space-between; font-weight: 500; margin-bottom: 3px; }
+        .mov-detalle { display: flex; justify-content: space-between; font-size: 13px; color: #666; }
+        .formas-pago { padding: 15px; }
+        .fp-item { display: flex; justify-content: space-between; padding: 8px 0; }
+        .footer { padding: 15px; text-align: center; font-size: 12px; color: #999; border-top: 1px solid #eee; }
+        .badge { display: inline-block; padding: 2px 6px; border-radius: 4px; font-size: 12px; }
+        .badge-ingreso { background: #27ae60; color: white; }
+        .badge-egreso { background: #e74c3c; color: white; }
+        .moneda::before { content: '$'; }
+        .moneda { font-family: monospace; }
+    </style>
+</head>
+<body>
+    <div class="informe">
+        <div class="header">
+            <h1>INFORME DE CAJA</h1>
+            <p>2025-05-07 • Cindy Liang Liang</p>
+        </div>
+        
+        <div class="empresa">
+            <h2>PUNTO PREMIUM LIMITADA</h2>
+            <p>SALVADOR SANFUENTES 3023, SANTIAGO</p>
+            <p>+569 7597 7940</p>
+        </div>
+        
+        <div class="resumen">
+            <h3>RESUMEN</h3>
+            <div class="total-row">
+                <span>Total Ingresos:</span>
+                <span class="moneda">92500</span>
+            </div>
+            <div class="total-row">
+                <span>Total Egresos:</span>
+                <span class="moneda">0</span>
+            </div>
+            <div class="total-row total-final">
+                <span>Saldo Final:</span>
+                <span class="moneda">92500 - 0</span>
+            </div>
+        </div>
+        
+        <div class="movimientos">
+            <h3>MOVIMIENTOS (8)</h3>    <div class="movimiento">
+        <div class="mov-header">
+            <span>09:43 • Doc 99-1201</span>
+            <span class="badge badge-ingreso">Ingreso</span>
+        </div>
+        <div class="mov-detalle">
+            <span>ATENCION RAPIDA</span>
+            <span class="moneda">7700</span>
+        </div>
+    </div>    <div class="movimiento">
+        <div class="mov-header">
+            <span>10:16 • Doc 99-1204</span>
+            <span class="badge badge-ingreso">Ingreso</span>
+        </div>
+        <div class="mov-detalle">
+            <span>LA SAAVEDRA SPA</span>
+            <span class="moneda">3500</span>
+        </div>
+    </div>    <div class="movimiento">
+        <div class="mov-header">
+            <span>10:17 • Doc 99-1203</span>
+            <span class="badge badge-ingreso">Ingreso</span>
+        </div>
+        <div class="mov-detalle">
+            <span>ATENCION RAPIDA</span>
+            <span class="moneda">6600</span>
+        </div>
+    </div>    <div class="movimiento">
+        <div class="mov-header">
+            <span>10:20 • Doc 99-1205</span>
+            <span class="badge badge-ingreso">Ingreso</span>
+        </div>
+        <div class="mov-detalle">
+            <span>ATENCION RAPIDA</span>
+            <span class="moneda">6000</span>
+        </div>
+    </div>    <div class="movimiento">
+        <div class="mov-header">
+            <span>10:21 • Doc 99-1206</span>
+            <span class="badge badge-ingreso">Ingreso</span>
+        </div>
+        <div class="mov-detalle">
+            <span>LA SAAVEDRA SPA</span>
+            <span class="moneda">3000</span>
+        </div>
+    </div>    <div class="movimiento">
+        <div class="mov-header">
+            <span>10:24 • Doc 99-1207</span>
+            <span class="badge badge-ingreso">Ingreso</span>
+        </div>
+        <div class="mov-detalle">
+            <span>LA SAAVEDRA SPA</span>
+            <span class="moneda">200</span>
+        </div>
+    </div>    <div class="movimiento">
+        <div class="mov-header">
+            <span>10:30 • Doc 99-1209</span>
+            <span class="badge badge-ingreso">Ingreso</span>
+        </div>
+        <div class="mov-detalle">
+            <span>LA SAAVEDRA SPA</span>
+            <span class="moneda">41500</span>
+        </div>
+    </div>    <div class="movimiento">
+        <div class="mov-header">
+            <span>10:31 • Doc 99-1211</span>
+            <span class="badge badge-ingreso">Ingreso</span>
+        </div>
+        <div class="mov-detalle">
+            <span>ATENCION RAPIDA</span>
+            <span class="moneda">24000</span>
+        </div>
+    </div>    </div>
+    
+    <div class="formas-pago">
+        <h3>FORMAS DE PAGO</h3>    <div class="fp-item">
+        <span>EFECTIVO</span>
+        <span class="moneda">92500</span>
+    </div>        </div>
+        
+        <div class="footer">
+            <p>Generado el {date('d/m/Y H:i')} • S.I.I. - SANTIAGO</p>
+            <p>Firma responsable: _______________________</p>
+        </div>
+    </div>
+
+</body>
+</html>

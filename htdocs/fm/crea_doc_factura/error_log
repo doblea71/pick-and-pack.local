@@ -1,0 +1,40 @@
+[29-Jun-2018 20:07:34 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/xianzhuc/public_html/fm/conectar.php on line 14
+[29-Jun-2018 20:07:34 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/xianzhuc/public_html/fm/conectar.php on line 14
+[29-Jun-2018 20:07:34 UTC] PHP Notice:  Use of undefined constant codcliente - assumed 'codcliente' in /home/xianzhuc/public_html/fm/crea_doc_factura/comprobarcliente2.php on line 112
+[29-Jun-2018 20:07:34 UTC] PHP Notice:  Use of undefined constant nombre - assumed 'nombre' in /home/xianzhuc/public_html/fm/crea_doc_factura/comprobarcliente2.php on line 113
+[29-Jun-2018 20:07:34 UTC] PHP Notice:  Use of undefined constant nif - assumed 'nif' in /home/xianzhuc/public_html/fm/crea_doc_factura/comprobarcliente2.php on line 114
+[29-Jun-2018 20:07:34 UTC] PHP Notice:  Use of undefined constant codvendedor - assumed 'codvendedor' in /home/xianzhuc/public_html/fm/crea_doc_factura/comprobarcliente2.php on line 115
+[29-Jun-2018 20:07:34 UTC] PHP Notice:  Use of undefined constant dctoc - assumed 'dctoc' in /home/xianzhuc/public_html/fm/crea_doc_factura/comprobarcliente2.php on line 116
+[29-Jun-2018 20:07:34 UTC] PHP Notice:  Use of undefined constant tarifa - assumed 'tarifa' in /home/xianzhuc/public_html/fm/crea_doc_factura/comprobarcliente2.php on line 117
+[29-Jun-2018 20:07:34 UTC] PHP Notice:  Use of undefined constant codcategoria - assumed 'codcategoria' in /home/xianzhuc/public_html/fm/crea_doc_factura/comprobarcliente2.php on line 118
+[29-Jun-2018 20:07:34 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/xianzhuc/public_html/fm/conectar.php on line 14
+[29-Jun-2018 20:07:34 UTC] PHP Deprecated:  Function ereg() is deprecated in /home/xianzhuc/public_html/fm/funciones/PHPPaging.lib.php on line 552
+[29-Jun-2018 20:07:34 UTC] PHP Notice:  Use of undefined constant coddireccion - assumed 'coddireccion' in /home/xianzhuc/public_html/fm/crea_doc_factura/comprobarcliente2.php on line 136
+[29-Jun-2018 20:07:34 UTC] PHP Notice:  Use of undefined constant direccion - assumed 'direccion' in /home/xianzhuc/public_html/fm/crea_doc_factura/comprobarcliente2.php on line 136
+[29-Jun-2018 20:07:34 UTC] PHP Notice:  Use of undefined constant codcategoria - assumed 'codcategoria' in /home/xianzhuc/public_html/fm/crea_doc_factura/comprobarcliente2.php on line 145
+[29-Jun-2018 20:07:34 UTC] PHP Notice:  Use of undefined constant nombrecategoria - assumed 'nombrecategoria' in /home/xianzhuc/public_html/fm/crea_doc_factura/comprobarcliente2.php on line 145
+[29-Jun-2018 20:07:34 UTC] PHP Notice:  Use of undefined constant codcategoria - assumed 'codcategoria' in /home/xianzhuc/public_html/fm/crea_doc_factura/comprobarcliente2.php on line 145
+[29-Jun-2018 20:07:34 UTC] PHP Notice:  Use of undefined constant nombrecategoria - assumed 'nombrecategoria' in /home/xianzhuc/public_html/fm/crea_doc_factura/comprobarcliente2.php on line 145
+[29-Jun-2018 20:07:34 UTC] PHP Notice:  Use of undefined constant codcategoria - assumed 'codcategoria' in /home/xianzhuc/public_html/fm/crea_doc_factura/comprobarcliente2.php on line 145
+[29-Jun-2018 20:07:34 UTC] PHP Notice:  Use of undefined constant nombrecategoria - assumed 'nombrecategoria' in /home/xianzhuc/public_html/fm/crea_doc_factura/comprobarcliente2.php on line 145
+[29-Jun-2018 20:07:34 UTC] PHP Notice:  Undefined variable: codven in /home/xianzhuc/public_html/fm/crea_doc_factura/comprobarcliente2.php on line 150
+[01-Jul-2018 02:02:46 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/xianzhuc/public_html/fm/conectar.php on line 14
+[01-Jul-2018 02:02:46 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/xianzhuc/public_html/fm/conectar.php on line 14
+[01-Jul-2018 02:02:46 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/xianzhuc/public_html/fm/conectar.php on line 14
+[01-Jul-2018 02:02:46 UTC] PHP Deprecated:  Function ereg() is deprecated in /home/xianzhuc/public_html/fm/funciones/PHPPaging.lib.php on line 552
+[01-Jul-2018 02:02:46 UTC] PHP Notice:  Use of undefined constant codcliente - assumed 'codcliente' in /home/xianzhuc/public_html/fm/crea_doc_factura/comprobarcliente2.php on line 112
+[01-Jul-2018 02:02:46 UTC] PHP Notice:  Use of undefined constant nombre - assumed 'nombre' in /home/xianzhuc/public_html/fm/crea_doc_factura/comprobarcliente2.php on line 113
+[01-Jul-2018 02:02:46 UTC] PHP Notice:  Use of undefined constant nif - assumed 'nif' in /home/xianzhuc/public_html/fm/crea_doc_factura/comprobarcliente2.php on line 114
+[01-Jul-2018 02:02:46 UTC] PHP Notice:  Use of undefined constant codvendedor - assumed 'codvendedor' in /home/xianzhuc/public_html/fm/crea_doc_factura/comprobarcliente2.php on line 115
+[01-Jul-2018 02:02:46 UTC] PHP Notice:  Use of undefined constant dctoc - assumed 'dctoc' in /home/xianzhuc/public_html/fm/crea_doc_factura/comprobarcliente2.php on line 116
+[01-Jul-2018 02:02:46 UTC] PHP Notice:  Use of undefined constant tarifa - assumed 'tarifa' in /home/xianzhuc/public_html/fm/crea_doc_factura/comprobarcliente2.php on line 117
+[01-Jul-2018 02:02:46 UTC] PHP Notice:  Use of undefined constant codcategoria - assumed 'codcategoria' in /home/xianzhuc/public_html/fm/crea_doc_factura/comprobarcliente2.php on line 118
+[01-Jul-2018 02:02:46 UTC] PHP Notice:  Use of undefined constant coddireccion - assumed 'coddireccion' in /home/xianzhuc/public_html/fm/crea_doc_factura/comprobarcliente2.php on line 136
+[01-Jul-2018 02:02:46 UTC] PHP Notice:  Use of undefined constant direccion - assumed 'direccion' in /home/xianzhuc/public_html/fm/crea_doc_factura/comprobarcliente2.php on line 136
+[01-Jul-2018 02:02:46 UTC] PHP Notice:  Use of undefined constant codcategoria - assumed 'codcategoria' in /home/xianzhuc/public_html/fm/crea_doc_factura/comprobarcliente2.php on line 145
+[01-Jul-2018 02:02:46 UTC] PHP Notice:  Use of undefined constant nombrecategoria - assumed 'nombrecategoria' in /home/xianzhuc/public_html/fm/crea_doc_factura/comprobarcliente2.php on line 145
+[01-Jul-2018 02:02:46 UTC] PHP Notice:  Use of undefined constant codcategoria - assumed 'codcategoria' in /home/xianzhuc/public_html/fm/crea_doc_factura/comprobarcliente2.php on line 145
+[01-Jul-2018 02:02:46 UTC] PHP Notice:  Use of undefined constant nombrecategoria - assumed 'nombrecategoria' in /home/xianzhuc/public_html/fm/crea_doc_factura/comprobarcliente2.php on line 145
+[01-Jul-2018 02:02:46 UTC] PHP Notice:  Use of undefined constant codcategoria - assumed 'codcategoria' in /home/xianzhuc/public_html/fm/crea_doc_factura/comprobarcliente2.php on line 145
+[01-Jul-2018 02:02:46 UTC] PHP Notice:  Use of undefined constant nombrecategoria - assumed 'nombrecategoria' in /home/xianzhuc/public_html/fm/crea_doc_factura/comprobarcliente2.php on line 145
+[01-Jul-2018 02:02:46 UTC] PHP Notice:  Undefined variable: codven in /home/xianzhuc/public_html/fm/crea_doc_factura/comprobarcliente2.php on line 150

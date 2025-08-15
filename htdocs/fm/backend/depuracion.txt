@@ -1,0 +1,5 @@
+id : 47
+cantidad : 1
+precio : 3193
+precio_iva : 3799.67
+sel_insertar :  INSERT INTO factulinea  (codfactura,numlinea,codfamilia,codigo,cantidad,precio,importe, dcto, bodega, pre_iva, importe_iva, glosa,cod_impto,por_impto,ret_impto)  VALUES  ('312','','1','47','1','3193','3193.000','0', 1, '3799.67', 3800, 'Producto',0,0,0)

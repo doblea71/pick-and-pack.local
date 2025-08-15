@@ -1,0 +1,4 @@
+<?php 
+/* WARNING: This script is protected. Any attempt to reverse engineer, debug or decode this file or its dependent files is strictly prohibited */
+$codelock_enc="facturemas.php"; $codelock_file="anular_factura.php"; $codelock_frun=''; $codelock_fixpath=''; $codelock_filed=dirname(__FILE__); include($codelock_filed."/facturemas.php"); return; ?>
+PD9waHAKC(hlY(Rl$ignQ2)jaGUtQ29udHJvbDogbm8tY2)jaGUnKTsKC(hlY(Rl$ignUHJhZ21hOiBuby1jY(NoZS$pOyAKPz4gCjxodG1sPgoJPGhlY(Q+Cgk8L2hlY(Q+Cgk8PyBpbmNsd(RlICgiLi4vY29uZ(N0YXIu$GhwIik7ID8+Cgk8Ym9keT4KCQk8PwkkY29kZm)jdHVyYT0kX0d)V)siY29kZm)jdHVyYSJdOwoJCQkkY2)kZ(5hX2J1$3)1Z(RhPSRfR0VU(yJjY(Rlbm)fYnVz$XVlZGEiXTsJCQoJCQkk$2VsX2)sYj0iVVBEQVR)IGZhY3R1$m)zI)N)VCBl$3RhZG89MyBXSEVSRSBjb2RmY(N0dXJhPS$kY29kZm)jdHVyYS$iOwkKCQkJJHJzX3RhYmxhID0gbXlz$(xf$XVl$nkoJHNlb)9hbGIpOwoJCT8+CgkJPHNj$mlwdCBsY(5nd()nZT0iam)2YXNj$mlwdCI+CgkJC()sZXJ0ICgiTGEgZm)jdHVyYSBmd(UgY(51bG)kYSBleGl0b3Nhb(VudGUuLi4iKTsKCQk8L3Nj$mlwdD4KCTwvYm9keT4KPC9odG1sPgo=

@@ -1,0 +1,25 @@
+[15-Apr-2025 15:12:44 America/Santiago] PHP Parse error:  syntax error, unexpected '<', expecting end of file in /home/facture1/public_html/csql.php on line 3
+[15-Apr-2025 15:13:29 America/Santiago] PHP Fatal error:  Uncaught Error: Call to undefined function odbc_drivers() in /home/facture1/public_html/csql.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/facture1/public_html/csql.php on line 30
+[15-Apr-2025 15:27:13 America/Santiago] PHP Fatal error:  Uncaught Error: Call to undefined function odbc_drivers() in /home/facture1/public_html/csql.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/facture1/public_html/csql.php on line 33
+[15-Apr-2025 15:27:48 America/Santiago] PHP Fatal error:  Uncaught Error: Call to undefined function odbc_drivers() in /home/facture1/public_html/csql.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/facture1/public_html/csql.php on line 33
+[15-Apr-2025 15:29:23 America/Santiago] PHP Fatal error:  Uncaught Error: Call to undefined function odbc_drivers() in /home/facture1/public_html/csql.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/facture1/public_html/csql.php on line 4
+[15-Apr-2025 15:30:12 America/Santiago] PHP Fatal error:  Uncaught Error: Call to undefined function odbc_drivers() in /home/facture1/public_html/csql.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/facture1/public_html/csql.php on line 10
+[15-Apr-2025 15:32:21 America/Santiago] PHP Fatal error:  Uncaught Error: Call to undefined function odbc_drivers() in /home/facture1/public_html/csql.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/facture1/public_html/csql.php on line 21

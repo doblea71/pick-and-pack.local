@@ -1,0 +1,259 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<EnvioDTE xmlns="http://www.sii.cl/SiiDte" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sii.cl/SiiDte EnvioDTE_v10.xsd" version="1.0">
+<SetDTE ID="EnlaceFactura_SetDoc">
+	<Caratula version="1.0">
+		<RutEmisor>76968661-4</RutEmisor>
+		<RutEnvia>24489422-4</RutEnvia>
+		<RutReceptor>60803000-K</RutReceptor>
+		<FchResol>2014-08-22</FchResol>
+		<NroResol>80</NroResol>
+		<TmstFirmaEnv>2025-04-24T18:41:02</TmstFirmaEnv>
+		<SubTotDTE>
+			<TpoDTE>33</TpoDTE>
+			<NroDTE>1</NroDTE>
+		</SubTotDTE>
+	</Caratula>
+	<DTE version="1.0">
+<Documento ID="EnlaceFactura_T33F6598">
+	<Encabezado>
+		<IdDoc>
+			<TipoDTE>33</TipoDTE>
+			<Folio>6598</Folio>
+			<FchEmis>2025-04-24</FchEmis>
+			<FmaPago>1</FmaPago>
+			<FchCancel>2025-04-24</FchCancel>
+		<FchVenc>2025-04-24</FchVenc>
+		</IdDoc>
+		<Emisor>
+			<RUTEmisor>76968661-4</RUTEmisor>
+			<RznSoc>FERRETERIA AKILDA TEMUCO LIMITADA</RznSoc>
+			<GiroEmis>VENTA AL POR MENOR DE ARTICULOS  DE FERRETERIA Y MATERIALES DE CONSTRUCCION</GiroEmis>
+			<Acteco>475201</Acteco>
+			<CdgSIISucur>108</CdgSIISucur>
+			<DirOrigen>RODRIGUEZ 1301 LOCAL 4</DirOrigen>
+			<CmnaOrigen>TEMUCO</CmnaOrigen>
+		<CiudadOrigen>TEMUCO</CiudadOrigen>
+		</Emisor>
+		<Receptor>
+			<RUTRecep>18888259-5</RUTRecep>
+			<RznSocRecep>TANIA VALESKA DIAZ BRIONES</RznSocRecep>
+			<GiroRecep>FERRETERIA</GiroRecep>
+			<DirRecep>VILLA MI SUENO LOS LILIUM 1425</DirRecep>
+			<CmnaRecep>S.J.DE LA MARIQUINA</CmnaRecep>
+		<CiudadRecep>S.J.DE LA MARIQUINA</CiudadRecep>
+		</Receptor>
+		<RUTSolicita>24489422-4</RUTSolicita>
+			<Totales>
+			<MntNeto>165091</MntNeto>
+		<TasaIVA>19</TasaIVA>
+		<IVA>31367</IVA>
+		<MntTotal>196458</MntTotal>
+		</Totales>
+	</Encabezado>
+	<Detalle>
+	<NroLinDet>1</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>TN0012</VlrCodigo>
+	</CdgItem>
+	<NmbItem>CERRADURA DE SOBREPONER BEIGE FERRETOOLS</NmbItem>
+	<DscItem>CERRADURA DE SOBREPONER BEIGE FERRETOOLS</DscItem>
+	<QtyItem>2.000</QtyItem>
+	<PrcItem>10686.550</PrcItem>
+	<MontoItem>21373</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>2</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>TN0011</VlrCodigo>
+	</CdgItem>
+	<NmbItem>CERRADURA DE SOBREPONER NEGRO FERRETOOLS</NmbItem>
+	<DscItem>CERRADURA DE SOBREPONER NEGRO FERRETOOLS</DscItem>
+	<QtyItem>3.000</QtyItem>
+	<PrcItem>9665.550</PrcItem>
+	<MontoItem>28997</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>3</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>MK0937</VlrCodigo>
+	</CdgItem>
+	<NmbItem>ESCUADRA RAPIDA 7" DE ALUMINIO MAKAWA</NmbItem>
+	<DscItem>ESCUADRA RAPIDA 7" DE ALUMINIO MAKAWA</DscItem>
+	<QtyItem>6.000</QtyItem>
+	<PrcItem>2983.190</PrcItem>
+	<MontoItem>17899</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>4</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>30282</VlrCodigo>
+	</CdgItem>
+	<NmbItem>ADHESIVO DE CONTACTO PREN </NmbItem>
+	<DscItem>ADHESIVO DE CONTACTO PREN </DscItem>
+	<QtyItem>12.000</QtyItem>
+	<PrcItem>2184.870</PrcItem>
+	<MontoItem>26218</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>5</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>30481</VlrCodigo>
+	</CdgItem>
+	<NmbItem>REX ADH CONTACTO PREN.TARRO 120CC-1/32GX</NmbItem>
+	<DscItem>REX ADH CONTACTO PREN.TARRO 120CC-1/32GX</DscItem>
+	<QtyItem>24.000</QtyItem>
+	<PrcItem>1151.260</PrcItem>
+	<MontoItem>27630</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>6</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>Y00039</VlrCodigo>
+	</CdgItem>
+	<NmbItem>CANDADO 25MM TRI-CIRCUIIT YTS</NmbItem>
+	<DscItem>CANDADO 25MM TRI-CIRCUIIT YTS</DscItem>
+	<QtyItem>24.000</QtyItem>
+	<PrcItem>410.920</PrcItem>
+	<MontoItem>9862</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>7</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>Y00045</VlrCodigo>
+	</CdgItem>
+	<NmbItem>CANDADO 32 MM YTS</NmbItem>
+	<DscItem>CANDADO 32 MM YTS</DscItem>
+	<QtyItem>36.000</QtyItem>
+	<PrcItem>898.320</PrcItem>
+	<MontoItem>32340</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>8</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>TN3121</VlrCodigo>
+	</CdgItem>
+	<NmbItem>SACABOCADO 2PCS TORO-NEGRO</NmbItem>
+	<DscItem>SACABOCADO 2PCS TORO-NEGRO</DscItem>
+	<QtyItem>6.000</QtyItem>
+	<PrcItem>3529.410</PrcItem>
+	<MontoItem>21176</MontoItem>
+	</Detalle>
+	<DscRcgGlobal>
+	<NroLinDR>1</NroLinDR>
+	<TpoMov>D</TpoMov>
+	<GlosaDR>Descuento Global</GlosaDR>
+	<TpoValor>%</TpoValor>
+	<ValorDR>11.00</ValorDR>
+	</DscRcgGlobal>
+	<TED version="1.0"><DD><RE>76968661-4</RE><TD>33</TD><F>6598</F><FE>2025-04-24</FE><RR>18888259-5</RR><RSR>TANIA VALESKA DIAZ BRIONES</RSR><MNT>196458</MNT><IT1>CERRADURA DE SOBREPONER BEIGE FERRETOOLS</IT1><CAF version="1.0"><DA><RE>76968661-4</RE><RS>FERRETERIA AKILDA TEMUCO LIMITADA</RS><TD>33</TD><RNG><D>6099</D><H>6698</H></RNG><FA>2025-01-18</FA><RSAPK><M>1xkERHijdBjZj35HUEJipMeFqG12b8bGEzPoMdu1uz5oU+o1FnblsmOZyhWTne7/AXK8jQOrIIc6iIs4rtDTWQ==</M><E>Aw==</E></RSAPK><IDK>300</IDK></DA><FRMA algoritmo="SHA1withRSA">ExFFvk6ux2Iak9yn9yf882RyZgLNbzBXP4H4lia8u4npxTncbBM4oyhaTkbEv+zvEhNdOfbX5rY/3M60h8c3mg==</FRMA></CAF><TSTED>2025-04-24T18:41:02</TSTED></DD><FRMT algoritmo="SHA1withRSA">JLMWbTjRRxq66N4RW/kt9D2av1axKlNNPQrq6pKukvHz+DoS+O5dR6wJr3qRBQRNOL4bOu1aDjfSWurSZ59q3w==</FRMT></TED>
+<TmstFirma>2025-04-24T18:41:02</TmstFirma></Documento>
+<Signature xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo xmlns="http://www.w3.org/2000/09/xmldsig#"><CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1"/><Reference URI="#EnlaceFactura_T33F6598"><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1"/><DigestValue>Ji60gTqgwE/YpmyaTw+rVXfy/xk=</DigestValue></Reference></SignedInfo><SignatureValue>Ae4jLJGBMbWdj0UtYGwDzsWEZOFT6i3KQs10G0Au+mbpP5GxMjfhBEReM1Vr4mLM
+az1j+f82oMMAC1nyYqYNdJUubZ/6O3m539ZIVLQDISoLlajvwzpMmmGbUmBD/SYX
+oRSvEY4VALwnyezRwnp0riwyH7N682t5LNKigdSdgP2XGcUZ0IQvPPI/wNqW23JU
+YWkru71Rfz0DEUXti/M+8lhPQkldSwptyE1mbEvbmkeHxXNtRxkQIQsLf44/Mtjv
+yCGHtBWvbTlF28hWj87CF0pEjKjvWf4fMSU+twBYdHXBYdt0uTYvdun3sOcr2VHg
+z96bKj4Ib8Jj1Suzgnirug==</SignatureValue><KeyInfo><KeyValue><RSAKeyValue><Modulus>r6YdCaNTJEpeWdfW8ZWANpyq5ZFFJ6sPoss8logJnKj3v0bIxUxOOc0W5Kky0I+0
+a8BraAD0Kw5Yu3yRPsgEFnTTxt0TrGFjxe0PlClQJDOuZIzLlfEE/Qw1IZLEhpzy
+CXkHJk00Ta7KYz5rVeXZhBiC3fxYUno9GB+srPbBT3ayLbAoF7mG1QEdgASrjlrV
+3iLyTMJ0e9U5xKr1Rnl7EsqpbWERmvf+ebojMizhNIC7qE+mmDYPxQvsSgL7KMJp
+l45sG9+BIxVJ/sMU51PEFpPT2n/kXFx7MjIy6AZDReZTyF5bDGRd8RxUY7uq7F9g
+qUAPnq6Jiid+utMuxvpYHw==</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><X509Data><X509Certificate>MIIHoTCCBYmgAwIBAgIKZ3La/AABAAXpNjANBgkqhkiG9w0BAQsFADCBvzELMAkG
+A1UEBhMCQ0wxHTAbBgNVBAgTFFJlZ2lvbiBNZXRyb3BvbGl0YW5hMREwDwYDVQQH
+EwhTYW50aWFnbzEUMBIGA1UEChMLRS1DRVJUQ0hJTEUxIDAeBgNVBAsTF0F1dG9y
+aWRhZCBDZXJ0aWZpY2Fkb3JhMR4wHAYDVQQDExVFLUNFUlRDSElMRSBDQSBGRVMg
+MDIxJjAkBgkqhkiG9w0BCQEWF3NjbGllbnRlQGUtY2VydGNoaWxlLmNsMB4XDTIz
+MDUxNTE1NTkzMFoXDTI2MDUxNDE1NTkzMFowgZ0xCzAJBgNVBAYTAkNMMRYwFAYD
+VQQIDA1MQSBBUkFVQ0FOw41BMRAwDgYDVQQHDAdDQVVUw41OMRUwEwYDVQQKEwxa
+SElST05HIFlBTkcxCjAIBgNVBAsMASoxFjAUBgNVBAMTDVpISVJPTkcgWUFORyAx
+KTAnBgkqhkiG9w0BCQEWGk9TQ0FSUElaQVJST0NSVVpAR01BSUwuQ09NMIIBIjAN
+BgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAr6YdCaNTJEpeWdfW8ZWANpyq5ZFF
+J6sPoss8logJnKj3v0bIxUxOOc0W5Kky0I+0a8BraAD0Kw5Yu3yRPsgEFnTTxt0T
+rGFjxe0PlClQJDOuZIzLlfEE/Qw1IZLEhpzyCXkHJk00Ta7KYz5rVeXZhBiC3fxY
+Uno9GB+srPbBT3ayLbAoF7mG1QEdgASrjlrV3iLyTMJ0e9U5xKr1Rnl7EsqpbWER
+mvf+ebojMizhNIC7qE+mmDYPxQvsSgL7KMJpl45sG9+BIxVJ/sMU51PEFpPT2n/k
+XFx7MjIy6AZDReZTyF5bDGRd8RxUY7uq7F9gqUAPnq6Jiid+utMuxvpYHwIDAQAB
+o4ICvTCCArkwggFfBgNVHSAEggFWMIIBUjCCAU4GCCsGAQQBw1IFMIIBQDA9Bggr
+BgEFBQcCARYxaHR0cHM6Ly93d3cuZS1jZXJ0Y2hpbGUuY2wvcG9saXRpY2FzLXkt
+cHJhY3RpY2FzLzCB/gYIKwYBBQUHAgIwgfEege4ARQBsACAAcgBlAHMAcABvAG4A
+ZABlAHIAIABlAHMAdABlACAAZgBvAHIAbQB1AGwAYQByAGkAbwAgAGUAcwAgAHUA
+bgAgAHIAZQBxAHUAaQBzAGkAdABvACAAaQBuAGQAaQBzAHAAZQBuAHMAYQBiAGwA
+ZQAgAHAAYQByAGEAIABkAGEAcgAgAGkAbgBpAGMAaQBvACAAYQBsACAAcAByAG8A
+YwBlAHMAbwAgAGQAZQAgAGMAZQByAHQAaQBmAGkAYwBhAGMAaQDzAG4ALgAgAFAA
+bwBzAHQAZQByAGkAbwByAG0AZQBuAHQAZQAsMB0GA1UdDgQWBBTqG/b4/R7l9oCH
+UgFgo6S8fQ7nGzALBgNVHQ8EBAMCBPAwIwYDVR0RBBwwGqAYBggrBgEEAcEBAaAM
+FgoyNDQ4OTQyMi00MB8GA1UdIwQYMBaAFHTWIbP0WugtfLtZBmND72m0OpMEMEAG
+A1UdHwQ5MDcwNaAzoDGGL2h0dHA6Ly9jcmwuZWNlcnRjaGlsZS5jbC9FLUNFUlRD
+SElMRUNBRkVTMDIuY3JsMD0GCCsGAQUFBwEBBDEwLzAtBggrBgEFBQcwAYYhaHR0
+cDovL29jc3BmZXMuZWNlcnRjaGlsZS5jbC9vY3NwMDwGCSsGAQQBgjcVBwQvMC0G
+JSsGAQQBgjcVCIHd0k2X1DqGiZ0Gh4jOb4OvzGBFhtLsCIbHyn0CAWQCAQcwIwYD
+VR0SBBwwGqAYBggrBgEEAcEBAqAMFgo5NjkyODE4MC01MA0GCSqGSIb3DQEBCwUA
+A4ICAQAunnW70FbzTaeZsLiwV7nPmvJojQ6CTOdD0AtUMR11hgw04ssKRKyupWzZ
++kptWCtN/iUxyJY0OTeU1Maol8YVvmKNnzC41juMAUTVilY52xwvHJg7hgAI73h3
+Y6YhgTCnk2vKx33Cy8o/lHOgcw8qm/qPvAYKHKSBksLCEuCahgHE1HxlJCUku7KU
+5qj0Zf5OP4hrNAHQIDXJgG/Xn8X2Qn0n1DLdQDKeGzpzcd7OrnjKw/vd/UUYzM1s
+NSPaImTciJWGv4pbyeUcxVl/jMhKJYN7r/OaPVNWOhN1j7lksoP7LmWzKFqBeg0+
+zUdXQNSlfXK3x2TV3cIufrGj6E50UtgdYsDmwgR8Fwvkq9D2DrxX+12DaY4LQoMm
+Y2VVi3mkPbRy6kYeeHwG0F3/s+a3ShVHw/+zuz0iGLXBd5p+hGoCu+ZUV2a6rWIE
+jDPrQe6qpW6e/hnPUKCVxI3f6EfV2T2IvtUB4SU6Y8q0hvQJdsFY/gDP05DykSh4
+AoAohiTUl3tQfkJ2agh6/UHaLyMVEX0PHDFFxaKrNCwcD4XZyXIF0/zs25kZs7fE
+vbQqhGwNwVMF/uBh7wVieBBdLKvjrm2lSPSybEWTxBmce5p/lI4LJjSQQP4m+s6n
+t0hC3OOjeepsgW2UOUY7sX8S6KOi3Z1gGb0EBhj2nDNW64tRtA==</X509Certificate></X509Data></KeyInfo></Signature></DTE>
+	</SetDTE><Signature xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo xmlns="http://www.w3.org/2000/09/xmldsig#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"><CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1"/><Reference URI="#EnlaceFactura_SetDoc"><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1"/><DigestValue>wJvfwXdVBqQKBQSvIlv1rZlJTsk=</DigestValue></Reference></SignedInfo><SignatureValue>Gb7D4GHMpV3uO4FeCnEJCvDhAzEAF2Lppwd8LfAjdoW4Wxyr4ziZHw+8FM3T9mcl
+obf0scuY/qnrlwRHrL93CpJOMR4oE/qLcuW8K1FBfEd61CzA02eAhiW5C3PYMsyl
+VRolwFBOP0I5vlJ+bBljYRy1qGlNd0csLtF1LAPrY4D1aG0fnYP9de17KZTHj+gK
+JtZXzQFJazCojSW3fLTbWChTQ9fvdx/yXIb7essvnMYZKqdh82qj70pHkUjxBdwv
+fLZG7/n5ETeMlWZTAuKvphyM10YV9QSUGhwodndrm1WqaGWqvibRnnnpimHgxING
+AinTJQq/07KwG9mQObcPlA==</SignatureValue><KeyInfo><KeyValue><RSAKeyValue><Modulus>r6YdCaNTJEpeWdfW8ZWANpyq5ZFFJ6sPoss8logJnKj3v0bIxUxOOc0W5Kky0I+0
+a8BraAD0Kw5Yu3yRPsgEFnTTxt0TrGFjxe0PlClQJDOuZIzLlfEE/Qw1IZLEhpzy
+CXkHJk00Ta7KYz5rVeXZhBiC3fxYUno9GB+srPbBT3ayLbAoF7mG1QEdgASrjlrV
+3iLyTMJ0e9U5xKr1Rnl7EsqpbWERmvf+ebojMizhNIC7qE+mmDYPxQvsSgL7KMJp
+l45sG9+BIxVJ/sMU51PEFpPT2n/kXFx7MjIy6AZDReZTyF5bDGRd8RxUY7uq7F9g
+qUAPnq6Jiid+utMuxvpYHw==</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><X509Data><X509Certificate>MIIHoTCCBYmgAwIBAgIKZ3La/AABAAXpNjANBgkqhkiG9w0BAQsFADCBvzELMAkG
+A1UEBhMCQ0wxHTAbBgNVBAgTFFJlZ2lvbiBNZXRyb3BvbGl0YW5hMREwDwYDVQQH
+EwhTYW50aWFnbzEUMBIGA1UEChMLRS1DRVJUQ0hJTEUxIDAeBgNVBAsTF0F1dG9y
+aWRhZCBDZXJ0aWZpY2Fkb3JhMR4wHAYDVQQDExVFLUNFUlRDSElMRSBDQSBGRVMg
+MDIxJjAkBgkqhkiG9w0BCQEWF3NjbGllbnRlQGUtY2VydGNoaWxlLmNsMB4XDTIz
+MDUxNTE1NTkzMFoXDTI2MDUxNDE1NTkzMFowgZ0xCzAJBgNVBAYTAkNMMRYwFAYD
+VQQIDA1MQSBBUkFVQ0FOw41BMRAwDgYDVQQHDAdDQVVUw41OMRUwEwYDVQQKEwxa
+SElST05HIFlBTkcxCjAIBgNVBAsMASoxFjAUBgNVBAMTDVpISVJPTkcgWUFORyAx
+KTAnBgkqhkiG9w0BCQEWGk9TQ0FSUElaQVJST0NSVVpAR01BSUwuQ09NMIIBIjAN
+BgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAr6YdCaNTJEpeWdfW8ZWANpyq5ZFF
+J6sPoss8logJnKj3v0bIxUxOOc0W5Kky0I+0a8BraAD0Kw5Yu3yRPsgEFnTTxt0T
+rGFjxe0PlClQJDOuZIzLlfEE/Qw1IZLEhpzyCXkHJk00Ta7KYz5rVeXZhBiC3fxY
+Uno9GB+srPbBT3ayLbAoF7mG1QEdgASrjlrV3iLyTMJ0e9U5xKr1Rnl7EsqpbWER
+mvf+ebojMizhNIC7qE+mmDYPxQvsSgL7KMJpl45sG9+BIxVJ/sMU51PEFpPT2n/k
+XFx7MjIy6AZDReZTyF5bDGRd8RxUY7uq7F9gqUAPnq6Jiid+utMuxvpYHwIDAQAB
+o4ICvTCCArkwggFfBgNVHSAEggFWMIIBUjCCAU4GCCsGAQQBw1IFMIIBQDA9Bggr
+BgEFBQcCARYxaHR0cHM6Ly93d3cuZS1jZXJ0Y2hpbGUuY2wvcG9saXRpY2FzLXkt
+cHJhY3RpY2FzLzCB/gYIKwYBBQUHAgIwgfEege4ARQBsACAAcgBlAHMAcABvAG4A
+ZABlAHIAIABlAHMAdABlACAAZgBvAHIAbQB1AGwAYQByAGkAbwAgAGUAcwAgAHUA
+bgAgAHIAZQBxAHUAaQBzAGkAdABvACAAaQBuAGQAaQBzAHAAZQBuAHMAYQBiAGwA
+ZQAgAHAAYQByAGEAIABkAGEAcgAgAGkAbgBpAGMAaQBvACAAYQBsACAAcAByAG8A
+YwBlAHMAbwAgAGQAZQAgAGMAZQByAHQAaQBmAGkAYwBhAGMAaQDzAG4ALgAgAFAA
+bwBzAHQAZQByAGkAbwByAG0AZQBuAHQAZQAsMB0GA1UdDgQWBBTqG/b4/R7l9oCH
+UgFgo6S8fQ7nGzALBgNVHQ8EBAMCBPAwIwYDVR0RBBwwGqAYBggrBgEEAcEBAaAM
+FgoyNDQ4OTQyMi00MB8GA1UdIwQYMBaAFHTWIbP0WugtfLtZBmND72m0OpMEMEAG
+A1UdHwQ5MDcwNaAzoDGGL2h0dHA6Ly9jcmwuZWNlcnRjaGlsZS5jbC9FLUNFUlRD
+SElMRUNBRkVTMDIuY3JsMD0GCCsGAQUFBwEBBDEwLzAtBggrBgEFBQcwAYYhaHR0
+cDovL29jc3BmZXMuZWNlcnRjaGlsZS5jbC9vY3NwMDwGCSsGAQQBgjcVBwQvMC0G
+JSsGAQQBgjcVCIHd0k2X1DqGiZ0Gh4jOb4OvzGBFhtLsCIbHyn0CAWQCAQcwIwYD
+VR0SBBwwGqAYBggrBgEEAcEBAqAMFgo5NjkyODE4MC01MA0GCSqGSIb3DQEBCwUA
+A4ICAQAunnW70FbzTaeZsLiwV7nPmvJojQ6CTOdD0AtUMR11hgw04ssKRKyupWzZ
++kptWCtN/iUxyJY0OTeU1Maol8YVvmKNnzC41juMAUTVilY52xwvHJg7hgAI73h3
+Y6YhgTCnk2vKx33Cy8o/lHOgcw8qm/qPvAYKHKSBksLCEuCahgHE1HxlJCUku7KU
+5qj0Zf5OP4hrNAHQIDXJgG/Xn8X2Qn0n1DLdQDKeGzpzcd7OrnjKw/vd/UUYzM1s
+NSPaImTciJWGv4pbyeUcxVl/jMhKJYN7r/OaPVNWOhN1j7lksoP7LmWzKFqBeg0+
+zUdXQNSlfXK3x2TV3cIufrGj6E50UtgdYsDmwgR8Fwvkq9D2DrxX+12DaY4LQoMm
+Y2VVi3mkPbRy6kYeeHwG0F3/s+a3ShVHw/+zuz0iGLXBd5p+hGoCu+ZUV2a6rWIE
+jDPrQe6qpW6e/hnPUKCVxI3f6EfV2T2IvtUB4SU6Y8q0hvQJdsFY/gDP05DykSh4
+AoAohiTUl3tQfkJ2agh6/UHaLyMVEX0PHDFFxaKrNCwcD4XZyXIF0/zs25kZs7fE
+vbQqhGwNwVMF/uBh7wVieBBdLKvjrm2lSPSybEWTxBmce5p/lI4LJjSQQP4m+s6n
+t0hC3OOjeepsgW2UOUY7sX8S6KOi3Z1gGb0EBhj2nDNW64tRtA==</X509Certificate></X509Data></KeyInfo></Signature></EnvioDTE>

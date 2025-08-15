@@ -1,0 +1,74 @@
+[25-Jun-2018 18:46:39 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/xianzhuc/public_html/fm/conectar.php on line 14
+[25-Jun-2018 18:46:39 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/xianzhuc/public_html/fm/conectar.php on line 14
+[25-Jun-2018 18:46:39 UTC] PHP Notice:  Undefined index: busqcaproddesc in /home/xianzhuc/public_html/fm/tp/index.php on line 7
+[25-Jun-2018 18:46:39 UTC] PHP Notice:  Undefined index: tipobusqueda in /home/xianzhuc/public_html/fm/tp/index.php on line 8
+[25-Jun-2018 18:46:39 UTC] PHP Notice:  Undefined index: parametro in /home/xianzhuc/public_html/fm/tp/index.php on line 9
+[25-Jun-2018 18:46:39 UTC] PHP Notice:  Undefined index: codpedidotmp in /home/xianzhuc/public_html/fm/tp/index.php on line 10
+[25-Jun-2018 18:46:39 UTC] PHP Notice:  Undefined index: user_id in /home/xianzhuc/public_html/fm/tp/index.php on line 11
+[25-Jun-2018 18:46:39 UTC] PHP Notice:  Undefined index: local in /home/xianzhuc/public_html/fm/tp/index.php on line 12
+[25-Jun-2018 18:46:39 UTC] PHP Notice:  Undefined index: parametro in /home/xianzhuc/public_html/fm/tp/index.php on line 17
+[25-Jun-2018 18:46:39 UTC] PHP Notice:  Undefined index: codpedidotmp in /home/xianzhuc/public_html/fm/tp/index.php on line 21
+[25-Jun-2018 18:46:39 UTC] PHP Notice:  Undefined index: user_id in /home/xianzhuc/public_html/fm/tp/index.php on line 25
+[25-Jun-2018 18:46:39 UTC] PHP Notice:  Undefined index: local in /home/xianzhuc/public_html/fm/tp/index.php on line 28
+[25-Jun-2018 18:47:07 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/xianzhuc/public_html/fm/conectar.php on line 14
+[25-Jun-2018 18:47:07 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/xianzhuc/public_html/fm/conectar.php on line 14
+[25-Jun-2018 18:47:07 UTC] PHP Notice:  Undefined index: busqcaproddesc in /home/xianzhuc/public_html/fm/tp/index.php on line 7
+[25-Jun-2018 18:47:07 UTC] PHP Notice:  Undefined index: tipobusqueda in /home/xianzhuc/public_html/fm/tp/index.php on line 8
+[25-Jun-2018 18:47:07 UTC] PHP Notice:  Undefined index: parametro in /home/xianzhuc/public_html/fm/tp/index.php on line 9
+[25-Jun-2018 18:47:07 UTC] PHP Notice:  Undefined index: codpedidotmp in /home/xianzhuc/public_html/fm/tp/index.php on line 10
+[25-Jun-2018 18:47:07 UTC] PHP Notice:  Undefined index: user_id in /home/xianzhuc/public_html/fm/tp/index.php on line 11
+[25-Jun-2018 18:47:07 UTC] PHP Notice:  Undefined index: local in /home/xianzhuc/public_html/fm/tp/index.php on line 12
+[25-Jun-2018 18:47:07 UTC] PHP Notice:  Undefined index: parametro in /home/xianzhuc/public_html/fm/tp/index.php on line 17
+[25-Jun-2018 18:47:07 UTC] PHP Notice:  Undefined index: codpedidotmp in /home/xianzhuc/public_html/fm/tp/index.php on line 21
+[25-Jun-2018 18:47:07 UTC] PHP Notice:  Undefined index: user_id in /home/xianzhuc/public_html/fm/tp/index.php on line 25
+[25-Jun-2018 18:47:07 UTC] PHP Notice:  Undefined index: local in /home/xianzhuc/public_html/fm/tp/index.php on line 28
+[25-Jun-2018 18:47:15 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/xianzhuc/public_html/fm/conectar.php on line 14
+[25-Jun-2018 18:47:15 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/xianzhuc/public_html/fm/conectar.php on line 14
+[25-Jun-2018 18:47:15 UTC] PHP Notice:  Undefined index: usuariotp in /home/xianzhuc/public_html/fm/tp/login.php on line 6
+[25-Jun-2018 18:47:15 UTC] PHP Notice:  Undefined index: clave in /home/xianzhuc/public_html/fm/tp/login.php on line 7
+[25-Jun-2018 18:47:15 UTC] PHP Notice:  Undefined index: parametro in /home/xianzhuc/public_html/fm/tp/login.php on line 8
+[25-Jun-2018 18:47:44 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/xianzhuc/public_html/fm/conectar.php on line 14
+[25-Jun-2018 18:47:44 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/xianzhuc/public_html/fm/conectar.php on line 14
+[25-Jun-2018 18:47:44 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/xianzhuc/public_html/fm/conectar.php on line 14
+[25-Jun-2018 18:47:44 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/xianzhuc/public_html/fm/conectar.php on line 14
+[25-Jun-2018 18:47:44 UTC] PHP Notice:  Undefined index: busqcaproddesc in /home/xianzhuc/public_html/fm/tp/index.php on line 7
+[25-Jun-2018 18:47:44 UTC] PHP Notice:  Undefined index: tipobusqueda in /home/xianzhuc/public_html/fm/tp/index.php on line 8
+[25-Jun-2018 18:47:44 UTC] PHP Notice:  Undefined index: parametro in /home/xianzhuc/public_html/fm/tp/index.php on line 9
+[25-Jun-2018 18:47:44 UTC] PHP Notice:  Undefined index: codpedidotmp in /home/xianzhuc/public_html/fm/tp/index.php on line 10
+[25-Jun-2018 18:47:44 UTC] PHP Notice:  Undefined index: user_id in /home/xianzhuc/public_html/fm/tp/index.php on line 11
+[25-Jun-2018 18:47:44 UTC] PHP Notice:  Undefined index: local in /home/xianzhuc/public_html/fm/tp/index.php on line 12
+[25-Jun-2018 18:47:44 UTC] PHP Notice:  Undefined index: parametro in /home/xianzhuc/public_html/fm/tp/index.php on line 17
+[25-Jun-2018 18:47:44 UTC] PHP Notice:  Undefined index: codpedidotmp in /home/xianzhuc/public_html/fm/tp/index.php on line 21
+[25-Jun-2018 18:47:44 UTC] PHP Notice:  Undefined index: local in /home/xianzhuc/public_html/fm/tp/index.php on line 28
+[25-Jun-2018 18:47:44 UTC] PHP Warning:  date(): It is not safe to rely on the system's timezone settings. You are *required* to use the date.timezone setting or the date_default_timezone_set() function. In case you used any of those methods and you are still getting this warning, you most likely misspelled the timezone identifier. We selected the timezone 'UTC' for now, but please set date.timezone to select your timezone. in /home/xianzhuc/public_html/fm/tp/index.php on line 50
+[25-Jun-2018 18:47:44 UTC] PHP Notice:  Undefined index: codpedidotmp in /home/xianzhuc/public_html/fm/tp/index.php on line 56
+[25-Jun-2018 18:47:44 UTC] PHP Deprecated:  Function ereg() is deprecated in /home/xianzhuc/public_html/fm/funciones/PHPPaging.lib.php on line 552
+[25-Jun-2018 18:48:21 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/xianzhuc/public_html/fm/conectar.php on line 14
+[25-Jun-2018 18:48:21 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/xianzhuc/public_html/fm/conectar.php on line 14
+[25-Jun-2018 18:48:21 UTC] PHP Deprecated:  Function ereg() is deprecated in /home/xianzhuc/public_html/fm/funciones/PHPPaging.lib.php on line 552
+[25-Jun-2018 18:48:25 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/xianzhuc/public_html/fm/conectar.php on line 14
+[25-Jun-2018 18:48:25 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/xianzhuc/public_html/fm/conectar.php on line 14
+[25-Jun-2018 18:48:25 UTC] PHP Notice:  Undefined index: ncodigo in /home/xianzhuc/public_html/fm/tp/cantidad.php on line 7
+[25-Jun-2018 18:48:33 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/xianzhuc/public_html/fm/conectar.php on line 14
+[25-Jun-2018 18:48:33 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/xianzhuc/public_html/fm/conectar.php on line 14
+[25-Jun-2018 18:48:33 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/xianzhuc/public_html/fm/conectar.php on line 14
+[25-Jun-2018 18:48:33 UTC] PHP Notice:  Undefined index: busqcaproddesc in /home/xianzhuc/public_html/fm/tp/index.php on line 7
+[25-Jun-2018 18:48:33 UTC] PHP Notice:  Undefined index: tipobusqueda in /home/xianzhuc/public_html/fm/tp/index.php on line 8
+[25-Jun-2018 18:48:33 UTC] PHP Notice:  Undefined index: parametro in /home/xianzhuc/public_html/fm/tp/index.php on line 9
+[25-Jun-2018 18:48:33 UTC] PHP Notice:  Undefined index: codpedidotmp in /home/xianzhuc/public_html/fm/tp/index.php on line 10
+[25-Jun-2018 18:48:33 UTC] PHP Notice:  Undefined index: user_id in /home/xianzhuc/public_html/fm/tp/index.php on line 11
+[25-Jun-2018 18:48:33 UTC] PHP Notice:  Undefined index: local in /home/xianzhuc/public_html/fm/tp/index.php on line 12
+[25-Jun-2018 18:48:33 UTC] PHP Deprecated:  Function ereg() is deprecated in /home/xianzhuc/public_html/fm/funciones/PHPPaging.lib.php on line 552
+[25-Jun-2018 18:48:36 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/xianzhuc/public_html/fm/conectar.php on line 14
+[25-Jun-2018 18:48:36 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/xianzhuc/public_html/fm/conectar.php on line 14
+[25-Jun-2018 18:48:36 UTC] PHP Deprecated:  Function ereg() is deprecated in /home/xianzhuc/public_html/fm/funciones/PHPPaging.lib.php on line 552
+[25-Jun-2018 18:48:36 UTC] PHP Notice:  Undefined variable: totalp in /home/xianzhuc/public_html/fm/tp/verpedido.php on line 139
+[25-Jun-2018 18:49:01 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/xianzhuc/public_html/fm/conectar.php on line 14
+[25-Jun-2018 18:49:01 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/xianzhuc/public_html/fm/conectar.php on line 14
+[25-Jun-2018 18:49:01 UTC] PHP Notice:  Undefined index: busqcaproddesc in /home/xianzhuc/public_html/fm/tp/index.php on line 7
+[25-Jun-2018 18:49:01 UTC] PHP Notice:  Undefined index: tipobusqueda in /home/xianzhuc/public_html/fm/tp/index.php on line 8
+[25-Jun-2018 18:49:01 UTC] PHP Notice:  Undefined index: parametro in /home/xianzhuc/public_html/fm/tp/index.php on line 9
+[25-Jun-2018 18:49:01 UTC] PHP Notice:  Undefined index: codpedidotmp in /home/xianzhuc/public_html/fm/tp/index.php on line 10
+[25-Jun-2018 18:49:01 UTC] PHP Notice:  Undefined index: user_id in /home/xianzhuc/public_html/fm/tp/index.php on line 11
+[25-Jun-2018 18:49:01 UTC] PHP Notice:  Undefined index: local in /home/xianzhuc/public_html/fm/tp/index.php on line 12
+[25-Jun-2018 18:49:01 UTC] PHP Deprecated:  Function ereg() is deprecated in /home/xianzhuc/public_html/fm/funciones/PHPPaging.lib.php on line 552

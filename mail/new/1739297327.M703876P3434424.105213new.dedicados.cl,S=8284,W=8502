@@ -1,0 +1,218 @@
+Return-Path: <contacto@kiltrodigital.org>
+Delivered-To: facture1@105213new.dedicados.cl
+Received: from 105213new.dedicados.cl
+	by 105213new.dedicados.cl with LMTP
+	id gIQiKS+Sq2e4ZzQAv4WRjA
+	(envelope-from <contacto@kiltrodigital.org>)
+	for <facture1@105213new.dedicados.cl>; Tue, 11 Feb 2025 15:08:47 -0300
+Return-path: <contacto@kiltrodigital.org>
+Envelope-to: contacto@facturemas.cl
+Delivery-date: Tue, 11 Feb 2025 15:08:47 -0300
+Received: from mail.kiltrodigital.org ([200.27.66.206]:48420)
+	by 105213new.dedicados.cl with esmtps  (TLS1.2) tls TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384
+	(Exim 4.98)
+	(envelope-from <contacto@kiltrodigital.org>)
+	id 1thugb-0000000EPHv-2UcJ
+	for contacto@facturemas.cl;
+	Tue, 11 Feb 2025 15:08:47 -0300
+DKIM-Signature: v=1; a=rsa-sha256; q=dns/txt; c=relaxed/relaxed;
+	d=kiltrodigital.org; s=x; h=Content-Type:MIME-Version:Message-ID:Subject:From
+	:To:Date:Sender:Reply-To:Cc:Content-Transfer-Encoding:Content-ID:
+	Content-Description:Resent-Date:Resent-From:Resent-Sender:Resent-To:Resent-Cc
+	:Resent-Message-ID:In-Reply-To:References:List-Id:List-Help:List-Unsubscribe:
+	List-Subscribe:List-Post:List-Owner:List-Archive;
+	bh=2BTSQYCzXIA12wGIWzG5JoJWRbtzDKdMYktR9d0b32U=; b=qnmtpBBhjZ16H7kNYMuasQHBbP
+	dLLPy6ShvooKjr04goTHKfprCzJE53ZcMZd4cU8Oe9q2BqXJghLHZ0pArr9aaSILvuv1IeXB0/XBy
+	kz735c5OgtZGHicK3+EpX4cvlYcenpLxMEeGTPNwUdfA4wEELo6yaWj/c+YQRs5j8wPPnfZC9F7va
+	EaMEEd6GDD39VbH9MRf3ZcVkVdHfPljDWguSTbIFSxu5BaI8AStdF3joULyyIHSeDOa7/zzKJDcaL
+	tazOpXBvjEDnI3xcy+UxrVIW1O6Q/XVKNqvjpkP9wdBrVGleFt5Ff50ecaxo2kXEQQHmprrnA46lw
+	/JCWJ+YA==;
+Received: from mail.kiltrodigital.org ([200.27.66.206])
+	by mail.kiltrodigital.org with esmtpa (Exim 4.98)
+	(envelope-from <contacto@kiltrodigital.org>)
+	id 1thufv-0000000055O-1tej
+	for contacto@facturemas.cl;
+	Tue, 11 Feb 2025 19:07:59 +0100
+Date: Tue, 11 Feb 2025 15:07:54 -0300
+To: contacto@facturemas.cl
+From: "Kiltrodigital.org" <contacto@kiltrodigital.org>
+Subject: =?iso-8859-1?Q?Propuesta_Dise=F1o_web_para_facturemas.cl?=
+Message-ID: <dacdb7888cea62f41b17900c2cb96c39@mail.kiltrodigital.org>
+X-Priority: 3
+X-Mailer: PHPMailer 5.0.2 (phpmailer.codeworxtech.com)
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+	boundary="b1_dacdb7888cea62f41b17900c2cb96c39"
+X-Antivirus-Scanner: Clean mail though you should still use an Antivirus
+X-Authenticated-Id: contacto@kiltrodigital.org
+X-MagicSpam-TUUID: 558862cd-e740-477c-a444-9f6f9120ca87
+X-MagicSpam-SUUID: 43fa33f5-71ea-4109-b191-71a778d23c68
+X-Spam-Status: No, score=-0.2
+X-Spam-Score: -1
+X-Spam-Bar: /
+X-Ham-Report: Spam detection software, running on the system "105213new.dedicados.cl",
+ has NOT identified this incoming email as spam.  The original
+ message has been attached to this so you can view it or label
+ similar future email.  If you have any questions, see
+ root\@localhost for details.
+ Content preview:  #am-pm# #nombre# Soy Marcela IbaÃ±ez, coordinadora de proyectos
+    en la agencia de desarrollo web, Kiltrodigital.cl. Somos una empresa creativa
+    que posee amplia experiencia en desarrollo de sitios web, queremos ofrecer
+    nuestros servicios a precios competitivos. 
+ Content analysis details:   (-0.2 points, 5.0 required)
+  pts rule name              description
+ ---- ---------------------- --------------------------------------------------
+  0.0 RCVD_IN_VALIDITY_RPBL_BLOCKED RBL: ADMINISTRATOR NOTICE: The query to
+                              Validity was blocked.  See
+                             https://knowledge.validity.com/hc/en-us/articles/20961730681243
+                              for more information.
+                             [200.27.66.206 listed in bl.score.senderscore.com]
+  0.0 URIBL_BLOCKED          ADMINISTRATOR NOTICE: The query to URIBL was blocked.
+                             See
+                             http://wiki.apache.org/spamassassin/DnsBlocklists#dnsbl-block
+                              for more information.
+                             [URI: kiltrodigital.com]
+                             [URI: kiltrodigital.org]
+                             [URI: kiltrodigital.cl]
+                             [URI: facturemas.cl]
+  0.0 RCVD_IN_VALIDITY_SAFE_BLOCKED RBL: ADMINISTRATOR NOTICE: The query to
+                              Validity was blocked.  See
+                             https://knowledge.validity.com/hc/en-us/articles/20961730681243
+                              for more information.
+                             [200.27.66.206 listed in sa-accredit.habeas.com]
+  0.0 RCVD_IN_VALIDITY_CERTIFIED_BLOCKED RBL: ADMINISTRATOR NOTICE: The
+                             query to Validity was blocked.  See
+                             https://knowledge.validity.com/hc/en-us/articles/20961730681243
+                              for more information.
+                          [200.27.66.206 listed in sa-trusted.bondedsender.org]
+ -0.0 SPF_PASS               SPF: sender matches SPF record
+ -0.1 DKIM_VALID_AU          Message has a valid DKIM or DK signature from author's
+                             domain
+  0.1 DKIM_SIGNED            Message has a DKIM or DK signature, not necessarily valid
+ -0.1 DKIM_VALID             Message has at least one valid DKIM or DK signature
+ -0.1 DKIM_VALID_EF          Message has a valid DKIM or DK signature from
+                             envelope-from domain
+  0.0 HTML_MESSAGE           BODY: HTML included in message
+X-Spam-Flag: NO
+
+
+--b1_dacdb7888cea62f41b17900c2cb96c39
+Content-Type: text/plain; charset = "iso-8859-1"
+Content-Transfer-Encoding: 8bit
+
+#am-pm# #nombre#
+
+	
+
+	Soy Marcela Ibañez, coordinadora de proyectos en la agencia de desarrollo web, Kiltrodigital.cl.
+
+	
+
+	Somos una empresa creativa que posee amplia experiencia en desarrollo de sitios web, queremos ofrecer nuestros servicios a precios competitivos.
+
+	Estamos constituídos desde el año 2007, con oficina en el centro de Santiago.
+
+	
+
+	Que podemos hacer por usted y su dominio #dominio#
+
+	
+
+	- Diseño y desarrollo de sitios web, 100% responsivos. (Adaptable a dispositivos móviles)
+
+	- Carritos de compra, implementación de Webpay plus y paypal.
+
+	- Indexación de páginas en google.
+
+	- Optimización en la búsqueda, en google de su página web.
+
+	- Diseño gráfico.
+
+	- Desarrollos a medida.
+
+	
+
+	Todos nuestros planes y servicios incluyen de forma gratuita:
+
+	
+
+	- Certificados digital SSL. (Opcional, para sitios alojados en nuestro Datacenter)
+
+	
+
+	Adicionales:
+
+	
+
+	- Hosting desde 5 GB de espacio con correo corporativo ilimitado.
+
+	
+
+	Solicite una cotización en https://cotiza.kiltrodigital.com
+
+	
+
+	O llámenos, para conversar con uno de nuestros diseñadores sobre su proyecto.
+
+	Ingrese a nuestra página www.kiltrodigital.cl o comuníquese al 225830118.
+
+	
+
+	Cordialmente
+
+	
+
+	Marcela Ibañez
+
+	Kiltro Digital
+
+	Santiago Centro
+
+	Fono: 225830118
+
+
+--b1_dacdb7888cea62f41b17900c2cb96c39
+Content-Type: text/html; charset = "iso-8859-1"
+Content-Transfer-Encoding: 8bit
+
+Buenas Tardes 
+<br>
+<br>Soy Marcela Ibañez, coordinadora de proyectos en la agencia de desarrollo web, Kiltrodigital.cl.
+<br>
+<br>Somos una empresa creativa que posee amplia experiencia en desarrollo de sitios web, queremos ofrecer nuestros servicios a precios competitivos.
+<br>Estamos constituídos desde el año 2007, con oficina en el centro de Santiago.
+<br>
+<br>Que podemos hacer por usted y su dominio facturemas.cl
+<br>
+<br>- Diseño y desarrollo de sitios web, 100% responsivos. (Adaptable a dispositivos móviles)
+<br>- Carritos de compra, implementación de Webpay plus y paypal.
+<br>- Indexación de páginas en google.
+<br>- Optimización en la búsqueda, en google de su página web.
+<br>- Diseño gráfico.
+<br>- Desarrollos a medida.
+<br>
+<br>Todos nuestros planes y servicios incluyen de forma gratuita:
+<br>
+<br>- Certificados digital SSL. (Opcional, para sitios alojados en nuestro Datacenter)
+<br>
+<br>Adicionales:
+<br>
+<br>- Hosting desde 5 GB de espacio con correo corporativo ilimitado.
+<br>
+<br>Solicite una cotización en https://cotiza.kiltrodigital.com
+<br>
+<br>O llámenos, para conversar con uno de nuestros diseñadores sobre su proyecto.
+<br>Ingrese a nuestra página www.kiltrodigital.cl o comuníquese al 225830118.
+<br>
+<br>Cordialmente
+<br>
+<br>Marcela Ibañez
+<br>Kiltro Digital
+<br>Santiago Centro
+<br>Fono: 225830118
+
+
+
+--b1_dacdb7888cea62f41b17900c2cb96c39--
+
+

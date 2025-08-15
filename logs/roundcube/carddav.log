@@ -1,0 +1,6 @@
+[15-Feb-2025 13:56:54 -0300]: <d4db5056> [5 ERR] Database::get (SELECT * FROM carddav_addressbooks WHERE (("user_id" = '1'))) ERROR: [1] no such table: carddav_addressbooks 
+[15-Feb-2025 13:56:54 -0300]: <d4db5056> [5 ERR] Error reading carddav addressbooks: [1] no such table: carddav_addressbooks 
+[15-Feb-2025 13:56:54 -0300]: <d4db5056> [5 ERR] Database::get (SELECT "filename" FROM carddav_migrations) ERROR: [1] no such table: carddav_migrations 
+[27-Feb-2025 11:54:03 -0300]: <9e33ff00> [5 ERR] Database::get (SELECT * FROM carddav_addressbooks WHERE (("user_id" = '1'))) ERROR: [1] no such table: carddav_addressbooks 
+[27-Feb-2025 11:54:03 -0300]: <9e33ff00> [5 ERR] Error reading carddav addressbooks: [1] no such table: carddav_addressbooks 
+[27-Feb-2025 11:54:03 -0300]: <9e33ff00> [5 ERR] Database::get (SELECT "filename" FROM carddav_migrations) ERROR: [1] no such table: carddav_migrations 

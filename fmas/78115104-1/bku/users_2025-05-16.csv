@@ -1,0 +1,44 @@
+id,rut_emisor,loc_emp,perfil,username,password,estado,nombre,correo,celphone,ambiente,alias
+1,77776347-4,1,1,88510593,$2y$10$L2f4y9ZKHVJxG.haMU5hdu.aD6oOQC6hx7kRUlDLNUD9uO1pFmHBa,0,"Rafael Reyes",Rafa9415@hotmail.com,962775841,1,
+2,77776347-4,1,2,219360819,$2y$10$IbIQvlx7YUOHjHostxeRCuCHUXn5nQIiAdRnUJkpZeSsL7sPmFhmW,0,"Florencia Reyes Carcamo",FR@gmail.com,"+56 9 9718 8309",1,
+3,77776347-4,1,2,212217786,$2y$10$xMGq71h30M8ESlB2/sBDj.8OLv2s0V/XmNI130TPbwqTsP2BbVp9y,0,"Valentina Reyes",VRC@gmail.com,"+56 9 5525 7253",1,
+12,76968661-4,1,7,244894224,$2y$10$hLT2n39Zg3sKuE0T../j6OYpJHsfHjFFtzl0QoSP1iFH3x72Kba5y,1,"ZHIRONG YANG (MING)",akildatemucosii@gmail.com,+56965818669,0,"ZHIRONG YANG (MING)"
+7,76411911-8,1,1,91239108,$2y$10$wfM0Qe/8DJ/IuSBz53bvcO4gcmjwExVXRY.VnB5Qf6RP3zoHM2g5i,1,"Oscar Pizarro Cruz",oscarpizarrocruz@gmail.com,+56993590764,1,"Oscar Pizarro Cruz"
+10,77202797-4,1,7,106844216,$2y$10$sM6jRJrFZDcY43iF0J6ogu8cyZPXZemosuQhMvBRtHg9KAZiLfOhO,1,"JAVIER MANCILLA BARRIA",javier.mancilla.b@gmail.com,+56978602814,1,
+11,77948610-9,1,7,108181710,$2y$10$QvpqMwpSpBBouiPuB91iMeIAZjh8a297DClT6EZJfydLP3sjUIJ8W,1,"Xiu Ming Ma",siihastor@gmail.com,+56956950990,1,"Xiu Ming Ma"
+13,77614859-8,1,7,75337957,$2y$10$KKQv5h1C9Hi0C0N68Y917.7JwfKb04jTKHf8c9ssSumUdcReSlT4G,1,"Fernando Montes",ferreteriamontes4@gmail.com,+56954103191,1,"Fernando Montes"
+16,76009522-2,1,7,147545355,$2y$10$NUOZqGoC85YAoJqU2MtqienvOAa6CmJCnLdfA0MKPf5fsBXYeoWce,1,"YIN SHISONG",ferreteria.victoria@gmail.com,+56982431117,0,VENDEDOR
+15,76411911-8,1,7,146339115,$2y$10$4rfxmDP2mitysMVnIfXVQOtktnriomCuTLA//KWVFW1BBvPHQ4Lk2,1,"Qiudy Lay",sii.qiudilai@gmail.com,+56991208370,1,"Qiudy Lay"
+17,77183633-K,1,7,225941815,$2y$10$zerJlUjM0rV5cOOtWJSImeSt8Xgxe2K5k0Oh3XscRYucnR.I6zLye,0,Julio,ferreteria.saavedra.chile@gmail.com,+56950762278,1,
+18,77776347-4,1,2,21962820K,$2y$10$C7a1arqrvoqTl01vqhdxzeGYHbHAE1n2kUJUf6Y49Gh11iVpno9b6,1,Usuario,haobao.chile@gmail.com,+56954884448,1,
+19,77558105-0,1,7,262617351,$2y$10$secg5pTZ4U2xdQGqbpOvLO1tf8IrQrrP2Zm2Ez1ye.9puWDzuZcOi,1,"Wenshuang Zheng ",wen@unionspa.cl,+56951278582,0,Wen
+20,77196709-4,1,7,135367400,$2y$10$HxlfT0885WB3JXK60CYvC.BRbm9K/DIEWRp66Hf6PidBnxVKpO0p.,1,"Luis Zepeda",transporteszepedachile@gmail.com,+56999382590,1,"Luis Zepeda"
+22,77948610-9,2,7,270,$2y$10$L37fvYQjrkEjfK.xDa9hyO.Z1wMphUq1y5jFqXf/2nHgjxvwShG2e,0,oscar,siihastor@gmail.com,+56956950990,1,oscar
+23,77948610-9,2,7,371,$2y$10$NMrJecokNxt4kSB3I36Ufu8A0tjClh8ljmq9viS8y4amZxykYNnYO,1,"Oscar Pizarro Cruz",siihastor@gmail.com,+56993590764,1,"Oscar Pizarro Cruz"
+24,77196709-4,2,7,558,$2y$10$SZrbou672jYS05Rc5gGtBONOVju6w4Ns27lpbwTVqRfAKl1yVxLLK,1,AYUDANTE,z@z.cl,+56993590764,1,AYUDANTE
+25,78115104-1,1,7,268224750,$2y$10$A/IV2EbzKl7uz9lk.xR/jeSqjen9gCGq/mvuYTJV/8vv/8vJgM31G,1,"Huanchou Liang",jose@gmail.com,+56975977940,0,"Huanchou Liang"
+26,78115104-1,1,1,268224769,$2y$10$0GHlXHU9nMX3gAWrFaHNpeoLW1ESFBaJwaBxqW1/v1BZT4OrIZHoa,1,"Cindy Liang Liang",cindy@puntopremium.cl,+56978319983,0,CINDY
+27,77558105-0,1,7,999999999,$2y$10$g5jp5//c2p.7fhS60TlbwuSj6LTB5uVZqOazRYJnqxfccyg3ym/DC,1,"Gabriel Morillo",a@a.cl,+56951278582,0,"Gabriel Morillo"
+28,77627448-8,1,7,274112328,$2y$10$m9XAnnwIS.mZq97HSpzTLuyb9SwKhVHj4rznz0ksce7cAbWo2pXgy,1,"YUANXIONG YANG",yeungjeri@gmail.com,+56948614641,0,"YUANXIONG YANG"
+29,76937500-7,1,7,146339107,$2y$10$K8jjONgMVarh16G9vAOsSesjasqEJfceCeD7R2dId6FGwGRssWjYm,1,"Qiuhao Lai",qiuhao_lai@hotmail.com,+56948614641,0,"Qiuhao Lai"
+30,10548082-2,1,7,105480822,$2y$10$S23Mu/rzUe.zVIxlUHyW8O2SyiKcqm4XVsfKx7jIeMCP6Jycv11IO,1,"JUANA DEL CARMEN OJEDA MANQUILEPE",glaconta@hotmail.com,+56999999999,0,"Juana del Carmen"
+86,78115104-1,1,4,ven2,$2y$10$C7a1arqrvoqTl01vqhdxzeGYHbHAE1n2kUJUf6Y49Gh11iVpno9b6,1,Vendedor2,vendedor2@vendedor2.cl,+56999999999,0,Vendedor2
+88,78115104-1,1,4,ven4,$2y$10$C7a1arqrvoqTl01vqhdxzeGYHbHAE1n2kUJUf6Y49Gh11iVpno9b6,1,Vendedor4,vendedor4@vendedor4.cl,+56999999999,0,Vendedor4
+89,78115104-1,1,4,ven5,$2y$10$C7a1arqrvoqTl01vqhdxzeGYHbHAE1n2kUJUf6Y49Gh11iVpno9b6,1,Vendedor5,vendedor5@vendedor5.cl,+56999999999,0,Vendedor5
+90,78115104-1,1,4,ven6,$2y$10$C7a1arqrvoqTl01vqhdxzeGYHbHAE1n2kUJUf6Y49Gh11iVpno9b6,1,Vendedor6,vendedor5@vendedor6.cl,+56999999999,0,Vendedor6
+91,78115104-1,1,4,ven7,$2y$10$C7a1arqrvoqTl01vqhdxzeGYHbHAE1n2kUJUf6Y49Gh11iVpno9b6,1,Vendedor7,vendedor5@vendedor7.cl,+56999999999,0,Vendedor7
+92,78115104-1,1,4,ven8,$2y$10$C7a1arqrvoqTl01vqhdxzeGYHbHAE1n2kUJUf6Y49Gh11iVpno9b6,1,Vendedor8,vendedor5@vendedor8.cl,+56999999999,0,Vendedor8
+93,78115104-1,1,4,ven9,$2y$10$C7a1arqrvoqTl01vqhdxzeGYHbHAE1n2kUJUf6Y49Gh11iVpno9b6,1,Vendedor9,vendedor5@vendedor9.cl,+56999999999,0,Vendedor9
+94,78115104-1,1,4,ven10,$2y$10$C7a1arqrvoqTl01vqhdxzeGYHbHAE1n2kUJUf6Y49Gh11iVpno9b6,1,Vendedor10,vendedor5@vendedor10.cl,+56999999999,0,Vendedor10
+95,78115104-1,1,3,caj1,$2y$10$C7a1arqrvoqTl01vqhdxzeGYHbHAE1n2kUJUf6Y49Gh11iVpno9b6,1,Cajera1,Cajera1@Cajera1.cl,+56999999999,0,Cajera1
+96,78115104-1,1,3,caj2,$2y$10$C7a1arqrvoqTl01vqhdxzeGYHbHAE1n2kUJUf6Y49Gh11iVpno9b6,1,Cajera2,Cajera2@Cajera2.cl,+56999999999,0,Cajera2
+97,78115104-1,1,3,caj3,$2y$10$C7a1arqrvoqTl01vqhdxzeGYHbHAE1n2kUJUf6Y49Gh11iVpno9b6,1,Cajera3,Cajera3@Cajera3.cl,+56999999999,0,Cajera3
+98,76411911-8,2,1,quiudy,$2y$10$DAhpMueImDNM5tQS5aNzBu8tIoz6vwUbreqw9yeMZ9Zr5QrjPkZam,1,Qiudy,oscarpizarrocruz@gmail.com,+56993590764,,Qiudy
+99,78115104-1,2,7,adm1,$2y$10$rT6lp2ZA7rH3rm/aSb5dkum0wDa9ZvxGY2LY79JgSaB5a/b2iOYmu,1,Administrador,sii@facturemas.cl,+56993590764,1,Administrador
+87,78115104-1,1,4,ven3,$2y$10$C7a1arqrvoqTl01vqhdxzeGYHbHAE1n2kUJUf6Y49Gh11iVpno9b6,1,Vendedor3,vendedor3@vendedor3.cl,+56999999999,0,Vendedor3
+85,78115104-1,1,4,ven1,$2y$10$C7a1arqrvoqTl01vqhdxzeGYHbHAE1n2kUJUf6Y49Gh11iVpno9b6,1,Vendedor1,vendedor1@vendedor1.cl,+56999999999,0,Vendedor1
+100,78115104-1,2,4,ven11,$2y$10$VLNgB1sThMN.GGpdaBMA3e99hF3T5ywVs.bnl42AyMs5eNADZ/WH.,1,Vendedor11,jose@gmail.com,+56999999999,,Vendedor11
+101,78115104-1,2,4,ven22,$2y$10$xHR8.7B5pGnN8XqzD2wPw.vXfgPq9e2ZSqTOW71/Bt1scFxpYp6t.,1,Vendedor22,jose@gmail.com,+56999999999,,Vendedor22
+102,78115104-1,2,4,ven33,$2y$10$k3cPvV5jTsBwebTwwWku6.MUuK/a/fwfCTmT0XVxvIbbU2lgLjV.i,1,Vendedor33,jose@gmail.com,+56999999999,,Vendedor33
+103,78115104-1,2,3,caj11,$2y$10$izacs3SEHj1KFEn01yTJfekTy2aXBrj0qoLEchiMl/5AJXaTZpcJS,1,Cajera11,jose@gmail.com,+56999999999,,Cajera11
+104,78115104-1,2,3,caj22,$2y$10$7uCb06jSB0DMRsjtiVY8h.LO.jIkAE1o/36KC7SX06o3f91xM5Wty,1,Cajera22,jose@gmail.com,+56999999999,,Cajera22

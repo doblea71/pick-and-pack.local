@@ -1,0 +1,672 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<EnvioDTE xmlns="http://www.sii.cl/SiiDte" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sii.cl/SiiDte EnvioDTE_v10.xsd" version="1.0">
+<SetDTE ID="EnlaceFactura_SetDoc">
+	<Caratula version="1.0">
+		<RutEmisor>78115104-1</RutEmisor>
+		<RutEnvia>26822475-0</RutEnvia>
+		<RutReceptor>60803000-K</RutReceptor>
+		<FchResol>2014-08-22</FchResol>
+		<NroResol>80</NroResol>
+		<TmstFirmaEnv>2025-05-06T17:01:12</TmstFirmaEnv>
+		<SubTotDTE>
+			<TpoDTE>33</TpoDTE>
+			<NroDTE>1</NroDTE>
+		</SubTotDTE>
+	</Caratula>
+	<DTE version="1.0">
+<Documento ID="EnlaceFactura_T33F53">
+	<Encabezado>
+		<IdDoc>
+			<TipoDTE>33</TipoDTE>
+			<Folio>53</Folio>
+			<FchEmis>2025-05-06</FchEmis>
+			<FmaPago>1</FmaPago>
+			<FchCancel>2025-05-06</FchCancel>
+		<FchVenc>2025-05-06</FchVenc>
+		</IdDoc>
+		<Emisor>
+			<RUTEmisor>78115104-1</RUTEmisor>
+			<RznSoc>PUNTO PREMIUM LIMITADA</RznSoc>
+			<GiroEmis>VENTA ARTICULOS PERFUMERIA TOCADOR Y BELLEZA</GiroEmis>
+			<Acteco>477394</Acteco>
+			<CdgSIISucur>118</CdgSIISucur>
+			<DirOrigen>SALVADOR SANFUENTES 3023</DirOrigen>
+			<CmnaOrigen>SANTIAGO</CmnaOrigen>
+		<CiudadOrigen>SANTIAGO</CiudadOrigen>
+		</Emisor>
+		<Receptor>
+			<RUTRecep>22574529-3</RUTRecep>
+			<RznSocRecep>LUIS OSWALDO CEPEDA POTOSI</RznSocRecep>
+			<GiroRecep>VENTA AL POR MENOR DE APARATOS ELECTRIC</GiroRecep>
+			<DirRecep>CHILLAN</DirRecep>
+			<CmnaRecep>CHILLA</CmnaRecep>
+		<CiudadRecep>CHILLA</CiudadRecep>
+		</Receptor>
+		<RUTSolicita>26822475-0</RUTSolicita>
+			<Totales>
+			<MntNeto>451210</MntNeto>
+		<TasaIVA>19</TasaIVA>
+		<IVA>85730</IVA>
+		<MntTotal>536940</MntTotal>
+		</Totales>
+	</Encabezado>
+	<Detalle>
+	<NroLinDet>1</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>Z94-W</VlrCodigo>
+	</CdgItem>
+	<NmbItem>ESMALTE CLASICO PACK COLOR UNICO BLANCO</NmbItem>
+	<DscItem>ESMALTE CLASICO PACK COLOR UNICO BLANCO</DscItem>
+	<QtyItem>12.000</QtyItem>
+	<PrcItem>294.120</PrcItem>
+	<MontoItem>3529</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>2</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>Z94-B</VlrCodigo>
+	</CdgItem>
+	<NmbItem>ESMALTE CLASICO PACK COLOR UNICO NEGRO</NmbItem>
+	<DscItem>ESMALTE CLASICO PACK COLOR UNICO NEGRO</DscItem>
+	<QtyItem>12.000</QtyItem>
+	<PrcItem>294.120</PrcItem>
+	<MontoItem>3529</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>3</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>J18</VlrCodigo>
+	</CdgItem>
+	<NmbItem>POLVO COMPACTO 3EN1 CON RUBOR 30GRS</NmbItem>
+	<DscItem>POLVO COMPACTO 3EN1 CON RUBOR 30GRS</DscItem>
+	<QtyItem>12.000</QtyItem>
+	<PrcItem>924.370</PrcItem>
+	<MontoItem>11092</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>4</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>F158C</VlrCodigo>
+	</CdgItem>
+	<NmbItem>Lip gloss camaleon 10ml</NmbItem>
+	<DscItem>Lip gloss camaleon 10ml</DscItem>
+	<QtyItem>24.000</QtyItem>
+	<PrcItem>504.200</PrcItem>
+	<MontoItem>12101</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>5</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>J24</VlrCodigo>
+	</CdgItem>
+	<NmbItem>POLVO COMPACTO</NmbItem>
+	<DscItem>POLVO COMPACTO</DscItem>
+	<QtyItem>12.000</QtyItem>
+	<PrcItem>924.370</PrcItem>
+	<MontoItem>11092</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>6</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>S03S</VlrCodigo>
+	</CdgItem>
+	<NmbItem>Labial cambiante de color 3.8g</NmbItem>
+	<DscItem>Labial cambiante de color 3.8g</DscItem>
+	<QtyItem>24.000</QtyItem>
+	<PrcItem>462.180</PrcItem>
+	<MontoItem>11092</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>7</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>F158B</VlrCodigo>
+	</CdgItem>
+	<NmbItem>Lip gloss 5.5g</NmbItem>
+	<DscItem>Lip gloss 5.5g</DscItem>
+	<QtyItem>24.000</QtyItem>
+	<PrcItem>462.180</PrcItem>
+	<MontoItem>11092</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>8</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>C84</VlrCodigo>
+	</CdgItem>
+	<NmbItem>DELINEADOR MAGNETIVCO 3.0</NmbItem>
+	<DscItem>DELINEADOR MAGNETIVCO 3.0</DscItem>
+	<QtyItem>36.000</QtyItem>
+	<PrcItem>504.200</PrcItem>
+	<MontoItem>18151</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>9</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>F48</VlrCodigo>
+	</CdgItem>
+	<NmbItem>BRILLO LABIAL TINTA - CARAMELO</NmbItem>
+	<DscItem>BRILLO LABIAL TINTA - CARAMELO</DscItem>
+	<QtyItem>24.000</QtyItem>
+	<PrcItem>462.180</PrcItem>
+	<MontoItem>11092</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>10</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>S12</VlrCodigo>
+	</CdgItem>
+	<NmbItem>LABIAL BALSAMO INCOLORO X24PCS</NmbItem>
+	<DscItem>LABIAL BALSAMO INCOLORO X24PCS</DscItem>
+	<QtyItem>24.000</QtyItem>
+	<PrcItem>294.120</PrcItem>
+	<MontoItem>7059</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>11</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>F05</VlrCodigo>
+	</CdgItem>
+	<NmbItem>LABIAL BRILLO FRUTILLA 120PACK POR 12 UN</NmbItem>
+	<DscItem>LABIAL BRILLO FRUTILLA 120PACK POR 12 UN</DscItem>
+	<QtyItem>1.000</QtyItem>
+	<PrcItem>2521.010</PrcItem>
+	<MontoItem>2521</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>12</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>G14R</VlrCodigo>
+	</CdgItem>
+	<NmbItem>Lip gloss mate 8.5g</NmbItem>
+	<DscItem>Lip gloss mate 8.5g</DscItem>
+	<QtyItem>24.000</QtyItem>
+	<PrcItem>630.250</PrcItem>
+	<MontoItem>15126</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>13</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>B80</VlrCodigo>
+	</CdgItem>
+	<NmbItem>MASCARA DE PESTANA</NmbItem>
+	<DscItem>MASCARA DE PESTANA</DscItem>
+	<QtyItem>24.000</QtyItem>
+	<PrcItem>588.240</PrcItem>
+	<MontoItem>14118</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>14</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>F147</VlrCodigo>
+	</CdgItem>
+	<NmbItem>Brillo de labios impermeable 3ml</NmbItem>
+	<DscItem>Brillo de labios impermeable 3ml</DscItem>
+	<QtyItem>24.000</QtyItem>
+	<PrcItem>630.250</PrcItem>
+	<MontoItem>15126</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>15</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>F158</VlrCodigo>
+	</CdgItem>
+	<NmbItem>Tinta de labios pata de gato 4.5g</NmbItem>
+	<DscItem>Tinta de labios pata de gato 4.5g</DscItem>
+	<QtyItem>24.000</QtyItem>
+	<PrcItem>420.170</PrcItem>
+	<MontoItem>10084</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>16</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>G14x</VlrCodigo>
+	</CdgItem>
+	<NmbItem>Brillo labial mate 8g</NmbItem>
+	<DscItem>Brillo labial mate 8g</DscItem>
+	<QtyItem>24.000</QtyItem>
+	<PrcItem>504.200</PrcItem>
+	<MontoItem>12101</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>17</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>G14h</VlrCodigo>
+	</CdgItem>
+	<NmbItem>Brillo labial mate, 5g</NmbItem>
+	<DscItem>Brillo labial mate, 5g</DscItem>
+	<QtyItem>24.000</QtyItem>
+	<PrcItem>504.200</PrcItem>
+	<MontoItem>12101</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>18</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>G14C</VlrCodigo>
+	</CdgItem>
+	<NmbItem>Labial mate 3.5g</NmbItem>
+	<DscItem>Labial mate 3.5g</DscItem>
+	<QtyItem>24.000</QtyItem>
+	<PrcItem>462.180</PrcItem>
+	<MontoItem>11092</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>19</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>F145</VlrCodigo>
+	</CdgItem>
+	<NmbItem>Aceite labial con purpurina y cambio de</NmbItem>
+	<DscItem>Aceite labial con purpurina y cambio de</DscItem>
+	<QtyItem>24.000</QtyItem>
+	<PrcItem>420.170</PrcItem>
+	<MontoItem>10084</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>20</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>H40</VlrCodigo>
+	</CdgItem>
+	<NmbItem>BASE DE MAQUILLAJE</NmbItem>
+	<DscItem>BASE DE MAQUILLAJE</DscItem>
+	<QtyItem>12.000</QtyItem>
+	<PrcItem>840.340</PrcItem>
+	<MontoItem>10084</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>21</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>G13t</VlrCodigo>
+	</CdgItem>
+	<NmbItem>Brillo labial mate 5ml</NmbItem>
+	<DscItem>Brillo labial mate 5ml</DscItem>
+	<QtyItem>24.000</QtyItem>
+	<PrcItem>714.290</PrcItem>
+	<MontoItem>17143</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>22</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>S03D</VlrCodigo>
+	</CdgItem>
+	<NmbItem>LAPIZ LABIAL MATE</NmbItem>
+	<DscItem>LAPIZ LABIAL MATE</DscItem>
+	<QtyItem>24.000</QtyItem>
+	<PrcItem>462.180</PrcItem>
+	<MontoItem>11092</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>23</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>G14M</VlrCodigo>
+	</CdgItem>
+	<NmbItem>Labial mate 4g</NmbItem>
+	<DscItem>Labial mate 4g</DscItem>
+	<QtyItem>24.000</QtyItem>
+	<PrcItem>462.180</PrcItem>
+	<MontoItem>11092</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>24</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>J23</VlrCodigo>
+	</CdgItem>
+	<NmbItem>POLVO COMPACTO</NmbItem>
+	<DscItem>POLVO COMPACTO</DscItem>
+	<QtyItem>24.000</QtyItem>
+	<PrcItem>756.300</PrcItem>
+	<MontoItem>18151</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>25</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>C139</VlrCodigo>
+	</CdgItem>
+	<NmbItem>Delineador liquido 7g</NmbItem>
+	<DscItem>Delineador liquido 7g</DscItem>
+	<QtyItem>24.000</QtyItem>
+	<PrcItem>504.200</PrcItem>
+	<MontoItem>12101</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>26</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>J15-A</VlrCodigo>
+	</CdgItem>
+	<NmbItem>POLVO COMPACTOX12PCS</NmbItem>
+	<DscItem>POLVO COMPACTOX12PCS</DscItem>
+	<QtyItem>12.000</QtyItem>
+	<PrcItem>588.240</PrcItem>
+	<MontoItem>7059</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>27</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>H11</VlrCodigo>
+	</CdgItem>
+	<NmbItem>Corrector de doble cabezal</NmbItem>
+	<DscItem>Corrector de doble cabezal</DscItem>
+	<QtyItem>27.000</QtyItem>
+	<PrcItem>840.340</PrcItem>
+	<MontoItem>22689</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>28</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>K07N</VlrCodigo>
+	</CdgItem>
+	<NmbItem>SOMBRA OJOS VARIOS COLORES</NmbItem>
+	<DscItem>SOMBRA OJOS VARIOS COLORES</DscItem>
+	<QtyItem>12.000</QtyItem>
+	<PrcItem>840.340</PrcItem>
+	<MontoItem>10084</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>29</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>H110-G</VlrCodigo>
+	</CdgItem>
+	<NmbItem>Base liquida 36ml</NmbItem>
+	<DscItem>Base liquida 36ml</DscItem>
+	<QtyItem>24.000</QtyItem>
+	<PrcItem>504.200</PrcItem>
+	<MontoItem>12101</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>30</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>K10V</VlrCodigo>
+	</CdgItem>
+	<NmbItem>SOMBRA DE OJOS - 25 TONOS</NmbItem>
+	<DscItem>SOMBRA DE OJOS - 25 TONOS</DscItem>
+	<QtyItem>12.000</QtyItem>
+	<PrcItem>2100.840</PrcItem>
+	<MontoItem>25210</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>31</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>C119</VlrCodigo>
+	</CdgItem>
+	<NmbItem>SET SOMBRA Y DELINEADOR DE OJOS Y CEJAS</NmbItem>
+	<DscItem>SET SOMBRA Y DELINEADOR DE OJOS Y CEJAS</DscItem>
+	<QtyItem>12.000</QtyItem>
+	<PrcItem>1260.500</PrcItem>
+	<MontoItem>15126</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>32</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>L13</VlrCodigo>
+	</CdgItem>
+	<NmbItem>RUBOR EN POLVO</NmbItem>
+	<DscItem>RUBOR EN POLVO</DscItem>
+	<QtyItem>12.000</QtyItem>
+	<PrcItem>798.320</PrcItem>
+	<MontoItem>9580</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>33</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>J76</VlrCodigo>
+	</CdgItem>
+	<NmbItem>Barra iluminadora 8g</NmbItem>
+	<DscItem>Barra iluminadora 8g</DscItem>
+	<QtyItem>24.000</QtyItem>
+	<PrcItem>588.240</PrcItem>
+	<MontoItem>14118</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>34</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>J88</VlrCodigo>
+	</CdgItem>
+	<NmbItem>Polvo iluminador 6g</NmbItem>
+	<DscItem>Polvo iluminador 6g</DscItem>
+	<QtyItem>24.000</QtyItem>
+	<PrcItem>420.170</PrcItem>
+	<MontoItem>10084</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>35</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>Z222</VlrCodigo>
+	</CdgItem>
+	<NmbItem>ESMLATE DE UNAS NAIL POLISH 24UNI</NmbItem>
+	<DscItem>ESMLATE DE UNAS NAIL POLISH 24UNI</DscItem>
+	<QtyItem>24.000</QtyItem>
+	<PrcItem>252.100</PrcItem>
+	<MontoItem>6050</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>36</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>Z227</VlrCodigo>
+	</CdgItem>
+	<NmbItem>ESMALTE DE UNAS 15ML</NmbItem>
+	<DscItem>ESMALTE DE UNAS 15ML</DscItem>
+	<QtyItem>24.000</QtyItem>
+	<PrcItem>319.330</PrcItem>
+	<MontoItem>7664</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>37</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>Z226-T</VlrCodigo>
+	</CdgItem>
+	<NmbItem>ESMALTE 18ML</NmbItem>
+	<DscItem>ESMALTE 18ML</DscItem>
+	<QtyItem>12.000</QtyItem>
+	<PrcItem>319.330</PrcItem>
+	<MontoItem>3832</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>38</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>Z221</VlrCodigo>
+	</CdgItem>
+	<NmbItem>ESMALTE DE UNAS 16ML</NmbItem>
+	<DscItem>ESMALTE DE UNAS 16ML</DscItem>
+	<QtyItem>24.000</QtyItem>
+	<PrcItem>319.330</PrcItem>
+	<MontoItem>7664</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>39</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>Z01R</VlrCodigo>
+	</CdgItem>
+	<NmbItem>QUITA ESMALTE PETALOS 30PK X 24 UNID.</NmbItem>
+	<DscItem>QUITA ESMALTE PETALOS 30PK X 24 UNID.</DscItem>
+	<QtyItem>24.000</QtyItem>
+	<PrcItem>235.290</PrcItem>
+	<MontoItem>5647</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>40</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>Z01</VlrCodigo>
+	</CdgItem>
+	<NmbItem>QUITA ESMALTE EN PETALOS 30PK X 24 UNID.</NmbItem>
+	<DscItem>QUITA ESMALTE EN PETALOS 30PK X 24 UNID.</DscItem>
+	<QtyItem>24.000</QtyItem>
+	<PrcItem>159.660</PrcItem>
+	<MontoItem>3832</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>41</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>AN-G24</VlrCodigo>
+	</CdgItem>
+	<NmbItem>Rizador de pestanas</NmbItem>
+	<DscItem>Rizador de pestanas</DscItem>
+	<QtyItem>6.000</QtyItem>
+	<PrcItem>302.520</PrcItem>
+	<MontoItem>1815</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>42</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>LDZ-03</VlrCodigo>
+	</CdgItem>
+	<NmbItem>PINZA PARA CEJAS</NmbItem>
+	<DscItem>PINZA PARA CEJAS</DscItem>
+	<QtyItem>12.000</QtyItem>
+	<PrcItem>252.100</PrcItem>
+	<MontoItem>3025</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>43</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>ZHU10</VlrCodigo>
+	</CdgItem>
+	<NmbItem>Rizador de pestanas con peine de cuadros</NmbItem>
+	<DscItem>Rizador de pestanas con peine de cuadros</DscItem>
+	<QtyItem>6.000</QtyItem>
+	<PrcItem>630.250</PrcItem>
+	<MontoItem>3782</MontoItem>
+	</Detalle>
+	<TED version="1.0"><DD><RE>78115104-1</RE><TD>33</TD><F>53</F><FE>2025-05-06</FE><RR>22574529-3</RR><RSR>LUIS OSWALDO CEPEDA POTOSI</RSR><MNT>536940</MNT><IT1>ESMALTE CLASICO PACK COLOR UNICO BLANCO</IT1><CAF version="1.0"><DA><RE>78115104-1</RE><RS>PUNTO PREMIUM LIMITADA</RS><TD>33</TD><RNG><D>51</D><H>75</H></RNG><FA>2025-05-05</FA><RSAPK><M>rAXhRP048WXUMpBoWGcxCsxGwTi9symDy1BTyJgiwwTwS478I4q6vaCVQEUq1UQaZQDzNoGlA43ExvLPfjOkAw==</M><E>Aw==</E></RSAPK><IDK>300</IDK></DA><FRMA algoritmo="SHA1withRSA">FQ3KpQsbupBv1VrHhryn26kY8iC3AOHrUxssVg5W1bBLQFLTep0wqFVhxKxv/F0s9dJLKY29P3pclVRBwPp8ag==</FRMA></CAF><TSTED>2025-05-06T17:01:12</TSTED></DD><FRMT algoritmo="SHA1withRSA">L8B7R5N+v2NRgtE4nluhKXiVmOQ1O7hxfnKV88xr6ID4UQegme0PQ2m/mhtrcSrsIUO8MSn1+RK30xOb19iiaw==</FRMT></TED>
+<TmstFirma>2025-05-06T17:01:12</TmstFirma></Documento>
+<Signature xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo xmlns="http://www.w3.org/2000/09/xmldsig#"><CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1"/><Reference URI="#EnlaceFactura_T33F53"><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1"/><DigestValue>kS5tpfv/JCWUXe5gqKHGEwqv47U=</DigestValue></Reference></SignedInfo><SignatureValue>XTxAoUJmMPsYaqSoZzo3PxJ/PsvVSnqlDmzmQjce7kYAvWqJZUJCvFky/G03huDk
+b0ixR3Yiagjm78eenkstQCJ8nOU6p1L0dBpId1Mr7VFsqnqYvPpVwPyTGI+gWsG1
+DplhE0LVI2L87RglygreYRyv/uuegCFqC1RaWc54TOHG625fbOBMw9KmQhzhZxeQ
+kAyGzQnZ0g70rOXhK/3DJ2+yQjp2un1Xztw26UyGOL3xiPLo+bdKzvPFyDSgq7cy
+wOCXdk7BrnLdWPHCOTAL1nNkh4B5cvix+LNQ217LpFnda4KBVZAjgMpGUcSMex3v
+zAq1aKC6Hka0TC3eg2jYJA==</SignatureValue><KeyInfo><KeyValue><RSAKeyValue><Modulus>1cwkvKE48/BA1HsgZ5iNOELDADcYj2Kl4dH3IOy4T13t4xPeIwX0KImeZ0qfoEJJ
+WsRTMkarhbi4atREcKVWR6gbbHsMqJCci6EjdMKdvO96QYRW7NnIzF8AQiO8Oz1l
+Hbh6xTLOV89CP42gXPFiW1r6f33K+rWGxWgsQUWlZjRmTWS8MB/2WoSCiWRs8LVY
+/us6hJcbtlHj5sxHL4GY8TdLHDanfCXl4AGblX87zSBcojr0/Qh4/0waCUBw1Ked
+4c7hDDN6gnHeaazjpSoqxDfqkQdwGb9f2VhRoUBgwci4rfEpK1jCtdY98kvtdGGh
+NZSOR6swdW9I9y54y8h5rQ==</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><X509Data><X509Certificate>MIIHrDCCBZSgAwIBAgIKG7B0zAABAA3egTANBgkqhkiG9w0BAQsFADCBvzELMAkG
+A1UEBhMCQ0wxHTAbBgNVBAgTFFJlZ2lvbiBNZXRyb3BvbGl0YW5hMREwDwYDVQQH
+EwhTYW50aWFnbzEUMBIGA1UEChMLRS1DRVJUQ0hJTEUxIDAeBgNVBAsTF0F1dG9y
+aWRhZCBDZXJ0aWZpY2Fkb3JhMR4wHAYDVQQDExVFLUNFUlRDSElMRSBDQSBGRVMg
+MDIxJjAkBgkqhkiG9w0BCQEWF3NjbGllbnRlQGUtY2VydGNoaWxlLmNsMB4XDTI1
+MDQwNzE3MDMxN1oXDTI4MDQwNjE3MDMxN1owgagxCzAJBgNVBAYTAkNMMSIwIAYD
+VQQIExlNRVRST1BPTElUQU5BIERFIFNBTlRJQUdPMREwDwYDVQQHEwhTQU5USUFH
+TzERMA8GA1UEChMISFVBTkNIT1UxCjAIBgNVBAsMASoxGDAWBgNVBAMTD0hVQU5D
+SE9VIExJQU5HIDEpMCcGCSqGSIb3DQEJARYaT1NDQVJQSVpBUlJPQ1JVWkBHTUFJ
+TC5DT00wggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIBAQDVzCS8oTjz8EDU
+eyBnmI04QsMANxiPYqXh0fcg7LhPXe3jE94jBfQoiZ5nSp+gQklaxFMyRquFuLhq
+1ERwpVZHqBtsewyokJyLoSN0wp2873pBhFbs2cjMXwBCI7w7PWUduHrFMs5Xz0I/
+jaBc8WJbWvp/fcr6tYbFaCxBRaVmNGZNZLwwH/ZahIKJZGzwtVj+6zqElxu2UePm
+zEcvgZjxN0scNqd8JeXgAZuVfzvNIFyiOvT9CHj/TBoJQHDUp53hzuEMM3qCcd5p
+rOOlKirEN+qRB3AZv1/ZWFGhQGDByLit8SkrWMK11j3yS+10YaE1lI5HqzB1b0j3
+LnjLyHmtAgMBAAGjggK9MIICuTCCAV8GA1UdIASCAVYwggFSMIIBTgYIKwYBBAHD
+UgUwggFAMD0GCCsGAQUFBwIBFjFodHRwczovL3d3dy5lLWNlcnRjaGlsZS5jbC9w
+b2xpdGljYXMteS1wcmFjdGljYXMvMIH+BggrBgEFBQcCAjCB8R6B7gBFAGwAIABy
+AGUAcwBwAG8AbgBkAGUAcgAgAGUAcwB0AGUAIABmAG8AcgBtAHUAbABhAHIAaQBv
+ACAAZQBzACAAdQBuACAAcgBlAHEAdQBpAHMAaQB0AG8AIABpAG4AZABpAHMAcABl
+AG4AcwBhAGIAbABlACAAcABhAHIAYQAgAGQAYQByACAAaQBuAGkAYwBpAG8AIABh
+AGwAIABwAHIAbwBjAGUAcwBvACAAZABlACAAYwBlAHIAdABpAGYAaQBjAGEAYwBp
+APMAbgAuACAAUABvAHMAdABlAHIAaQBvAHIAbQBlAG4AdABlACwwHQYDVR0OBBYE
+FBtpfRYA9V47I2HjIwDYCo5FNQxmMAsGA1UdDwQEAwIE8DAjBgNVHREEHDAaoBgG
+CCsGAQQBwQEBoAwWCjI2ODIyNDc1LTAwHwYDVR0jBBgwFoAUdNYhs/Ra6C18u1kG
+Y0PvabQ6kwQwQAYDVR0fBDkwNzA1oDOgMYYvaHR0cDovL2NybC5lY2VydGNoaWxl
+LmNsL0UtQ0VSVENISUxFQ0FGRVMwMi5jcmwwPQYIKwYBBQUHAQEEMTAvMC0GCCsG
+AQUFBzABhiFodHRwOi8vb2NzcGZlcy5lY2VydGNoaWxlLmNsL29jc3AwPAYJKwYB
+BAGCNxUHBC8wLQYlKwYBBAGCNxUIgd3STZfUOoaJnQaHiM5vg6/MYEWG0uwIhsfK
+fQIBZAIBBzAjBgNVHRIEHDAaoBgGCCsGAQQBwQECoAwWCjk2OTI4MTgwLTUwDQYJ
+KoZIhvcNAQELBQADggIBACh7dEG926HzEBc0yko0WaPVxIPhGYjruf5SmByJxpfo
+GlcG6eFoPYH/Ls8aavIfc0mx8OElmP3/ZLD4CRh1b3raK1FCMAQcS9+N2PPCaTAu
+CEfhln/BJa7cVsl16/elenGslB8DXYJwAm6S6Uspq69s6UjuaDs3Qx+yTTF3yG67
+FRgN7ApF5osaDm6ym+WIQitFsfA9KakVVBNuvJppjdGJueFDl9iJ+Bfv9g9m9wvt
+GGUJ5c3nn4v+zD9w3aDm4wPqqEbmX46toSG7sbecVWMY9HkWZ3rdZQHzRF2DhSvp
+8kIUqYfZ4jOoxDjHNwctcms5cWmRxT0GFPJAiKlIRIskWmOJOvGM6ivf2Jk/9eLu
+buji3ppsJ2qqMRChFsj2I/45xhYsRMPuhDzHPPFdcIgyzVIgbuaK44ZFOuo/KpCu
+jgwE/y7bLCau6zEW/ugg/9l4ySn4ZRxzod9rQNzfQSZq1vExZ/vkJsYKINYy6Ft9
+AteY8nQPnYEjTHea5YMgbF7bYEHlS7eDIIHs5UxmdM505oycJDCqdfqOyvCheR9l
+l+qeZPZdN9yIWIqOKoVyaSyMm7nayH1n6fOa78fyPgg4zxiHbIFNdQt85b50rl/z
+dvqMu210tCUN4NW0kh/8XDMor/V6S3vtLTlEujRXcJWbrHfZX+q0/1505tIywVlV</X509Certificate></X509Data></KeyInfo></Signature></DTE>
+	</SetDTE><Signature xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo xmlns="http://www.w3.org/2000/09/xmldsig#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"><CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1"/><Reference URI="#EnlaceFactura_SetDoc"><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1"/><DigestValue>8HHj99kZvJa6Bsn66mB0OQuKRkI=</DigestValue></Reference></SignedInfo><SignatureValue>09TVEiGzeIeE/ScXbhZYLbXi/FlzSMFotYoG8ouwGgdivaavR3pkAYe1vzuhc/iA
+IxPZWjIFb7+ekzBphwOAuodV9+RzdYhmc2fmaSMPxoZFvyTHCEUAhSzde1Pnqg0R
+QB/Ap1+E/E675xje+687gjGjmOseeiZgjaa2becuTFBxYborw6Do2oW+XnPKOW2S
+jsMfblTXqKJaU3pMjugPbiw7BHvB6z8/taMBbrX6okAGFRo4rKeG7MADfDe248/r
+B0rV4UWyXtUjeQs5vgx3Ap8Yu9GpkioCTMV6E68W6756bSpRyTj73imO8eJbfS58
+eHJK2qUpbDNPokYVnmZraQ==</SignatureValue><KeyInfo><KeyValue><RSAKeyValue><Modulus>1cwkvKE48/BA1HsgZ5iNOELDADcYj2Kl4dH3IOy4T13t4xPeIwX0KImeZ0qfoEJJ
+WsRTMkarhbi4atREcKVWR6gbbHsMqJCci6EjdMKdvO96QYRW7NnIzF8AQiO8Oz1l
+Hbh6xTLOV89CP42gXPFiW1r6f33K+rWGxWgsQUWlZjRmTWS8MB/2WoSCiWRs8LVY
+/us6hJcbtlHj5sxHL4GY8TdLHDanfCXl4AGblX87zSBcojr0/Qh4/0waCUBw1Ked
+4c7hDDN6gnHeaazjpSoqxDfqkQdwGb9f2VhRoUBgwci4rfEpK1jCtdY98kvtdGGh
+NZSOR6swdW9I9y54y8h5rQ==</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><X509Data><X509Certificate>MIIHrDCCBZSgAwIBAgIKG7B0zAABAA3egTANBgkqhkiG9w0BAQsFADCBvzELMAkG
+A1UEBhMCQ0wxHTAbBgNVBAgTFFJlZ2lvbiBNZXRyb3BvbGl0YW5hMREwDwYDVQQH
+EwhTYW50aWFnbzEUMBIGA1UEChMLRS1DRVJUQ0hJTEUxIDAeBgNVBAsTF0F1dG9y
+aWRhZCBDZXJ0aWZpY2Fkb3JhMR4wHAYDVQQDExVFLUNFUlRDSElMRSBDQSBGRVMg
+MDIxJjAkBgkqhkiG9w0BCQEWF3NjbGllbnRlQGUtY2VydGNoaWxlLmNsMB4XDTI1
+MDQwNzE3MDMxN1oXDTI4MDQwNjE3MDMxN1owgagxCzAJBgNVBAYTAkNMMSIwIAYD
+VQQIExlNRVRST1BPTElUQU5BIERFIFNBTlRJQUdPMREwDwYDVQQHEwhTQU5USUFH
+TzERMA8GA1UEChMISFVBTkNIT1UxCjAIBgNVBAsMASoxGDAWBgNVBAMTD0hVQU5D
+SE9VIExJQU5HIDEpMCcGCSqGSIb3DQEJARYaT1NDQVJQSVpBUlJPQ1JVWkBHTUFJ
+TC5DT00wggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIBAQDVzCS8oTjz8EDU
+eyBnmI04QsMANxiPYqXh0fcg7LhPXe3jE94jBfQoiZ5nSp+gQklaxFMyRquFuLhq
+1ERwpVZHqBtsewyokJyLoSN0wp2873pBhFbs2cjMXwBCI7w7PWUduHrFMs5Xz0I/
+jaBc8WJbWvp/fcr6tYbFaCxBRaVmNGZNZLwwH/ZahIKJZGzwtVj+6zqElxu2UePm
+zEcvgZjxN0scNqd8JeXgAZuVfzvNIFyiOvT9CHj/TBoJQHDUp53hzuEMM3qCcd5p
+rOOlKirEN+qRB3AZv1/ZWFGhQGDByLit8SkrWMK11j3yS+10YaE1lI5HqzB1b0j3
+LnjLyHmtAgMBAAGjggK9MIICuTCCAV8GA1UdIASCAVYwggFSMIIBTgYIKwYBBAHD
+UgUwggFAMD0GCCsGAQUFBwIBFjFodHRwczovL3d3dy5lLWNlcnRjaGlsZS5jbC9w
+b2xpdGljYXMteS1wcmFjdGljYXMvMIH+BggrBgEFBQcCAjCB8R6B7gBFAGwAIABy
+AGUAcwBwAG8AbgBkAGUAcgAgAGUAcwB0AGUAIABmAG8AcgBtAHUAbABhAHIAaQBv
+ACAAZQBzACAAdQBuACAAcgBlAHEAdQBpAHMAaQB0AG8AIABpAG4AZABpAHMAcABl
+AG4AcwBhAGIAbABlACAAcABhAHIAYQAgAGQAYQByACAAaQBuAGkAYwBpAG8AIABh
+AGwAIABwAHIAbwBjAGUAcwBvACAAZABlACAAYwBlAHIAdABpAGYAaQBjAGEAYwBp
+APMAbgAuACAAUABvAHMAdABlAHIAaQBvAHIAbQBlAG4AdABlACwwHQYDVR0OBBYE
+FBtpfRYA9V47I2HjIwDYCo5FNQxmMAsGA1UdDwQEAwIE8DAjBgNVHREEHDAaoBgG
+CCsGAQQBwQEBoAwWCjI2ODIyNDc1LTAwHwYDVR0jBBgwFoAUdNYhs/Ra6C18u1kG
+Y0PvabQ6kwQwQAYDVR0fBDkwNzA1oDOgMYYvaHR0cDovL2NybC5lY2VydGNoaWxl
+LmNsL0UtQ0VSVENISUxFQ0FGRVMwMi5jcmwwPQYIKwYBBQUHAQEEMTAvMC0GCCsG
+AQUFBzABhiFodHRwOi8vb2NzcGZlcy5lY2VydGNoaWxlLmNsL29jc3AwPAYJKwYB
+BAGCNxUHBC8wLQYlKwYBBAGCNxUIgd3STZfUOoaJnQaHiM5vg6/MYEWG0uwIhsfK
+fQIBZAIBBzAjBgNVHRIEHDAaoBgGCCsGAQQBwQECoAwWCjk2OTI4MTgwLTUwDQYJ
+KoZIhvcNAQELBQADggIBACh7dEG926HzEBc0yko0WaPVxIPhGYjruf5SmByJxpfo
+GlcG6eFoPYH/Ls8aavIfc0mx8OElmP3/ZLD4CRh1b3raK1FCMAQcS9+N2PPCaTAu
+CEfhln/BJa7cVsl16/elenGslB8DXYJwAm6S6Uspq69s6UjuaDs3Qx+yTTF3yG67
+FRgN7ApF5osaDm6ym+WIQitFsfA9KakVVBNuvJppjdGJueFDl9iJ+Bfv9g9m9wvt
+GGUJ5c3nn4v+zD9w3aDm4wPqqEbmX46toSG7sbecVWMY9HkWZ3rdZQHzRF2DhSvp
+8kIUqYfZ4jOoxDjHNwctcms5cWmRxT0GFPJAiKlIRIskWmOJOvGM6ivf2Jk/9eLu
+buji3ppsJ2qqMRChFsj2I/45xhYsRMPuhDzHPPFdcIgyzVIgbuaK44ZFOuo/KpCu
+jgwE/y7bLCau6zEW/ugg/9l4ySn4ZRxzod9rQNzfQSZq1vExZ/vkJsYKINYy6Ft9
+AteY8nQPnYEjTHea5YMgbF7bYEHlS7eDIIHs5UxmdM505oycJDCqdfqOyvCheR9l
+l+qeZPZdN9yIWIqOKoVyaSyMm7nayH1n6fOa78fyPgg4zxiHbIFNdQt85b50rl/z
+dvqMu210tCUN4NW0kh/8XDMor/V6S3vtLTlEujRXcJWbrHfZX+q0/1505tIywVlV</X509Certificate></X509Data></KeyInfo></Signature></EnvioDTE>

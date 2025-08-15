@@ -1,0 +1,12 @@
+{
+    "name": "opizarro/jwt",
+    "authors": [
+        {
+            "name": "oscarpcruz",
+            "email": "oscarpizarrocruz@gmail.com"
+        }
+    ],
+    "require": {
+        "firebase/php-jwt": "^6.10"
+    }
+}

@@ -1,0 +1,7 @@
+ 
+                    INSERT INTO 
+                        factulinea  ( codfactura, pre_iva, importe_iva, codfamilia, codigo, 
+                                    cantidad, precio, importe  ) 
+                        VALUES      ( '301', '5000', '5000', 1, '47', 
+                                    '1', '4201.68', '4201.680' ) 
+                

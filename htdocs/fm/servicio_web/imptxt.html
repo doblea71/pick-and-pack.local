@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Impresión Automática</title>
+    <script>
+        async function descargarEImprimir() {
+            const urlArchivo = "/fm/servicio_web/51_0.txt"; // URL del archivo a descargar
+
+            try {
+                // Descargar el archivo .txt
+                let response = await fetch(urlArchivo);
+                let contenido = await response.text();
+
+                // Crear un iframe oculto
+                let iframe = document.createElement("iframe");
+                iframe.style.position = "absolute";
+                iframe.style.width = "0px";
+                iframe.style.height = "0px";
+                iframe.style.border = "none";
+                document.body.appendChild(iframe);
+
+                // Insertar contenido en el iframe
+                let doc = iframe.contentWindow.document;
+                doc.open();
+                doc.write(`<pre>${contenido}</pre>`);
+                doc.close();
+
+                // Imprimir después de cargar el contenido
+                setTimeout(() => {
+                    iframe.contentWindow.print(); // Imprimir sin preguntar
+                    setTimeout(() => {
+                        document.body.removeChild(iframe); // Eliminar el iframe
+                        window.close(); // Cerrar la pestaña automáticamente
+                    }, 3000);
+                }, 1000);
+
+            } catch (error) {
+                console.error("Error al descargar/imprimir el archivo:", error);
+            }
+        }
+
+        // Ejecutar la impresión automática cuando se cargue la página
+        window.onload = descargarEImprimir;
+    </script>
+</head>
+<body>
+</body>
+</html>
+

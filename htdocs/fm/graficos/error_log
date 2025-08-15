@@ -1,0 +1,2 @@
+[16-Jun-2018 02:52:12 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/xianzhuc/public_html/fm/conectar.php on line 14
+[16-Jun-2018 02:52:12 UTC] PHP Notice:  Undefined variable: dir in /home/xianzhuc/public_html/fm/graficos/librodiario.php on line 40

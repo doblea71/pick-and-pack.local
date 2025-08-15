@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SII:RESPUESTA xmlns:SII="http://www.sii.cl/XMLSchema">
+    <SII:RESP_BODY>
+        <TIPO_DOCTO>33</TIPO_DOCTO>
+        <INFORMADOS>1</INFORMADOS>
+        <ACEPTADOS>0</ACEPTADOS>
+        <RECHAZADOS>1</RECHAZADOS>
+        <REPAROS>0</REPAROS>
+    </SII:RESP_BODY>
+    <SII:RESP_HDR>
+        <TRACKID>0238566020</TRACKID>
+        <ESTADO>EPR</ESTADO>
+        <GLOSA>Envio Procesado</GLOSA>
+        <NUM_ATENCION>391625   ( 2025/03/21 19:55:38)</NUM_ATENCION>
+    </SII:RESP_HDR>
+</SII:RESPUESTA>

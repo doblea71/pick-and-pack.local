@@ -1,0 +1,11 @@
+[22-Oct-2009 21:48:39] PHP Warning:  mysql_num_rows(): supplied argument is not a valid MySQL result resource in /home/puertasd/public_html/fm/albaranes_clientes/guardar_guia.php on line 79
+[24-Oct-2009 22:03:11] PHP Warning:  mysql_num_rows(): supplied argument is not a valid MySQL result resource in /home/puertasd/public_html/fm/albaranes_clientes/guardar_guia.php on line 79
+[09-Nov-2009 23:01:17] PHP Warning:  mysql_num_rows(): supplied argument is not a valid MySQL result resource in /home/puertasd/public_html/fm/albaranes_clientes/guardar_guia.php on line 75
+[09-Nov-2009 23:01:42] PHP Warning:  mysql_num_rows(): supplied argument is not a valid MySQL result resource in /home/puertasd/public_html/fm/albaranes_clientes/guardar_guia.php on line 75
+[09-Nov-2009 23:01:54] PHP Warning:  mysql_num_rows(): supplied argument is not a valid MySQL result resource in /home/puertasd/public_html/fm/albaranes_clientes/guardar_guia.php on line 75
+[09-Nov-2009 23:12:15] PHP Warning:  mysql_num_rows(): supplied argument is not a valid MySQL result resource in /home/puertasd/public_html/fm/albaranes_clientes/guardar_guia.php on line 75
+[09-Nov-2009 23:12:40] PHP Warning:  mysql_num_rows(): supplied argument is not a valid MySQL result resource in /home/puertasd/public_html/fm/albaranes_clientes/guardar_guia.php on line 75
+[09-Nov-2009 23:15:48] PHP Warning:  mysql_num_rows(): supplied argument is not a valid MySQL result resource in /home/puertasd/public_html/fm/albaranes_clientes/guardar_guia.php on line 75
+[09-Nov-2009 23:23:08] PHP Warning:  mysql_num_rows(): supplied argument is not a valid MySQL result resource in /home/puertasd/public_html/fm/albaranes_clientes/guardar_guia.php on line 75
+[10-Nov-2009 08:37:27] PHP Warning:  mysql_num_rows(): supplied argument is not a valid MySQL result resource in /home/puertasd/public_html/fm/albaranes_clientes/guardar_guia.php on line 75
+[12-Nov-2009 02:59:06] PHP Warning:  mysql_num_rows(): supplied argument is not a valid MySQL result resource in /home/puertasd/public_html/fm/albaranes_clientes/ver_articulos.php on line 98

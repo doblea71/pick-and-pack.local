@@ -1,0 +1,20 @@
+HTTP/1.1 200 OK
+Date: Fri, 10 Feb 2023 23:39:14 GMT
+Server: Apache
+Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+Connection: close
+Content-Type: text/html
+Content-Language: es
+
+<?xml version="1.0"?>
+<RECEPCIONDTE>
+ <RUTSENDER>27036424-1</RUTSENDER>
+ <RUTCOMPANY>77121887-3</RUTCOMPANY>
+ <FILE>archivo</FILE>
+ <TIMESTAMP>2023-02-10 20:39:14</TIMESTAMP>
+ <STATUS>0</STATUS>
+
+
+ <TRACKID>0181685208</TRACKID>
+
+</RECEPCIONDTE>

@@ -1,0 +1,2 @@
+[21-Jul-2009 10:41:26] PHP Warning:  mysql_result() [<a href='function.mysql-result'>function.mysql-result</a>]: Unable to jump to row 0 on MySQL result index 13 in /home/puertasd/public_html/fm/direcciones/index.php on line 328
+[28-Aug-2009 11:10:46] PHP Warning:  mysql_result() [<a href='function.mysql-result'>function.mysql-result</a>]: codvendedorc not found in MySQL result index 6 in /home/puertasd/public_html/fm/direcciones/editar_direccion.php on line 23

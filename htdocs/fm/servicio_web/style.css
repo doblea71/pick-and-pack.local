@@ -1,0 +1,80 @@
+/* Estilos generales */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+header .banner {
+    width: 100%;
+    height: 80px;
+    object-fit: cover;
+}
+
+nav {
+    background-color: #333;
+}
+
+nav .menu {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+nav .menu li {
+    position: relative;
+}
+
+nav .menu li a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 20px;
+    text-decoration: none;
+}
+
+nav .menu li a:hover {
+    background-color: #111;
+}
+
+nav .menu li .submenu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #333;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    min-width: 160px;
+    z-index: 999;
+}
+
+nav .menu li .submenu li {
+    width: 100%;
+}
+
+nav .menu li .submenu li a {
+    padding: 12px;
+}
+
+nav .menu li .submenu li a:hover {
+    background-color: #111;
+}
+
+nav .menu li:hover .submenu {
+    display: block;
+}
+
+/* Estilos del iframe */
+iframe {
+    margin-top: 20px;
+    border: none;
+    width: 100%;
+    height: 600px; /* Ajusta el alto según sea necesario */
+}
+
+
+
+

@@ -1,0 +1,215 @@
+digraph finite_state_machine {
+    rankdir=LR;
+    size="20,20"
+    node [shape = circle];
+    node [style=filled];
+
+
+CierreTicket100 [color="0.305 0.625 1.000"];
+AltaServ92 -> CierreTicket100 [ label=Facturacion_31 ];
+EsperaGes910 -> AltaServ92 [ label=Intraway_31 ];
+ActivarAdicional15 -> EsperaGes910 [ label=Intraway_31 ];
+
+CierreTicket100 [color="0.305 0.625 1.000"];
+DesbVozFact34 -> CierreTicket100 [ label=Facturacion_30 ];
+EsperaGes910 -> DesbVozFact34 [ label=Intraway_30 ];
+DesbVoz24 -> EsperaGes910 [ label=Intraway_30 ];
+DatosGetRep242 -> DesbVoz24 [ label=Workflow_30 ];
+GetRep240 -> DatosGetRep242 [ label=Workflow_30 ];
+ConsultaTelef44 -> GetRep240 [ label=Despacho_30 ];
+
+CierreTicket100 [color="0.305 0.625 1.000"];
+DesbVozFact34 -> CierreTicket100 [ label=Facturacion_29 ];
+EsperaGes910 -> DesbVozFact34 [ label=Intraway_29 ];
+DesbVoz24 -> EsperaGes910 [ label=Intraway_29 ];
+DatosGetRep242 -> DesbVoz24 [ label=Workflow_29 ];
+GetRep240 -> DatosGetRep242 [ label=Workflow_29 ];
+ConsultaTelef44 -> GetRep240 [ label=Despacho_29 ];
+
+CierreTicket100 [color="0.305 0.625 1.000"];
+DesbVozFact34 -> CierreTicket100 [ label=Facturacion_28 ];
+EsperaGes910 -> DesbVozFact34 [ label=Intraway_28 ];
+DesbVoz24 -> EsperaGes910 [ label=Intraway_28 ];
+DatosGetRep242 -> DesbVoz24 [ label=Workflow_28 ];
+GetRep240 -> DatosGetRep242 [ label=Workflow_28 ];
+ConsultaTelef44 -> GetRep240 [ label=Despacho_28 ];
+
+CierreTicket100 [color="0.305 0.625 1.000"];
+AltaServ92 -> CierreTicket100 [ label=Facturacion_27 ];
+EsperaGes910 -> AltaServ92 [ label=Intraway_27 ];
+ActivarCanales14 -> EsperaGes910 [ label=Intraway_27 ];
+
+CierreTicket100 [color="0.305 0.625 1.000"];
+AltaServ92 -> CierreTicket100 [ label=Facturacion_26 ];
+EsperaGes910 -> AltaServ92 [ label=Intraway_26 ];
+ActivarCanales14 -> EsperaGes910 [ label=Intraway_26 ];
+
+CierreTicket100 [color="0.305 0.625 1.000"];
+AltaServ92 -> CierreTicket100 [ label=Facturacion_25 ];
+EsperaGes910 -> AltaServ92 [ label=Intraway_25 ];
+ActivarCanales14 -> EsperaGes910 [ label=Intraway_25 ];
+
+CierreTicket100 [color="0.305 0.625 1.000"];
+AltaServ92 -> CierreTicket100 [ label=Facturacion_24 ];
+EsperaGes910 -> AltaServ92 [ label=Intraway_24 ];
+ActivarCanales14 -> EsperaGes910 [ label=Intraway_24 ];
+
+CierreTicket100 [color="0.305 0.625 1.000"];
+AltaServ92 -> CierreTicket100 [ label=Facturacion_23 ];
+EsperaGes910 -> AltaServ92 [ label=Intraway_23 ];
+ActivarCanales14 -> EsperaGes910 [ label=Intraway_23 ];
+
+CierreTicket100 [color="0.305 0.625 1.000"];
+AltaServ92 -> CierreTicket100 [ label=Facturacion_22 ];
+EsperaGes910 -> AltaServ92 [ label=Intraway_22 ];
+ActivarCanales14 -> EsperaGes910 [ label=Intraway_22 ];
+
+CierreTicket100 [color="0.305 0.625 1.000"];
+AltaServ92 -> CierreTicket100 [ label=Facturacion_21 ];
+EsperaGes910 -> AltaServ92 [ label=Intraway_21 ];
+ActivarCanales14 -> EsperaGes910 [ label=Intraway_21 ];
+
+CierreTicket100 [color="0.305 0.625 1.000"];
+AltaServ92 -> CierreTicket100 [ label=Facturacion_20 ];
+EsperaGes910 -> AltaServ92 [ label=Intraway_20 ];
+ActivarCanales14 -> EsperaGes910 [ label=Intraway_20 ];
+
+CierreTicket100 [color="0.305 0.625 1.000"];
+AltaServ92 -> CierreTicket100 [ label=Facturacion_19 ];
+EsperaGes910 -> AltaServ92 [ label=Intraway_19 ];
+ActivarCanales14 -> EsperaGes910 [ label=Intraway_19 ];
+
+CierreTicket100 [color="0.305 0.625 1.000"];
+AltaServ92 -> CierreTicket100 [ label=Facturacion_18 ];
+EsperaGes910 -> AltaServ92 [ label=Intraway_18 ];
+ActivarCanales14 -> EsperaGes910 [ label=Intraway_18 ];
+
+CierreTicket100 [color="0.305 0.625 1.000"];
+AltaServ92 -> CierreTicket100 [ label=Facturacion_17 ];
+EsperaGes910 -> AltaServ92 [ label=Intraway_17 ];
+ActivarCanales14 -> EsperaGes910 [ label=Intraway_17 ];
+
+CierreTicket100 [color="0.305 0.625 1.000"];
+AltaServ92 -> CierreTicket100 [ label=Facturacion_16 ];
+EsperaGes910 -> AltaServ92 [ label=Intraway_16 ];
+ActivarCanales14 -> EsperaGes910 [ label=Intraway_16 ];
+
+CierreTicket100 [color="0.305 0.625 1.000"];
+AltaServ92 -> CierreTicket100 [ label=Facturacion_15 ];
+EsperaGes910 -> AltaServ92 [ label=Intraway_15 ];
+ActivarCanales14 -> EsperaGes910 [ label=Intraway_15 ];
+
+CierreTicket100 [color="0.305 0.625 1.000"];
+AltaServ92 -> CierreTicket100 [ label=Facturacion_14 ];
+EsperaGes910 -> AltaServ92 [ label=Intraway_14 ];
+ActivarCanales14 -> EsperaGes910 [ label=Intraway_14 ];
+
+CierreTicket100 [color="0.305 0.625 1.000"];
+AltaServ92 -> CierreTicket100 [ label=Facturacion_13 ];
+EsperaGes910 -> AltaServ92 [ label=Intraway_13 ];
+ActivarCanales14 -> EsperaGes910 [ label=Intraway_13 ];
+
+CierreTicket100 [color="0.305 0.625 1.000"];
+AltaServ92 -> CierreTicket100 [ label=Facturacion_12 ];
+EsperaGes910 -> AltaServ92 [ label=Intraway_12 ];
+ActivarCanales14 -> EsperaGes910 [ label=Intraway_12 ];
+
+CierreTicket100 [color="0.305 0.625 1.000"];
+AltaServ92 -> CierreTicket100 [ label=Facturacion_11 ];
+EsperaGes910 -> AltaServ92 [ label=Intraway_11 ];
+ActivarCanales14 -> EsperaGes910 [ label=Intraway_11 ];
+
+CierreTicket100 [color="0.305 0.625 1.000"];
+AltaServ92 -> CierreTicket100 [ label=Facturacion_10 ];
+EsperaGes910 -> AltaServ92 [ label=Intraway_10 ];
+ActivarCanales14 -> EsperaGes910 [ label=Intraway_10 ];
+
+CierreTicket100 [color="0.305 0.625 1.000"];
+AltaServ92 -> CierreTicket100 [ label=Facturacion_9 ];
+EsperaGes910 -> AltaServ92 [ label=Intraway_9 ];
+ActivarCanales14 -> EsperaGes910 [ label=Intraway_9 ];
+
+CierreTicket100 [color="0.305 0.625 1.000"];
+AltaServ92 -> CierreTicket100 [ label=Facturacion_8 ];
+EsperaGes910 -> AltaServ92 [ label=Intraway_8 ];
+ActivarCanales14 -> EsperaGes910 [ label=Intraway_8 ];
+
+CierreTicket100 [color="0.305 0.625 1.000"];
+AltaServ92 -> CierreTicket100 [ label=Facturacion_7 ];
+AltaCuenta330 -> AltaServ92 [ label=Facturacion_7 ];
+LiquidarOrden90 -> AltaCuenta330 [ label=SWS_7 ];
+AsignaTecnico69 -> LiquidarOrden90 [ label=SWS_7 ];
+EsperaGes911 -> AsignaTecnico69 [ label=Intraway_7 ];
+ActivaInteractive140 -> EsperaGes911 [ label=Intraway_7 ];
+EsperaGes910 -> ActivaInteractive140 [ label=Intraway_7 ];
+CreaSTB350 -> EsperaGes910 [ label=Intraway_7 ];
+
+CierreTicket100 [color="0.305 0.625 1.000"];
+AltaServ92 -> CierreTicket100 [ label=Facturacion_6 ];
+AltaCuenta330 -> AltaServ92 [ label=Facturacion_6 ];
+LiquidarOrden90 -> AltaCuenta330 [ label=SWS_6 ];
+AsignaTecnico69 -> LiquidarOrden90 [ label=SWS_6 ];
+EsperaGes911 -> AsignaTecnico69 [ label=Intraway_6 ];
+ActivaInteractive140 -> EsperaGes911 [ label=Intraway_6 ];
+EsperaGes910 -> ActivaInteractive140 [ label=Intraway_6 ];
+CreaSTB350 -> EsperaGes910 [ label=Intraway_6 ];
+
+CierreTicket100 [color="0.305 0.625 1.000"];
+AltaServ92 -> CierreTicket100 [ label=Facturacion_5 ];
+AltaCuenta330 -> AltaServ92 [ label=Facturacion_5 ];
+LiquidarOrden90 -> AltaCuenta330 [ label=SWS_5 ];
+AsignaTecnico69 -> LiquidarOrden90 [ label=Despacho_5 ];
+EsperaGes911 -> AsignaTecnico69 [ label=Intraway_5 ];
+ActivaInteractive140 -> EsperaGes911 [ label=Intraway_5 ];
+EsperaGes910 -> ActivaInteractive140 [ label=Intraway_5 ];
+CreaSTB350 -> EsperaGes910 [ label=Intraway_5 ];
+
+CierreTicket100 [color="0.305 0.625 1.000"];
+AltaServ92 -> CierreTicket100 [ label=Facturacion_4 ];
+AltaCuenta330 -> AltaServ92 [ label=Facturacion_4 ];
+LiquidarOrden90 -> AltaCuenta330 [ label=SWS_4 ];
+AsignaTecnico69 -> LiquidarOrden90 [ label=SWS_4 ];
+EsperaGes911 -> AsignaTecnico69 [ label=Intraway_4 ];
+ActivaInteractive140 -> EsperaGes911 [ label=Intraway_4 ];
+EsperaGes910 -> ActivaInteractive140 [ label=Intraway_4 ];
+CreaSTB340 -> EsperaGes910 [ label=Intraway_4 ];
+
+CierreTicket100 [color="0.305 0.625 1.000"];
+AltaServ92 -> CierreTicket100 [ label=Facturacion_3 ];
+AltaCuenta330 -> AltaServ92 [ label=Facturacion_3 ];
+LiquidarOrden90 -> AltaCuenta330 [ label=SWS_3 ];
+AsignaTecnico69 -> LiquidarOrden90 [ label=SWS_3 ];
+EsperaGes910 -> AsignaTecnico69 [ label=Intraway_3 ];
+CreaCableModem30 -> EsperaGes910 [ label=Intraway_3 ];
+
+CierreTicket100 [color="0.305 0.625 1.000"];
+AltaServ92 -> CierreTicket100 [ label=Facturacion_2 ];
+AltaCuenta330 -> AltaServ92 [ label=Facturacion_2 ];
+LiquidarOrden90 -> AltaCuenta330 [ label=SWS_2 ];
+AsignaTecnico69 -> LiquidarOrden90 [ label=SWS_2 ];
+EsperaGes914 -> AsignaTecnico69 [ label=Intraway_2 ];
+CreaLinea50 -> EsperaGes914 [ label=Intraway_2 ];
+EsperaGes916 -> CreaLinea50 [ label=Intraway_2 ];
+AltaTAGTelefPCC308 -> EsperaGes916 [ label=Intraway_2 ];
+EsperaGes912 -> AltaTAGTelefPCC308 [ label=Intraway_2 ];
+CreaMTA40 -> EsperaGes912 [ label=Intraway_2 ];
+ObtenerTAG332 -> CreaMTA40 [ label=Facturacion_2 ];
+Obtenernumero42 -> ObtenerTAG332 [ label=Despacho_2 ];
+CreaCableModem30 -> Obtenernumero42 [ label=SWS_2 ];
+
+CierredeOrden202 [color="0.305 0.625 1.000"];
+Docum230 -> CierredeOrden202 [ label=SWS_1 ];
+EnvioMateriales272 -> Docum230 [ label=SWS_1 ];
+ConfirmaFact210 -> EnvioMateriales272 [ label=Facturacion_1 ];
+AltaDomicilio320 -> ConfirmaFact210 [ label=Facturacion_1 ];
+AltaGrupo310 -> AltaDomicilio320 [ label=Facturacion_1 ];
+EsperaGes910 -> AltaGrupo310 [ label=Intraway_1 ];
+AltaClieIW10 -> EsperaGes910 [ label=Intraway_1 ];
+CreaciondeClie299 -> AltaClieIW10 [ label=SWS_1 ];
+EnvioContactosCRM198 -> CreaciondeClie299 [ label=SWS_1 ];
+AltaClie300 -> EnvioContactosCRM198 [ label=Facturacion_1 ];
+DesgloceOrden212 -> AltaClie300 [ label=SWS_1 ];
+
+
+label =" - ";fontsize=14;
+ }

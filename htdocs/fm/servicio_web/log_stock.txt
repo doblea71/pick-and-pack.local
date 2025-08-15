@@ -1,0 +1,9 @@
+adentro
+cantidad : 400
+operacion : ACTUALIZA
+SELECT cantidad FROM stock_productos_76411911 WHERE upper(referencia) = '0025' AND codubicacion = '1'
+
+INSERT INTO stock_productos_76411911 (
+                referencia, codubicacion, cantidad 
+                ) VALUES ( '0025', '1', '400' )
+            

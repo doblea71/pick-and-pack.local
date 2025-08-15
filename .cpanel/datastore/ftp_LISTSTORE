@@ -1,0 +1,1 @@
+{"status":1,"version":"2.4","statusmsg":"Ran adminbin Cpanel/ftp/LISTSTORE","mode":"simple","action":"fetch","error":0,"exit_code":0,"data":[{"type":"main","homedir":"/home/facture1","user":"facture1"},{"type":"sub","homedir":"/home/facture1","user":"opc@facturemas.cl"},{"homedir":"/etc/apache2/logs/domlogs/facture1","type":"logaccess","user":"facture1_logs"}],"timeout":0}

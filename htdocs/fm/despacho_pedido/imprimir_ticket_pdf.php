@@ -1,0 +1,3 @@
+<?	include ("../conectar.php"); 	include ("../funciones/fechas.php"); 	include ("../funciones/val_caracteres.php");		include ("../funciones/ticket_pdf.php");		include ("../funciones/ticket_esc_despacho.php");		include ("../funciones/trae_parametros.php");	
+	$codpedido=$_GET["codpedido"];	$local=$_GET["local"];	$cantidad=param( 'numeroticket', 'valor' );	$si_imprime=param( 'ticketenpedido', 'estado' ); $i=0;	if ( 1==$si_imprime ) {		$habilitaticketpdf=param( 'habilitaticketpdf', 'estado' );		if ( 1==$habilitaticketpdf ) {			imprime_ticket( $codpedido, $cantidad );		} else {			imprime_ticket_esc( $codpedido, $cantidad );		}	}			?><script>		//window.close();	</script><?			?>
+<html>	<head>	</head>	<body>	</body></html>

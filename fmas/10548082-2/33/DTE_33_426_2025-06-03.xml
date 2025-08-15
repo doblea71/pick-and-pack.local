@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<EnvioDTE xmlns="http://www.sii.cl/SiiDte" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sii.cl/SiiDte EnvioDTE_v10.xsd" version="1.0">
+<SetDTE ID="EnlaceFactura_SetDoc">
+	<Caratula version="1.0">
+		<RutEmisor>10548082-2</RutEmisor>
+		<RutEnvia>10548082-2</RutEnvia>
+		<RutReceptor>60803000-K</RutReceptor>
+		<FchResol>2014-08-22</FchResol>
+		<NroResol>80</NroResol>
+		<TmstFirmaEnv>2025-06-03T16:41:18</TmstFirmaEnv>
+		<SubTotDTE>
+			<TpoDTE>33</TpoDTE>
+			<NroDTE>1</NroDTE>
+		</SubTotDTE>
+	</Caratula>
+	<DTE version="1.0">
+<Documento ID="EnlaceFactura_T33F426">
+	<Encabezado>
+		<IdDoc>
+			<TipoDTE>33</TipoDTE>
+			<Folio>426</Folio>
+			<FchEmis>2025-06-03</FchEmis>
+			<FmaPago>1</FmaPago>
+			<FchCancel>2025-06-03</FchCancel>
+		<FchVenc>2025-06-03</FchVenc>
+		</IdDoc>
+		<Emisor>
+			<RUTEmisor>10548082-2</RUTEmisor>
+			<RznSoc>JUANA DEL CARMEN OJEDA MANQUILEPE</RznSoc>
+			<GiroEmis>VENTA AL POR MENOR DE ARTICULOS DE PAPELERIA Y ESCRITORIO EN COMERCIOS</GiroEmis>
+			<Acteco>476103</Acteco>
+			<CdgSIISucur>672</CdgSIISucur>
+			<DirOrigen>COCHRANNE 106 PUYEHUE</DirOrigen>
+			<CmnaOrigen>PUERTO MONTT</CmnaOrigen>
+		<CiudadOrigen>PUERTO MONTT</CiudadOrigen>
+		</Emisor>
+		<Receptor>
+			<RUTRecep>77908431-0</RUTRecep>
+			<RznSocRecep>COMERCIAL  Y OPTICA  PUYEHUE  SPA</RznSocRecep>
+			<GiroRecep>VENTA AL POR MENOR DE ARTICULOS OPTICOS</GiroRecep>
+			<DirRecep>MANUEL  RODRIGUEZ</DirRecep>
+			<CmnaRecep>PUYEHUE</CmnaRecep>
+		<CiudadRecep>PUYEHUE</CiudadRecep>
+		</Receptor>
+		<RUTSolicita>10548082-2</RUTSolicita>
+			<Totales>
+			<MntNeto>1008403</MntNeto>
+		<TasaIVA>19</TasaIVA>
+		<IVA>191597</IVA>
+		<MntTotal>1200000</MntTotal>
+		</Totales>
+	</Encabezado>
+	<Detalle>
+	<NroLinDet>1</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>PLUMA</VlrCodigo>
+	</CdgItem>
+	<NmbItem>ARRIENDO MES DE JUNIO 2025</NmbItem>
+	<DscItem>ARRIENDO MES DE JUNIO 2025</DscItem>
+	<QtyItem>1.000</QtyItem>
+	<PrcItem>1008403.360</PrcItem>
+	<MontoItem>1008403</MontoItem>
+	</Detalle>
+	<TED version="1.0"><DD><RE>10548082-2</RE><TD>33</TD><F>426</F><FE>2025-06-03</FE><RR>77908431-0</RR><RSR>COMERCIAL  Y OPTICA  PUYEHUE  SPA</RSR><MNT>1200000</MNT><IT1>ARRIENDO MES DE JUNIO 2025</IT1><CAF version="1.0"><DA><RE>10548082-2</RE><RS>JUANA DEL CARMEN OJEDA MANQUILEPE</RS><TD>33</TD><RNG><D>423</D><H>464</H></RNG><FA>2025-04-29</FA><RSAPK><M>zo7lv7pjhXsTfLnQqNAyihONOHrEuqFXw8KDYJ2QiRbH/v9+3w8Eq3+3kQIbh1GybLKrY4f5ofhn/My1wtmNGQ==</M><E>Aw==</E></RSAPK><IDK>300</IDK></DA><FRMA algoritmo="SHA1withRSA">AkY2Z8VyGYlYEBrvAIshPFPETeYNXhTgd1knrEucG1LbtM5Z6YABzGeLdBLRbliEWdExHrBQbHPFDFPxntRMKQ==</FRMA></CAF><TSTED>2025-06-03T16:41:18</TSTED></DD><FRMT algoritmo="SHA1withRSA">oRIbCJO0SmX2ANtCeJwuRu/78ho6mjssEutjTFcoDziibKDoulLkypjN/57CDD2BBhKY33g2BfwXmlocs2Ny4Q==</FRMT></TED>
+<TmstFirma>2025-06-03T16:41:18</TmstFirma></Documento>
+<Signature xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo xmlns="http://www.w3.org/2000/09/xmldsig#"><CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1"/><Reference URI="#EnlaceFactura_T33F426"><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1"/><DigestValue>yYhS5h9IPM94I7gSOZFfjaw7wcg=</DigestValue></Reference></SignedInfo><SignatureValue>jJvGdJVh84YHNodsakVsO1uVhDi+qXXKc0Q84xr4KtBwo2Jl8kO//SegJWiPNxTp
+TT31KTZuagZGcR9UA8rieZ35J+RvzO+kteoq8qVZLAtV1DqdISpzTAwpZ+j5uvp2
+XVv2Bhxk02HwsPipkZ+/a8JuMCJJJnouHj70tcRMXuwAr5oe4wtyMRMIqXCNkSYZ
+9VW17NcizTsX2lpY6o/fNsMvE/axjclxDr/7eH8GrIPvNg7kbYnwz4FdSyE2JlSK
+Mv0De8RisUq+JRgYv0p4RY6sdEEUfqsHeVNYCjAaD0nwcDtspac6N0mrLOzZqLSM
+QqRqQEjbUAhKfg3UivQq6g==</SignatureValue><KeyInfo><KeyValue><RSAKeyValue><Modulus>7AMdRNsptlNu5gQYRzuJo88L1DJCeT5aWoyEsCFoBLUZJReh2o74wO/q6e1X/6Dw
+eMauo515PRspJyPsTSFJxMOBuTXVBP+i/LLPY/3lehTLDlaOWBUEDF1p/hKu61DY
+alEnuSJMV/WEvT+qNSO2fUxcohBOI7zOovOgL5TRny1qQ3GikrwPPc5QaRoEv0vr
+fcve1qaeqqk/Wu263cF4l1lSYxoEMBpAN13paM1stwiJGgDQet6c3ankm/QpQZIi
+m7/1yYhTAYsOrHzFLQrJDe8i6p9jyyLb92YdCTbBxKjJDfCkC0clUJReNgkCDyKj
+ZhrFF9VkszkWFTkkkLSSlw==</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><X509Data><X509Certificate>MIIHzDCCBbSgAwIBAgIKOsFS3AABAAIKjzANBgkqhkiG9w0BAQsFADCBvzELMAkG
+A1UEBhMCQ0wxHTAbBgNVBAgTFFJlZ2lvbiBNZXRyb3BvbGl0YW5hMREwDwYDVQQH
+EwhTYW50aWFnbzEUMBIGA1UEChMLRS1DRVJUQ0hJTEUxIDAeBgNVBAsTF0F1dG9y
+aWRhZCBDZXJ0aWZpY2Fkb3JhMR4wHAYDVQQDExVFLUNFUlRDSElMRSBDQSBGRVMg
+MDIxJjAkBgkqhkiG9w0BCQEWF3NjbGllbnRlQGUtY2VydGNoaWxlLmNsMB4XDTIy
+MDcxMjE3MDk0MloXDTI1MDcxMTE3MDk0MlowgcgxCzAJBgNVBAYTAkNMMSIwIAYD
+VQQIExlNRVRST1BPTElUQU5BIERFIFNBTlRJQUdPMREwDwYDVQQHEwhTQU5USUFH
+TzEfMB0GA1UEChMWSlVBTkEgREVMIENBUk1FTiBPSkVEQTEKMAgGA1UECwwBKjEq
+MCgGA1UEAxMhSlVBTkEgREVMIENBUk1FTiBPSkVEQSBNQU5RVUlMRVBFMSkwJwYJ
+KoZIhvcNAQkBFhpPSEVSTU9TSUxMQTc3N0BIT1RNQUlMLkNPTTCCASIwDQYJKoZI
+hvcNAQEBBQADggEPADCCAQoCggEBAOwDHUTbKbZTbuYEGEc7iaPPC9QyQnk+WlqM
+hLAhaAS1GSUXodqO+MDv6untV/+g8HjGrqOdeT0bKScj7E0hScTDgbk11QT/ovyy
+z2P95XoUyw5WjlgVBAxdaf4SrutQ2GpRJ7kiTFf1hL0/qjUjtn1MXKIQTiO8zqLz
+oC+U0Z8takNxopK8Dz3OUGkaBL9L633L3tamnqqpP1rtut3BeJdZUmMaBDAaQDdd
+6WjNbLcIiRoA0HrenN2p5Jv0KUGSIpu/9cmIUwGLDqx8xS0KyQ3vIuqfY8si2/dm
+HQk2wcSoyQ3wpAtHJVCUXjYJAg8io2YaxRfVZLM5FhU5JJC0kpcCAwEAAaOCAr0w
+ggK5MIIBXwYDVR0gBIIBVjCCAVIwggFOBggrBgEEAcNSBTCCAUAwPQYIKwYBBQUH
+AgEWMWh0dHBzOi8vd3d3LmUtY2VydGNoaWxlLmNsL3BvbGl0aWNhcy15LXByYWN0
+aWNhcy8wgf4GCCsGAQUFBwICMIHxHoHuAEUAbAAgAHIAZQBzAHAAbwBuAGQAZQBy
+ACAAZQBzAHQAZQAgAGYAbwByAG0AdQBsAGEAcgBpAG8AIABlAHMAIAB1AG4AIABy
+AGUAcQB1AGkAcwBpAHQAbwAgAGkAbgBkAGkAcwBwAGUAbgBzAGEAYgBsAGUAIABw
+AGEAcgBhACAAZABhAHIAIABpAG4AaQBjAGkAbwAgAGEAbAAgAHAAcgBvAGMAZQBz
+AG8AIABkAGUAIABjAGUAcgB0AGkAZgBpAGMAYQBjAGkA8wBuAC4AIABQAG8AcwB0
+AGUAcgBpAG8AcgBtAGUAbgB0AGUALDAdBgNVHQ4EFgQUpHYhn2TnejaxLpYA12HH
+H9sJ7a0wCwYDVR0PBAQDAgTwMCMGA1UdEQQcMBqgGAYIKwYBBAHBAQGgDBYKMTA1
+NDgwODItMjAfBgNVHSMEGDAWgBR01iGz9FroLXy7WQZjQ+9ptDqTBDBABgNVHR8E
+OTA3MDWgM6Axhi9odHRwOi8vY3JsLmVjZXJ0Y2hpbGUuY2wvRS1DRVJUQ0hJTEVD
+QUZFUzAyLmNybDA9BggrBgEFBQcBAQQxMC8wLQYIKwYBBQUHMAGGIWh0dHA6Ly9v
+Y3NwZmVzLmVjZXJ0Y2hpbGUuY2wvb2NzcDA8BgkrBgEEAYI3FQcELzAtBiUrBgEE
+AYI3FQiB3dJNl9Q6homdBoeIzm+Dr8xgRYbS7AiGx8p9AgFkAgEHMCMGA1UdEgQc
+MBqgGAYIKwYBBAHBAQKgDBYKOTY5MjgxODAtNTANBgkqhkiG9w0BAQsFAAOCAgEA
+p065auYaP+GAde1pfos65rZYfbGvsRz33WTTDkjNzoketkfS4mvDZxtbtDx7C8tJ
++ddyLxI0bCYxKG7Wu5QxuWfkVAxVkrcXDSJEzpnEXG6akHx9TJIaQ/G2F6FGXcO1
+8bPGKBdkc6tM9ZQ+n/2FXFhyD2SV4HZ8iANZPRGnnntpW84f7MTS0gx0nHxVCmxi
+zkJTbdKbVqxipsErsatKozeATj26b9MPgflcGK5U4MT74/PS5BInuViI9oxYlsSt
+HdEl/lEtdsped2/It6igGcWKTUnzw7b/WCAgHjjyZQvEavMTbMol25owOF43Wlgx
+Gzm/ur6RoVUibVM9xhfCnL8cSDLpHzeU4kIGIDeHajyaVJugwInO1FBwqJ04Y0rD
+5sKRePEFdxIC+5tCGm5cZr9VkHeblKCyX0V3tdwgulnPTbumaJ9EqA1YhH0M/xVk
+bwb+il5jsPa+RQbZ3tR3Gr8UESFHJq6E2FUrWjgUhSit+ZNkBDkIueUMwFPpgVYo
+gWpSVMRpjP8HIrd3PLgJakpilnIutpUd1LcViRrTQUSIk3aBLhvNiazTR1DCLgwf
+xZO/WhAas5yVTZDonyn5DmopyCmGMovkblYgxe0ARrlOhRUumluqgi1wBbsuwxBg
+6cKJaV/80NlQI58/mNIRCTZpDinbmcb3X/jms8IIxTU=</X509Certificate></X509Data></KeyInfo></Signature></DTE>
+	</SetDTE><Signature xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo xmlns="http://www.w3.org/2000/09/xmldsig#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"><CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1"/><Reference URI="#EnlaceFactura_SetDoc"><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1"/><DigestValue>A21wtA+UyykIqIohBOld/XOhtm8=</DigestValue></Reference></SignedInfo><SignatureValue>mj4/NChKJeurtXCJDdv1miG6u2jcwVzYzLSmzu0eIvn9oIzUo/o124hA78gdaa8E
+tiuOfsW6Z35H0qGeJZYMnvMSKjaKd5EtFQG8HIwA1/EIorOtuqxXfYRLPKV3oZ6K
+TjezgIrvxAXhnM0p5+tJDQz/nhPD+KmTpp0i1HQTg8kH1T7Fo/+hveLoZeqGuN29
+sggFqg3/A1T/eCsA3EwVZTm3l914B0DHOyyY17fxB0YTXGor+BntWh2FcQVmoq1N
+o8cMHfkcBb9ce6lXpPV4Pp6A22KMKyIg7nB8WNpiecQerj6rZqqACUDuBygkkm6g
+PuxeaCuwdCaPkqb+J/1tTA==</SignatureValue><KeyInfo><KeyValue><RSAKeyValue><Modulus>7AMdRNsptlNu5gQYRzuJo88L1DJCeT5aWoyEsCFoBLUZJReh2o74wO/q6e1X/6Dw
+eMauo515PRspJyPsTSFJxMOBuTXVBP+i/LLPY/3lehTLDlaOWBUEDF1p/hKu61DY
+alEnuSJMV/WEvT+qNSO2fUxcohBOI7zOovOgL5TRny1qQ3GikrwPPc5QaRoEv0vr
+fcve1qaeqqk/Wu263cF4l1lSYxoEMBpAN13paM1stwiJGgDQet6c3ankm/QpQZIi
+m7/1yYhTAYsOrHzFLQrJDe8i6p9jyyLb92YdCTbBxKjJDfCkC0clUJReNgkCDyKj
+ZhrFF9VkszkWFTkkkLSSlw==</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><X509Data><X509Certificate>MIIHzDCCBbSgAwIBAgIKOsFS3AABAAIKjzANBgkqhkiG9w0BAQsFADCBvzELMAkG
+A1UEBhMCQ0wxHTAbBgNVBAgTFFJlZ2lvbiBNZXRyb3BvbGl0YW5hMREwDwYDVQQH
+EwhTYW50aWFnbzEUMBIGA1UEChMLRS1DRVJUQ0hJTEUxIDAeBgNVBAsTF0F1dG9y
+aWRhZCBDZXJ0aWZpY2Fkb3JhMR4wHAYDVQQDExVFLUNFUlRDSElMRSBDQSBGRVMg
+MDIxJjAkBgkqhkiG9w0BCQEWF3NjbGllbnRlQGUtY2VydGNoaWxlLmNsMB4XDTIy
+MDcxMjE3MDk0MloXDTI1MDcxMTE3MDk0MlowgcgxCzAJBgNVBAYTAkNMMSIwIAYD
+VQQIExlNRVRST1BPTElUQU5BIERFIFNBTlRJQUdPMREwDwYDVQQHEwhTQU5USUFH
+TzEfMB0GA1UEChMWSlVBTkEgREVMIENBUk1FTiBPSkVEQTEKMAgGA1UECwwBKjEq
+MCgGA1UEAxMhSlVBTkEgREVMIENBUk1FTiBPSkVEQSBNQU5RVUlMRVBFMSkwJwYJ
+KoZIhvcNAQkBFhpPSEVSTU9TSUxMQTc3N0BIT1RNQUlMLkNPTTCCASIwDQYJKoZI
+hvcNAQEBBQADggEPADCCAQoCggEBAOwDHUTbKbZTbuYEGEc7iaPPC9QyQnk+WlqM
+hLAhaAS1GSUXodqO+MDv6untV/+g8HjGrqOdeT0bKScj7E0hScTDgbk11QT/ovyy
+z2P95XoUyw5WjlgVBAxdaf4SrutQ2GpRJ7kiTFf1hL0/qjUjtn1MXKIQTiO8zqLz
+oC+U0Z8takNxopK8Dz3OUGkaBL9L633L3tamnqqpP1rtut3BeJdZUmMaBDAaQDdd
+6WjNbLcIiRoA0HrenN2p5Jv0KUGSIpu/9cmIUwGLDqx8xS0KyQ3vIuqfY8si2/dm
+HQk2wcSoyQ3wpAtHJVCUXjYJAg8io2YaxRfVZLM5FhU5JJC0kpcCAwEAAaOCAr0w
+ggK5MIIBXwYDVR0gBIIBVjCCAVIwggFOBggrBgEEAcNSBTCCAUAwPQYIKwYBBQUH
+AgEWMWh0dHBzOi8vd3d3LmUtY2VydGNoaWxlLmNsL3BvbGl0aWNhcy15LXByYWN0
+aWNhcy8wgf4GCCsGAQUFBwICMIHxHoHuAEUAbAAgAHIAZQBzAHAAbwBuAGQAZQBy
+ACAAZQBzAHQAZQAgAGYAbwByAG0AdQBsAGEAcgBpAG8AIABlAHMAIAB1AG4AIABy
+AGUAcQB1AGkAcwBpAHQAbwAgAGkAbgBkAGkAcwBwAGUAbgBzAGEAYgBsAGUAIABw
+AGEAcgBhACAAZABhAHIAIABpAG4AaQBjAGkAbwAgAGEAbAAgAHAAcgBvAGMAZQBz
+AG8AIABkAGUAIABjAGUAcgB0AGkAZgBpAGMAYQBjAGkA8wBuAC4AIABQAG8AcwB0
+AGUAcgBpAG8AcgBtAGUAbgB0AGUALDAdBgNVHQ4EFgQUpHYhn2TnejaxLpYA12HH
+H9sJ7a0wCwYDVR0PBAQDAgTwMCMGA1UdEQQcMBqgGAYIKwYBBAHBAQGgDBYKMTA1
+NDgwODItMjAfBgNVHSMEGDAWgBR01iGz9FroLXy7WQZjQ+9ptDqTBDBABgNVHR8E
+OTA3MDWgM6Axhi9odHRwOi8vY3JsLmVjZXJ0Y2hpbGUuY2wvRS1DRVJUQ0hJTEVD
+QUZFUzAyLmNybDA9BggrBgEFBQcBAQQxMC8wLQYIKwYBBQUHMAGGIWh0dHA6Ly9v
+Y3NwZmVzLmVjZXJ0Y2hpbGUuY2wvb2NzcDA8BgkrBgEEAYI3FQcELzAtBiUrBgEE
+AYI3FQiB3dJNl9Q6homdBoeIzm+Dr8xgRYbS7AiGx8p9AgFkAgEHMCMGA1UdEgQc
+MBqgGAYIKwYBBAHBAQKgDBYKOTY5MjgxODAtNTANBgkqhkiG9w0BAQsFAAOCAgEA
+p065auYaP+GAde1pfos65rZYfbGvsRz33WTTDkjNzoketkfS4mvDZxtbtDx7C8tJ
++ddyLxI0bCYxKG7Wu5QxuWfkVAxVkrcXDSJEzpnEXG6akHx9TJIaQ/G2F6FGXcO1
+8bPGKBdkc6tM9ZQ+n/2FXFhyD2SV4HZ8iANZPRGnnntpW84f7MTS0gx0nHxVCmxi
+zkJTbdKbVqxipsErsatKozeATj26b9MPgflcGK5U4MT74/PS5BInuViI9oxYlsSt
+HdEl/lEtdsped2/It6igGcWKTUnzw7b/WCAgHjjyZQvEavMTbMol25owOF43Wlgx
+Gzm/ur6RoVUibVM9xhfCnL8cSDLpHzeU4kIGIDeHajyaVJugwInO1FBwqJ04Y0rD
+5sKRePEFdxIC+5tCGm5cZr9VkHeblKCyX0V3tdwgulnPTbumaJ9EqA1YhH0M/xVk
+bwb+il5jsPa+RQbZ3tR3Gr8UESFHJq6E2FUrWjgUhSit+ZNkBDkIueUMwFPpgVYo
+gWpSVMRpjP8HIrd3PLgJakpilnIutpUd1LcViRrTQUSIk3aBLhvNiazTR1DCLgwf
+xZO/WhAas5yVTZDonyn5DmopyCmGMovkblYgxe0ARrlOhRUumluqgi1wBbsuwxBg
+6cKJaV/80NlQI58/mNIRCTZpDinbmcb3X/jms8IIxTU=</X509Certificate></X509Data></KeyInfo></Signature></EnvioDTE>

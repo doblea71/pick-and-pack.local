@@ -1,0 +1,58 @@
+
+CERTIFICACION BOLETA:
+====================
+
+01. Personalizar el sistema al Cliente que se esta certificando
+02. Los precios de los productos deben estan ingresados correctamente con y sin iva no se deben cambiar
+03. Bajar el Set de pruebas de boleta electronica ingresando con google chrome a: https://www4.sii.cl/certBolElectDteInternet/?SET=1 
+    luego autentifiquese con certificado digital, ingrese rut de la empresa, mail del proveedor y descargue el set de pruebas.
+04. Bajar Folios de boletas y notas de creditos desde https://maullin.sii.cl/cvc_cgi/dte/of_solicita_folios  ( 25 boletas y 5 notas de credito )
+05. Cargar folios de boletas y notas de credito al sistema 
+06. Limpiar sistema con http://localhost/fm/funciones/limpia_sistema.php
+07. Eliminar todos los archivos desde C:\xampplite\htdocs\fm\xml_dte\boletas
+08. Eliminar todos los archivos desde C:\xampplite\htdocs\fm\xml_dte\ncredito
+09. Eliminar todos los archivos desde C:\xampplite\htdocs\fm\xml_dte\libros
+10. Ejecutar script php localhost/fm/xml_dte/set_boleta.php ( Esto genera las 10 boletas )
+11. Generar Libro de Boletas con fecha del día
+12. Ejecutar script php localhost/fm/xml_dte/set_boleta_61.php ( El numero de folio inicial esta en localhost/fm/xml_dte/set_boleta_61.php si es que se quiere cambiar )
+13. Generar consumo de folios ( esto genera de todos los tipos de DTE )
+14. Enviar consumo de folios, luego consultarlo en https://maullin.sii.cl/cgi_dte/UPL/DTEauth?12
+15. Ejecutar script php localhost/fm/xml_dte/set_boleta_ejemplos.php
+
+16. Enviar mail a Sii_BE_Certificacion@sii.cl con XML de consumo de folios
+17. Enviar mail a Sii_BE_Certificacion@sii.cl con archivos XML y PDF de documentos Boletas y Notas de Créditos
+18. Enviar mail a Sii_BE_Certificacion@sii.cl con libro de boletas electrónicas (XML) asociado a las 10 boletas electrónicas
+19. Enviar mail a Sii_BE_Certificacion@sii.cl con 10 muestras de representaciones gráficas de Boletas Electrónicas en PDF que simulan operaciones 
+
+20. En el asunto del mail de be indicar "SET DE PRUEBAS DE BOLETA ELECTRONICA NOMBRE DE CLIENTE COMPLETO Rut: 8743537-7"
+21. Cuando sea aprobado el set, realizar la declaración de cumplimiento en el siguiente link https://www4.sii.cl/certBolElectDteInternet/
+
+
+
+
+
+
+
+CERTIFICACION BOLETA:====================
+01. Personalizar el sistema al Cliente que se esta certificando
+02. Los precios de los productos deben estan ingresados correctamente con y sin iva no se deben cambiar
+03. Bajar el Set de pruebas de boleta electronica ingresando con google chrome a: https://www4.sii.cl/certBolElectDteInternet/?SET=1 
+    luego autentifiquese con certificado digital, ingrese rut de la empresa, mail del proveedor y descargue el set de pruebas.
+04. Bajar Folios de boletas y notas de creditos desde https://maullin.sii.cl/cvc_cgi/dte/of_solicita_folios  ( 25 boletas y 5 notas de credito )
+05. Cargar folios de boletas y notas de credito al sistema 
+06. Limpiar sistema con http://localhost/fm/funciones/limpia_sistema.php
+07. Eliminar todos los archivos desde C:\xampplite\htdocs\fm\xml_dte\boletas08. Eliminar todos los archivos desde C:\xampplite\htdocs\fm\xml_dte\ncredito09. Eliminar todos los archivos desde C:\xampplite\htdocs\fm\xml_dte\libros
+10. Ejecutar script php localhost/fm/xml_dte/set_boleta.php ( Esto genera las 10 boletas )
+11. Generar Libro de Boletas con fecha del día
+12. Ejecutar script php localhost/fm/xml_dte/set_boleta_61.php ( El numero de folio inicial esta en localhost/fm/xml_dte/set_boleta_61.php si es que se quiere cambiar )
+13. Generar consumo de folios ( esto genera de todos los tipos de DTE )
+14. Enviar consumo de folios, luego consultarlo en https://maullin.sii.cl/cgi_dte/UPL/DTEauth?12
+15. Ejecutar script php localhost/fm/xml_dte/set_boleta_ejemplos.php
+
+16. Enviar mail a Sii_BE_Certificacion@sii.cl con XML de consumo de folios17. Enviar mail a Sii_BE_Certificacion@sii.cl con archivos XML y PDF de documentos Boletas y Notas de Créditos18. Enviar mail a Sii_BE_Certificacion@sii.cl con libro de boletas electrónicas (XML) asociado a las 10 boletas electrónicas19. Enviar mail a Sii_BE_Certificacion@sii.cl con 10 muestras de representaciones gráficas de Boletas Electrónicas en PDF que simulan operaciones 
+20. En el asunto del mail de be indicar "SET DE PRUEBAS DE BOLETA ELECTRONICA NOMBRE DE CLIENTE COMPLETO Rut: 8743537-7"21. Cuando sea aprobado el set, realizar la declaración de cumplimiento en el siguiente link https://www4.sii.cl/certBolElectDteInternet/
+
+
+
+
+

@@ -1,0 +1,45 @@
+
+CREATE TABLE IF NOT EXISTS `formapago` (
+  `codformapago` int(2) NOT NULL auto_increment,
+  `nombrefp` varchar(40) NOT NULL,
+  `borrado` varchar(1) NOT NULL default '0',
+  PRIMARY KEY  (`codformapago`)
+) ENGINE=MyISAM  DEFAULT CHARSET=utf8 COMMENT='Forma de pago' AUTO_INCREMENT=100 ;
+
+
+INSERT INTO `formapago` (`codformapago`, `nombrefp`, `borrado`) VALUES
+(1, 'Efectivo', '0'),
+(5, 'Tarjeta de Debito', '0'),
+(3, 'Tarjeta de Credito', '0'),
+(2, 'Cheque', '0'),
+(99, 'Credito', '0'),
+(4, 'Tarjeta Grandes Tiendas', '0');
+
+
+TABLA DE INNOVAMAK
+
+
+CREATE TABLE IF NOT EXISTS `formapago` (
+  `codformapago` int(2) NOT NULL auto_increment,
+  `nombrefp` varchar(40) NOT NULL,
+  `borrado` varchar(1) NOT NULL default '0',
+  PRIMARY KEY  (`codformapago`)
+) ENGINE=MyISAM  DEFAULT CHARSET=utf8 COMMENT='Forma de pago' AUTO_INCREMENT=100 ;
+
+--
+-- Volcar la base de datos para la tabla `formapago`
+--
+
+INSERT INTO `formapago` (`codformapago`, `nombrefp`, `borrado`) VALUES
+(0, 'Forma de Pago', '0'),
+(1, 'Efectivo', '0'),
+(5, 'Transferencia', '0'),
+(3, 'Mercado Pago', '0'),
+(2, 'Cheque', '0'),
+(99, 'Credito', '0'),
+(4, 'Getnet', '0'),
+(6, 'Transbank', '0'),
+(7, 'Webpay', '0'),
+(8, 'Sumup', '0');
+
+

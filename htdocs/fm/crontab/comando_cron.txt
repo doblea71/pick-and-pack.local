@@ -1,0 +1,1 @@
+/usr/local/bin/php /home/facture1/public_html/fm/crontab/backup_tablas.php >> /home/facture1/public_html/fm/crontab/exportar.log 2>&1

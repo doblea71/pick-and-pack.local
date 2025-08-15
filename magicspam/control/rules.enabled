@@ -1,0 +1,8 @@
+block_ip_in_addr
+check_ip_reverse_dns
+require_helo
+valid_helo_domain
+require_full_addr
+valid_ptr
+resolve_helo_domain
+check_reverse_dns_list

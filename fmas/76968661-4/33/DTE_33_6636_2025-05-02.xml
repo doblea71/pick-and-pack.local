@@ -1,0 +1,427 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<EnvioDTE xmlns="http://www.sii.cl/SiiDte" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sii.cl/SiiDte EnvioDTE_v10.xsd" version="1.0">
+<SetDTE ID="EnlaceFactura_SetDoc">
+	<Caratula version="1.0">
+		<RutEmisor>76968661-4</RutEmisor>
+		<RutEnvia>24489422-4</RutEnvia>
+		<RutReceptor>60803000-K</RutReceptor>
+		<FchResol>2014-08-22</FchResol>
+		<NroResol>80</NroResol>
+		<TmstFirmaEnv>2025-05-02T18:21:26</TmstFirmaEnv>
+		<SubTotDTE>
+			<TpoDTE>33</TpoDTE>
+			<NroDTE>1</NroDTE>
+		</SubTotDTE>
+	</Caratula>
+	<DTE version="1.0">
+<Documento ID="EnlaceFactura_T33F6636">
+	<Encabezado>
+		<IdDoc>
+			<TipoDTE>33</TipoDTE>
+			<Folio>6636</Folio>
+			<FchEmis>2025-05-02</FchEmis>
+			<FmaPago>1</FmaPago>
+			<FchCancel>2025-05-02</FchCancel>
+		<FchVenc>2025-05-02</FchVenc>
+		</IdDoc>
+		<Emisor>
+			<RUTEmisor>76968661-4</RUTEmisor>
+			<RznSoc>FERRETERIA AKILDA TEMUCO LIMITADA</RznSoc>
+			<GiroEmis>VENTA AL POR MENOR DE ARTICULOS  DE FERRETERIA Y MATERIALES DE CONSTRUCCION</GiroEmis>
+			<Acteco>475201</Acteco>
+			<CdgSIISucur>108</CdgSIISucur>
+			<DirOrigen>RODRIGUEZ 1301 LOCAL 4</DirOrigen>
+			<CmnaOrigen>TEMUCO</CmnaOrigen>
+		<CiudadOrigen>TEMUCO</CiudadOrigen>
+		</Emisor>
+		<Receptor>
+			<RUTRecep>78154863-4</RUTRecep>
+			<RznSocRecep>FERRETERIA HÉCTOR MORENO MELLA E.I.R.L</RznSocRecep>
+			<GiroRecep>FERRETERIA</GiroRecep>
+			<DirRecep>VENECIA 2116 NULL</DirRecep>
+			<CmnaRecep>TEMUCO</CmnaRecep>
+		<CiudadRecep>TEMUCO</CiudadRecep>
+		</Receptor>
+		<RUTSolicita>24489422-4</RUTSolicita>
+			<Totales>
+			<MntNeto>321578</MntNeto>
+		<TasaIVA>19</TasaIVA>
+		<IVA>61100</IVA>
+		<MntTotal>382678</MntTotal>
+		</Totales>
+	</Encabezado>
+	<Detalle>
+	<NroLinDet>1</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>TN0172</VlrCodigo>
+	</CdgItem>
+	<NmbItem>PINTURA AMARILLO LIMON TORO-NEGRO</NmbItem>
+	<DscItem>PINTURA AMARILLO LIMON TORO-NEGRO</DscItem>
+	<QtyItem>5.000</QtyItem>
+	<PrcItem>1344.540</PrcItem>
+	<MontoItem>6723</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>2</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>TN0171</VlrCodigo>
+	</CdgItem>
+	<NmbItem>PINTURA AMARILLO REY TORO-NEGRO</NmbItem>
+	<DscItem>PINTURA AMARILLO REY TORO-NEGRO</DscItem>
+	<QtyItem>5.000</QtyItem>
+	<PrcItem>1344.540</PrcItem>
+	<MontoItem>6723</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>3</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>TN0168L</VlrCodigo>
+	</CdgItem>
+	<NmbItem>PINTURA LARA TORO-NEGRO</NmbItem>
+	<DscItem>PINTURA LARA TORO-NEGRO</DscItem>
+	<QtyItem>5.000</QtyItem>
+	<PrcItem>1344.540</PrcItem>
+	<MontoItem>6723</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>4</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>TN0167</VlrCodigo>
+	</CdgItem>
+	<NmbItem>PICAPORTE 6" TORO-NEGRO</NmbItem>
+	<DscItem>PICAPORTE 6" TORO-NEGRO</DscItem>
+	<QtyItem>5.000</QtyItem>
+	<PrcItem>1344.540</PrcItem>
+	<MontoItem>6723</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>5</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>60035</VlrCodigo>
+	</CdgItem>
+	<NmbItem>PINTURA ALTA TEMPERATURA NEGRA REX</NmbItem>
+	<DscItem>PINTURA ALTA TEMPERATURA NEGRA REX</DscItem>
+	<QtyItem>6.000</QtyItem>
+	<PrcItem>2689.080</PrcItem>
+	<MontoItem>16134</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>6</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>TN0183</VlrCodigo>
+	</CdgItem>
+	<NmbItem>PINTURA ROJO TOTAL TORO-NEGRO</NmbItem>
+	<DscItem>PINTURA ROJO TOTAL TORO-NEGRO</DscItem>
+	<QtyItem>24.000</QtyItem>
+	<PrcItem>1344.540</PrcItem>
+	<MontoItem>32269</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>7</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>TN0169</VlrCodigo>
+	</CdgItem>
+	<NmbItem>PINTURA NEGRA TORO-NEGRO</NmbItem>
+	<DscItem>PINTURA NEGRA TORO-NEGRO</DscItem>
+	<QtyItem>24.000</QtyItem>
+	<PrcItem>1344.540</PrcItem>
+	<MontoItem>32269</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>8</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>TN0170</VlrCodigo>
+	</CdgItem>
+	<NmbItem>PINTURA BLANCO TORO-NEGRO</NmbItem>
+	<DscItem>PINTURA BLANCO TORO-NEGRO</DscItem>
+	<QtyItem>24.000</QtyItem>
+	<PrcItem>1344.540</PrcItem>
+	<MontoItem>32269</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>9</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>TN0176</VlrCodigo>
+	</CdgItem>
+	<NmbItem>PINTURA BLANCO MATE TORO-NEGRO</NmbItem>
+	<DscItem>PINTURA BLANCO MATE TORO-NEGRO</DscItem>
+	<QtyItem>24.000</QtyItem>
+	<PrcItem>1344.540</PrcItem>
+	<MontoItem>32269</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>10</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>TN0175</VlrCodigo>
+	</CdgItem>
+	<NmbItem>PINTURA NEGRO MATE TORO-NEGRO</NmbItem>
+	<DscItem>PINTURA NEGRO MATE TORO-NEGRO</DscItem>
+	<QtyItem>24.000</QtyItem>
+	<PrcItem>1344.540</PrcItem>
+	<MontoItem>32269</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>11</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>TN3136</VlrCodigo>
+	</CdgItem>
+	<NmbItem>BOMBIN TORO-NEGRO</NmbItem>
+	<DscItem>BOMBIN TORO-NEGRO</DscItem>
+	<QtyItem>3.000</QtyItem>
+	<PrcItem>4789.920</PrcItem>
+	<MontoItem>14370</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>12</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>14X40</VlrCodigo>
+	</CdgItem>
+	<NmbItem>PLATACHO DE MADERA GRANDE</NmbItem>
+	<DscItem>PLATACHO DE MADERA GRANDE</DscItem>
+	<QtyItem>1.000</QtyItem>
+	<PrcItem>4002.520</PrcItem>
+	<MontoItem>4003</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>13</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>12X35</VlrCodigo>
+	</CdgItem>
+	<NmbItem>PLATACHO</NmbItem>
+	<DscItem>PLATACHO</DscItem>
+	<QtyItem>10.000</QtyItem>
+	<PrcItem>3200.000</PrcItem>
+	<MontoItem>32000</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>14</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>10X30</VlrCodigo>
+	</CdgItem>
+	<NmbItem>10X30</NmbItem>
+	<DscItem>10X30</DscItem>
+	<QtyItem>10.000</QtyItem>
+	<PrcItem>2239.500</PrcItem>
+	<MontoItem>22395</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>15</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>9x25</VlrCodigo>
+	</CdgItem>
+	<NmbItem>fraguador con mangomadera</NmbItem>
+	<DscItem>fraguador con mangomadera</DscItem>
+	<QtyItem>10.000</QtyItem>
+	<PrcItem>1439.500</PrcItem>
+	<MontoItem>14395</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>16</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>MK0018</VlrCodigo>
+	</CdgItem>
+	<NmbItem>NAPOLEON 24 NEGRO MAKAWA</NmbItem>
+	<DscItem>NAPOLEON 24 NEGRO MAKAWA</DscItem>
+	<QtyItem>2.000</QtyItem>
+	<PrcItem>9605.880</PrcItem>
+	<MontoItem>19212</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>17</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>TN0956</VlrCodigo>
+	</CdgItem>
+	<NmbItem>HORQUETA 75KG TORO-NEGRO</NmbItem>
+	<DscItem>HORQUETA 75KG TORO-NEGRO</DscItem>
+	<QtyItem>4.000</QtyItem>
+	<PrcItem>3330.250</PrcItem>
+	<MontoItem>13321</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>18</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>Y00211</VlrCodigo>
+	</CdgItem>
+	<NmbItem>RASTILO 12T YTS</NmbItem>
+	<DscItem>RASTILO 12T YTS</DscItem>
+	<QtyItem>10.000</QtyItem>
+	<PrcItem>968.070</PrcItem>
+	<MontoItem>9681</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>19</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>Y00212</VlrCodigo>
+	</CdgItem>
+	<NmbItem>BARRE HOJA 22 DIENTES YTS</NmbItem>
+	<DscItem>BARRE HOJA 22 DIENTES YTS</DscItem>
+	<QtyItem>10.000</QtyItem>
+	<PrcItem>941.180</PrcItem>
+	<MontoItem>9412</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>20</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>KM2006</VlrCodigo>
+	</CdgItem>
+	<NmbItem>HACHA CON MANGO MADERA 1800G KAMASA</NmbItem>
+	<DscItem>HACHA CON MANGO MADERA 1800G KAMASA</DscItem>
+	<QtyItem>1.000</QtyItem>
+	<PrcItem>13361.340</PrcItem>
+	<MontoItem>13361</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>21</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>KM2004</VlrCodigo>
+	</CdgItem>
+	<NmbItem>HACHA CON MADERA 1250 KAMASA</NmbItem>
+	<DscItem>HACHA CON MADERA 1250 KAMASA</DscItem>
+	<QtyItem>1.000</QtyItem>
+	<PrcItem>10336.130</PrcItem>
+	<MontoItem>10336</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>22</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>TN0945</VlrCodigo>
+	</CdgItem>
+	<NmbItem>PALA PUNTA HUEVO CON MANGO METALICO NEGR</NmbItem>
+	<DscItem>PALA PUNTA HUEVO CON MANGO METALICO NEGR</DscItem>
+	<QtyItem>5.000</QtyItem>
+	<PrcItem>4117.650</PrcItem>
+	<MontoItem>20588</MontoItem>
+	</Detalle>
+	<DscRcgGlobal>
+	<NroLinDR>1</NroLinDR>
+	<TpoMov>D</TpoMov>
+	<GlosaDR>Descuento Global</GlosaDR>
+	<TpoValor>%</TpoValor>
+	<ValorDR>17.00</ValorDR>
+	</DscRcgGlobal>
+	<TED version="1.0"><DD><RE>76968661-4</RE><TD>33</TD><F>6636</F><FE>2025-05-02</FE><RR>78154863-4</RR><RSR>FERRETERIA HÉCTOR MORENO MELLA E.I.R.L</RSR><MNT>382678</MNT><IT1>PINTURA AMARILLO LIMON TORO-NEGRO</IT1><CAF version="1.0"><DA><RE>76968661-4</RE><RS>FERRETERIA AKILDA TEMUCO LIMITADA</RS><TD>33</TD><RNG><D>6099</D><H>6698</H></RNG><FA>2025-01-18</FA><RSAPK><M>1xkERHijdBjZj35HUEJipMeFqG12b8bGEzPoMdu1uz5oU+o1FnblsmOZyhWTne7/AXK8jQOrIIc6iIs4rtDTWQ==</M><E>Aw==</E></RSAPK><IDK>300</IDK></DA><FRMA algoritmo="SHA1withRSA">ExFFvk6ux2Iak9yn9yf882RyZgLNbzBXP4H4lia8u4npxTncbBM4oyhaTkbEv+zvEhNdOfbX5rY/3M60h8c3mg==</FRMA></CAF><TSTED>2025-05-02T18:21:26</TSTED></DD><FRMT algoritmo="SHA1withRSA">pAlDpWdWg2PSdyF0PeEhd+zc4oTmN7SwuSANJpyUcezRKvMc53vYiBRxQgjFkX9chKiOmEocELVam5iYJMBNUw==</FRMT></TED>
+<TmstFirma>2025-05-02T18:21:26</TmstFirma></Documento>
+<Signature xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo xmlns="http://www.w3.org/2000/09/xmldsig#"><CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1"/><Reference URI="#EnlaceFactura_T33F6636"><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1"/><DigestValue>+oZZzyf/HLrXsXyL3qg7110/OI4=</DigestValue></Reference></SignedInfo><SignatureValue>Up857mSBJg4NyW3BmXZN796LMpirR/NDc0TLfdEPe2725Vb59ynB1q+guJqhJCWf
+WOjMvi/ySgIZceVwrTn1Yd9wbImdTnQ0TzHUhAjaDMQsNOhuNRhpYTISiCvMdu1X
+S/H5jnK/No6fGNoZKUWVT0OOAjWQ9AxbHo2p1EDYW7oIWXB8naHG5CWAgVM/4HBj
+5lHYRNM8IsYE/3t+8HkWWmWdqzivyl6LUmI7OCKkk7TBOe7mNCujxQEPMvXa48kI
+Fy3somy1uoh0BDi4wSHziwjVnD9bIiLIlgTv05Ke9RGIpaqZqvqwX4mP8austPTz
+Ih0/5tG8yB/72UtUr5BdUQ==</SignatureValue><KeyInfo><KeyValue><RSAKeyValue><Modulus>r6YdCaNTJEpeWdfW8ZWANpyq5ZFFJ6sPoss8logJnKj3v0bIxUxOOc0W5Kky0I+0
+a8BraAD0Kw5Yu3yRPsgEFnTTxt0TrGFjxe0PlClQJDOuZIzLlfEE/Qw1IZLEhpzy
+CXkHJk00Ta7KYz5rVeXZhBiC3fxYUno9GB+srPbBT3ayLbAoF7mG1QEdgASrjlrV
+3iLyTMJ0e9U5xKr1Rnl7EsqpbWERmvf+ebojMizhNIC7qE+mmDYPxQvsSgL7KMJp
+l45sG9+BIxVJ/sMU51PEFpPT2n/kXFx7MjIy6AZDReZTyF5bDGRd8RxUY7uq7F9g
+qUAPnq6Jiid+utMuxvpYHw==</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><X509Data><X509Certificate>MIIHoTCCBYmgAwIBAgIKZ3La/AABAAXpNjANBgkqhkiG9w0BAQsFADCBvzELMAkG
+A1UEBhMCQ0wxHTAbBgNVBAgTFFJlZ2lvbiBNZXRyb3BvbGl0YW5hMREwDwYDVQQH
+EwhTYW50aWFnbzEUMBIGA1UEChMLRS1DRVJUQ0hJTEUxIDAeBgNVBAsTF0F1dG9y
+aWRhZCBDZXJ0aWZpY2Fkb3JhMR4wHAYDVQQDExVFLUNFUlRDSElMRSBDQSBGRVMg
+MDIxJjAkBgkqhkiG9w0BCQEWF3NjbGllbnRlQGUtY2VydGNoaWxlLmNsMB4XDTIz
+MDUxNTE1NTkzMFoXDTI2MDUxNDE1NTkzMFowgZ0xCzAJBgNVBAYTAkNMMRYwFAYD
+VQQIDA1MQSBBUkFVQ0FOw41BMRAwDgYDVQQHDAdDQVVUw41OMRUwEwYDVQQKEwxa
+SElST05HIFlBTkcxCjAIBgNVBAsMASoxFjAUBgNVBAMTDVpISVJPTkcgWUFORyAx
+KTAnBgkqhkiG9w0BCQEWGk9TQ0FSUElaQVJST0NSVVpAR01BSUwuQ09NMIIBIjAN
+BgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAr6YdCaNTJEpeWdfW8ZWANpyq5ZFF
+J6sPoss8logJnKj3v0bIxUxOOc0W5Kky0I+0a8BraAD0Kw5Yu3yRPsgEFnTTxt0T
+rGFjxe0PlClQJDOuZIzLlfEE/Qw1IZLEhpzyCXkHJk00Ta7KYz5rVeXZhBiC3fxY
+Uno9GB+srPbBT3ayLbAoF7mG1QEdgASrjlrV3iLyTMJ0e9U5xKr1Rnl7EsqpbWER
+mvf+ebojMizhNIC7qE+mmDYPxQvsSgL7KMJpl45sG9+BIxVJ/sMU51PEFpPT2n/k
+XFx7MjIy6AZDReZTyF5bDGRd8RxUY7uq7F9gqUAPnq6Jiid+utMuxvpYHwIDAQAB
+o4ICvTCCArkwggFfBgNVHSAEggFWMIIBUjCCAU4GCCsGAQQBw1IFMIIBQDA9Bggr
+BgEFBQcCARYxaHR0cHM6Ly93d3cuZS1jZXJ0Y2hpbGUuY2wvcG9saXRpY2FzLXkt
+cHJhY3RpY2FzLzCB/gYIKwYBBQUHAgIwgfEege4ARQBsACAAcgBlAHMAcABvAG4A
+ZABlAHIAIABlAHMAdABlACAAZgBvAHIAbQB1AGwAYQByAGkAbwAgAGUAcwAgAHUA
+bgAgAHIAZQBxAHUAaQBzAGkAdABvACAAaQBuAGQAaQBzAHAAZQBuAHMAYQBiAGwA
+ZQAgAHAAYQByAGEAIABkAGEAcgAgAGkAbgBpAGMAaQBvACAAYQBsACAAcAByAG8A
+YwBlAHMAbwAgAGQAZQAgAGMAZQByAHQAaQBmAGkAYwBhAGMAaQDzAG4ALgAgAFAA
+bwBzAHQAZQByAGkAbwByAG0AZQBuAHQAZQAsMB0GA1UdDgQWBBTqG/b4/R7l9oCH
+UgFgo6S8fQ7nGzALBgNVHQ8EBAMCBPAwIwYDVR0RBBwwGqAYBggrBgEEAcEBAaAM
+FgoyNDQ4OTQyMi00MB8GA1UdIwQYMBaAFHTWIbP0WugtfLtZBmND72m0OpMEMEAG
+A1UdHwQ5MDcwNaAzoDGGL2h0dHA6Ly9jcmwuZWNlcnRjaGlsZS5jbC9FLUNFUlRD
+SElMRUNBRkVTMDIuY3JsMD0GCCsGAQUFBwEBBDEwLzAtBggrBgEFBQcwAYYhaHR0
+cDovL29jc3BmZXMuZWNlcnRjaGlsZS5jbC9vY3NwMDwGCSsGAQQBgjcVBwQvMC0G
+JSsGAQQBgjcVCIHd0k2X1DqGiZ0Gh4jOb4OvzGBFhtLsCIbHyn0CAWQCAQcwIwYD
+VR0SBBwwGqAYBggrBgEEAcEBAqAMFgo5NjkyODE4MC01MA0GCSqGSIb3DQEBCwUA
+A4ICAQAunnW70FbzTaeZsLiwV7nPmvJojQ6CTOdD0AtUMR11hgw04ssKRKyupWzZ
++kptWCtN/iUxyJY0OTeU1Maol8YVvmKNnzC41juMAUTVilY52xwvHJg7hgAI73h3
+Y6YhgTCnk2vKx33Cy8o/lHOgcw8qm/qPvAYKHKSBksLCEuCahgHE1HxlJCUku7KU
+5qj0Zf5OP4hrNAHQIDXJgG/Xn8X2Qn0n1DLdQDKeGzpzcd7OrnjKw/vd/UUYzM1s
+NSPaImTciJWGv4pbyeUcxVl/jMhKJYN7r/OaPVNWOhN1j7lksoP7LmWzKFqBeg0+
+zUdXQNSlfXK3x2TV3cIufrGj6E50UtgdYsDmwgR8Fwvkq9D2DrxX+12DaY4LQoMm
+Y2VVi3mkPbRy6kYeeHwG0F3/s+a3ShVHw/+zuz0iGLXBd5p+hGoCu+ZUV2a6rWIE
+jDPrQe6qpW6e/hnPUKCVxI3f6EfV2T2IvtUB4SU6Y8q0hvQJdsFY/gDP05DykSh4
+AoAohiTUl3tQfkJ2agh6/UHaLyMVEX0PHDFFxaKrNCwcD4XZyXIF0/zs25kZs7fE
+vbQqhGwNwVMF/uBh7wVieBBdLKvjrm2lSPSybEWTxBmce5p/lI4LJjSQQP4m+s6n
+t0hC3OOjeepsgW2UOUY7sX8S6KOi3Z1gGb0EBhj2nDNW64tRtA==</X509Certificate></X509Data></KeyInfo></Signature></DTE>
+	</SetDTE><Signature xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo xmlns="http://www.w3.org/2000/09/xmldsig#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"><CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1"/><Reference URI="#EnlaceFactura_SetDoc"><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1"/><DigestValue>wpEe5uNsmYB5MOJzNJBEj/Xj/Pg=</DigestValue></Reference></SignedInfo><SignatureValue>E8keGjpUe1YeiHVsGe0Y4uAFuVoJzBGjFRDAtuBA1g6BBAOfd52jI2NeRyiB2SW2
+ZdqKOmOWln3EB/P1mzp3wi21K+imQEib7SXQAeM5dnRgDHfiQURGRD3Pj/SK6oQ3
+USln/ixOtIh7okypF7YV6VNA1wXbVk3zHwyYkotRIBclE/TJXHNJX7vUl0AEAXel
+43vc5OVeBMep5bhd7H6DzhXua2dvkdYmtc+NuOj3G0RJefmt6BlMJV3PR2o+0NIc
+oxcpY+eaeV/9xHoWK9kwWCNGU5PhxTAAONBrdseVd7EfS7OjF90GN40siohV2GkD
+T/k5IUyzQdpJYE+/KxQ2Hw==</SignatureValue><KeyInfo><KeyValue><RSAKeyValue><Modulus>r6YdCaNTJEpeWdfW8ZWANpyq5ZFFJ6sPoss8logJnKj3v0bIxUxOOc0W5Kky0I+0
+a8BraAD0Kw5Yu3yRPsgEFnTTxt0TrGFjxe0PlClQJDOuZIzLlfEE/Qw1IZLEhpzy
+CXkHJk00Ta7KYz5rVeXZhBiC3fxYUno9GB+srPbBT3ayLbAoF7mG1QEdgASrjlrV
+3iLyTMJ0e9U5xKr1Rnl7EsqpbWERmvf+ebojMizhNIC7qE+mmDYPxQvsSgL7KMJp
+l45sG9+BIxVJ/sMU51PEFpPT2n/kXFx7MjIy6AZDReZTyF5bDGRd8RxUY7uq7F9g
+qUAPnq6Jiid+utMuxvpYHw==</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><X509Data><X509Certificate>MIIHoTCCBYmgAwIBAgIKZ3La/AABAAXpNjANBgkqhkiG9w0BAQsFADCBvzELMAkG
+A1UEBhMCQ0wxHTAbBgNVBAgTFFJlZ2lvbiBNZXRyb3BvbGl0YW5hMREwDwYDVQQH
+EwhTYW50aWFnbzEUMBIGA1UEChMLRS1DRVJUQ0hJTEUxIDAeBgNVBAsTF0F1dG9y
+aWRhZCBDZXJ0aWZpY2Fkb3JhMR4wHAYDVQQDExVFLUNFUlRDSElMRSBDQSBGRVMg
+MDIxJjAkBgkqhkiG9w0BCQEWF3NjbGllbnRlQGUtY2VydGNoaWxlLmNsMB4XDTIz
+MDUxNTE1NTkzMFoXDTI2MDUxNDE1NTkzMFowgZ0xCzAJBgNVBAYTAkNMMRYwFAYD
+VQQIDA1MQSBBUkFVQ0FOw41BMRAwDgYDVQQHDAdDQVVUw41OMRUwEwYDVQQKEwxa
+SElST05HIFlBTkcxCjAIBgNVBAsMASoxFjAUBgNVBAMTDVpISVJPTkcgWUFORyAx
+KTAnBgkqhkiG9w0BCQEWGk9TQ0FSUElaQVJST0NSVVpAR01BSUwuQ09NMIIBIjAN
+BgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAr6YdCaNTJEpeWdfW8ZWANpyq5ZFF
+J6sPoss8logJnKj3v0bIxUxOOc0W5Kky0I+0a8BraAD0Kw5Yu3yRPsgEFnTTxt0T
+rGFjxe0PlClQJDOuZIzLlfEE/Qw1IZLEhpzyCXkHJk00Ta7KYz5rVeXZhBiC3fxY
+Uno9GB+srPbBT3ayLbAoF7mG1QEdgASrjlrV3iLyTMJ0e9U5xKr1Rnl7EsqpbWER
+mvf+ebojMizhNIC7qE+mmDYPxQvsSgL7KMJpl45sG9+BIxVJ/sMU51PEFpPT2n/k
+XFx7MjIy6AZDReZTyF5bDGRd8RxUY7uq7F9gqUAPnq6Jiid+utMuxvpYHwIDAQAB
+o4ICvTCCArkwggFfBgNVHSAEggFWMIIBUjCCAU4GCCsGAQQBw1IFMIIBQDA9Bggr
+BgEFBQcCARYxaHR0cHM6Ly93d3cuZS1jZXJ0Y2hpbGUuY2wvcG9saXRpY2FzLXkt
+cHJhY3RpY2FzLzCB/gYIKwYBBQUHAgIwgfEege4ARQBsACAAcgBlAHMAcABvAG4A
+ZABlAHIAIABlAHMAdABlACAAZgBvAHIAbQB1AGwAYQByAGkAbwAgAGUAcwAgAHUA
+bgAgAHIAZQBxAHUAaQBzAGkAdABvACAAaQBuAGQAaQBzAHAAZQBuAHMAYQBiAGwA
+ZQAgAHAAYQByAGEAIABkAGEAcgAgAGkAbgBpAGMAaQBvACAAYQBsACAAcAByAG8A
+YwBlAHMAbwAgAGQAZQAgAGMAZQByAHQAaQBmAGkAYwBhAGMAaQDzAG4ALgAgAFAA
+bwBzAHQAZQByAGkAbwByAG0AZQBuAHQAZQAsMB0GA1UdDgQWBBTqG/b4/R7l9oCH
+UgFgo6S8fQ7nGzALBgNVHQ8EBAMCBPAwIwYDVR0RBBwwGqAYBggrBgEEAcEBAaAM
+FgoyNDQ4OTQyMi00MB8GA1UdIwQYMBaAFHTWIbP0WugtfLtZBmND72m0OpMEMEAG
+A1UdHwQ5MDcwNaAzoDGGL2h0dHA6Ly9jcmwuZWNlcnRjaGlsZS5jbC9FLUNFUlRD
+SElMRUNBRkVTMDIuY3JsMD0GCCsGAQUFBwEBBDEwLzAtBggrBgEFBQcwAYYhaHR0
+cDovL29jc3BmZXMuZWNlcnRjaGlsZS5jbC9vY3NwMDwGCSsGAQQBgjcVBwQvMC0G
+JSsGAQQBgjcVCIHd0k2X1DqGiZ0Gh4jOb4OvzGBFhtLsCIbHyn0CAWQCAQcwIwYD
+VR0SBBwwGqAYBggrBgEEAcEBAqAMFgo5NjkyODE4MC01MA0GCSqGSIb3DQEBCwUA
+A4ICAQAunnW70FbzTaeZsLiwV7nPmvJojQ6CTOdD0AtUMR11hgw04ssKRKyupWzZ
++kptWCtN/iUxyJY0OTeU1Maol8YVvmKNnzC41juMAUTVilY52xwvHJg7hgAI73h3
+Y6YhgTCnk2vKx33Cy8o/lHOgcw8qm/qPvAYKHKSBksLCEuCahgHE1HxlJCUku7KU
+5qj0Zf5OP4hrNAHQIDXJgG/Xn8X2Qn0n1DLdQDKeGzpzcd7OrnjKw/vd/UUYzM1s
+NSPaImTciJWGv4pbyeUcxVl/jMhKJYN7r/OaPVNWOhN1j7lksoP7LmWzKFqBeg0+
+zUdXQNSlfXK3x2TV3cIufrGj6E50UtgdYsDmwgR8Fwvkq9D2DrxX+12DaY4LQoMm
+Y2VVi3mkPbRy6kYeeHwG0F3/s+a3ShVHw/+zuz0iGLXBd5p+hGoCu+ZUV2a6rWIE
+jDPrQe6qpW6e/hnPUKCVxI3f6EfV2T2IvtUB4SU6Y8q0hvQJdsFY/gDP05DykSh4
+AoAohiTUl3tQfkJ2agh6/UHaLyMVEX0PHDFFxaKrNCwcD4XZyXIF0/zs25kZs7fE
+vbQqhGwNwVMF/uBh7wVieBBdLKvjrm2lSPSybEWTxBmce5p/lI4LJjSQQP4m+s6n
+t0hC3OOjeepsgW2UOUY7sX8S6KOi3Z1gGb0EBhj2nDNW64tRtA==</X509Certificate></X509Data></KeyInfo></Signature></EnvioDTE>

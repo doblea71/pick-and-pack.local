@@ -1,0 +1,131 @@
+
+<div class="container mt-4">
+    <h2 class="text-center">PUNTO DE VENTA FACTUREMAS</h2>
+    <div class="card p-3 shadow">
+        <form id="pos-form">
+
+            <div class="row mb-3">
+                <div class="col-md-5">
+                    <input type="checkbox" id="venta_rapida" class="form-check-input">&nbsp;&nbsp;<label>Venta rapida</label>
+                    <input type="text" id="cliente_busqueda" class="form-control" placeholder="Buscar Cliente por RUT o Nombre">
+                    <div id="cliente_sugerencias" class="list-group mt-1" style="max-height: 200px; overflow-y: auto; display: none;"></div>
+                    <input type="hidden" id="cliente" value="0">
+                </div>
+                <div class="col-md-1">
+                    <label></label>
+                    <button type="button" id="limpiar_cliente" class="btn btn-warning form-control">
+                        Limpiar
+                    </button>
+                </div>
+                <div class="col-md-2">
+                    <label>RUT</label>
+                    <input type="text" id="rut" class="form-control">
+                </div>
+                <div class="col-md-2">
+                    <label>Pedido</label>
+                    <input type="text" id="pedido" class="form-control">
+                </div>
+                <div class="col-md-2">
+                    <label>Fecha</label>
+                    <input type="date" id="fecha_documento" class="form-control">
+                </div>
+                <div class="col-md-6">
+                    <label>Dirección</label>
+                    <input type="text" id="direccion" class="form-control" >
+                </div>
+
+                <div class="col-md-6">
+                    <label>Razón Social (Nombre)</label>
+                    <input type="text" id="razon_social" class="form-control" >
+                </div>
+                <div class="col-md-3">
+                    <label>Comuna</label>
+                    <input type="text" id="comuna" class="form-control" >
+                </div>
+                <div class="col-md-3">
+                    <label>Ciudad</label>
+                    <input type="text" id="ciudad" class="form-control" >
+                </div>
+                <div class="col-md-6">
+                    <label>Giro</label>
+                    <input type="text" id="giro" class="form-control" >
+                </div>
+                <div class="col-md-3">
+                    <label>Correo Electrónico</label>
+                    <input type="text" id="email" class="form-control" >
+                </div>
+                <div class="col-md-3">
+                    <label>Celular</label>
+                    <input type="text" id="celular" class="form-control" >
+                </div>
+                <div class="col-md-2">
+                    <label>Tipo Documento</label>
+                    <select id="tipodoc" class="form-select">
+                        <option value=39 >Boleta</option>
+                        <option value=33 >Factura</option>
+                        <option value=99 >Pedido</option>
+                    </select>
+                </div>
+                <div class="col-md-2">
+                    <label>Método de Pago</label>
+                    <select id="metodo_pago" class="form-select">
+                        <option value="efectivo">Efectivo</option>
+                        <option value="tarjeta">Tarjeta</option>
+                        <option value="transferencia">Transferencia</option>
+                    </select>
+                </div>
+                <div class="col-md-2">
+                    <label></label>
+                    <button type="button" id="guardar_cliente" class="btn btn-primary form-control">
+                        Guardar Cliente
+                    </button>
+                </div>
+            </div>
+
+            <div class="input-group mb-3">
+                <input type="text" id="producto_busqueda" class="form-control" placeholder="Busque por Código de Barras / SKU / Descripción">
+                <div id="producto_sugerencias" class="list-group mt-1" style="max-height: 200px; overflow-y: auto; display: none;"></div>
+                <input type="hidden" id="codigo_producto" value="">
+            </div>
+            
+            <table class="table table-striped">
+                <thead>
+                    <tr>
+                        <th>#</th> <!-- Nueva columna para el índice -->
+                        <th>Producto</th>
+                        <th>Cantidad</th>
+                        <th>Neto</th>
+                        <th>Con IVA</th>
+                        <th>Total</th>
+                    </tr>
+                </thead>
+                <tbody id="lista_productos">
+                    <!-- Productos agregados dinámicamente -->
+                </tbody>
+            </table>
+             
+            <div class="d-flex justify-content-between">
+                <button type="button" id="procesar_venta" class="btn btn-success">CONFIRMA</button>
+                <div class="text-end w-50">
+                    <div class="row align-items-center gx-1">
+                        <div class="col-6 text-start pe-3"><h5>Descuento (%):</h5></div>
+                        <div class="col-6 text-end"><input type="number" id="descuento" class="form-control w-75 d-inline" value="0" min="0" max="100"></div>
+                    </div>
+                    <div class="row align-items-center gx-1">
+                        <div class="col-6 text-start pe-3"><h5>Neto:</h5></div>
+                        <div class="col-6 text-end"><span id="neto">$0</span></div>
+                    </div>
+                    <div class="row align-items-center gx-1">
+                        <div class="col-6 text-start pe-3"><h5>IVA (19%):</h5></div>
+                        <div class="col-6 text-end"><span id="iva">$0</span></div>
+                    </div>
+                    <div class="row align-items-center gx-1">
+                        <div class="col-6 text-start pe-3"><h4>Total con IVA:</h4></div>
+                        <div class="col-6 text-end"><h4><span id="total">$0</span></h4></div>
+                    </div>
+                </div>
+            </div>
+            
+        </form>
+    </div>
+</div>

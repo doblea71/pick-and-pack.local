@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Informe de Caja - 2025-06-09</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: -apple-system, BlinkMacSystemFont, sans-serif; }
+        body { background: #f5f7fa; color: #333; line-height: 1.5; padding: 10px; }
+        .informe { max-width: 100%; background: white; border-radius: 12px; box-shadow: 0 2px 10px rgba(0,0,0,0.05); overflow: hidden; }
+        .header { background: #2c3e50; color: white; padding: 15px; text-align: center; }
+        .header h1 { font-size: 20px; font-weight: 600; margin-bottom: 5px; }
+        .header p { font-size: 17px; opacity: 0.9; }
+        .empresa { padding: 15px; border-bottom: 1px solid #eee; text-align: center; }
+        .empresa h2 { font-size: 18px; font-weight: 600; color: #2c3e50; margin-bottom: 3px; }
+        .empresa p { font-size: 13px; color: #666; }
+        .resumen { padding: 15px; }
+        .resumen h3 { font-size: 15px; color: #2c3e50; margin-bottom: 10px; border-bottom: 1px solid #eee; padding-bottom: 5px; }
+        .total-row { display: flex; justify-content: space-between; padding: 8px 0; }
+        .total-row.total-final { font-weight: 600; border-top: 1px solid #eee; margin-top: 5px; }
+        .movimientos { padding: 0 15px; }
+        .movimiento { border-bottom: 1px solid #f0f0f0; padding: 10px 0; }
+        .movimiento:last-child { border-bottom: none; }
+        .mov-header { display: flex; justify-content: space-between; font-weight: 500; margin-bottom: 3px; }
+        .mov-detalle { display: flex; justify-content: space-between; font-size: 13px; color: #666; }
+        .fp-item { display: flex; justify-content: space-between; padding: 8px 0; }
+        .footer { padding: 15px; text-align: center; font-size: 12px; color: #999; border-top: 1px solid #eee; }
+        .badge { display: inline-block; padding: 2px 6px; border-radius: 4px; font-size: 12px; }
+        .badge-ingreso { background: #27ae60; color: white; }
+        .badge-egreso { background: #e74c3c; color: white; }
+        .moneda::before { content: '$'; }
+
+        .moneda {
+            font-family: monospace;
+            font-size: 1.0em; /* Tamaño aumentado */
+        }
+        .ingreso {
+            color: #27ae60; /* Verde para ingresos */
+            font-weight: 500;
+        }
+        .egreso {
+            color: #e74c3c; /* Rojo para egresos */
+            font-weight: 500;
+        }
+
+        /* Agregar al CSS existente */
+        .movimiento:nth-child(odd) {
+            background-color: #f9f9f9; /* Color tenue para filas impares */
+            background-color:rgb(250, 247, 239); /* Color tenue para filas impares */
+        }
+        .movimiento:nth-child(even) {
+            background-color: #ffffff; /* Color base para filas pares */
+        }
+        .movimiento {
+            transition: background-color 0.3s ease; /* Efecto suave al pasar el mouse */
+        }
+        .movimiento:hover {
+            background-color:rgb(151, 187, 227); /* Color al pasar el mouse */
+        }
+
+        .fp-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+            font-size: 14px;
+        }
+
+        .fp-table th {
+            background-color: #2c3e50;
+            color: white;
+            padding: 8px;
+            text-align: left;
+        }
+
+        .fp-table td {
+            padding: 8px;
+            border-bottom: 1px solid #eee;
+        }
+
+        .fp-table tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+
+        .fp-table .moneda {
+            text-align: right;
+            font-family: monospace;
+        }
+
+        .fp-table .text-center {
+            text-align: center;
+        }
+
+        .fp-totals {
+            font-weight: bold;
+            background-color: #f0f0f0 !important;
+        }
+       
+        .formas-pago { padding: 15px; margin-top: 10px; }
+
+        /* Si usas Bootstrap: */
+        .text-right {
+            text-align: right;
+        }
+
+        /* Si usas CSS personalizado: */
+        .fp-table th.text-right {
+            text-align: right;
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="informe">
+        <div class="header">
+            <h1>INFORME DE CAJA</h1>
+            <p>2025-06-09 • Fernando Montes</p>
+        </div>
+        
+        <div class="empresa">
+            <h2>FERRETERIA MONTES SPA</h2>
+            <p>CHISCAIHUE LOTE 8 C, RIO BUENO, OSORNO</p>
+            <p>+56954103191</p>
+        </div>
+       
+        <div class="movimientos">
+            <h3>MOVIMIENTOS (10)</h3>    <div class="movimiento fila-par">
+        <div class="mov-header">
+            <span>09:07 • Doc 99-1757</span>
+            <span class="badge badge-ingreso">Ingreso</span>
+        </div>
+        <div class="mov-detalle">
+            <span>ATENCION RAPIDA</span>
+            <span class="moneda">1.000</span>
+        </div>
+    </div>    <div class="movimiento fila-impar">
+        <div class="mov-header">
+            <span>09:17 • Doc 39-57205</span>
+            <span class="badge badge-ingreso">Ingreso</span>
+        </div>
+        <div class="mov-detalle">
+            <span>ATENCION RAPIDA</span>
+            <span class="moneda">10.650</span>
+        </div>
+    </div>    <div class="movimiento fila-par">
+        <div class="mov-header">
+            <span>09:24 • Doc 99-1760</span>
+            <span class="badge badge-ingreso">Ingreso</span>
+        </div>
+        <div class="mov-detalle">
+            <span>ATENCION RAPIDA</span>
+            <span class="moneda">1.600</span>
+        </div>
+    </div>    <div class="movimiento fila-impar">
+        <div class="mov-header">
+            <span>09:34 • Doc 99-1762</span>
+            <span class="badge badge-ingreso">Ingreso</span>
+        </div>
+        <div class="mov-detalle">
+            <span>ATENCION RAPIDA</span>
+            <span class="moneda">7.700</span>
+        </div>
+    </div>    <div class="movimiento fila-par">
+        <div class="mov-header">
+            <span>09:35 • Doc 99-1763</span>
+            <span class="badge badge-ingreso">Ingreso</span>
+        </div>
+        <div class="mov-detalle">
+            <span>ATENCION RAPIDA</span>
+            <span class="moneda">9.900</span>
+        </div>
+    </div>    <div class="movimiento fila-impar">
+        <div class="mov-header">
+            <span>09:41 • Doc 33-13015</span>
+            <span class="badge badge-ingreso">Ingreso</span>
+        </div>
+        <div class="mov-detalle">
+            <span>T Y O CONSTRUCCIONES ZACARIAS SEGUNDO OJEDA G</span>
+            <span class="moneda">12.000</span>
+        </div>
+    </div>    <div class="movimiento fila-par">
+        <div class="mov-header">
+            <span>09:43 • Doc 99-1762</span>
+            <span class="badge badge-ingreso">Ingreso</span>
+        </div>
+        <div class="mov-detalle">
+            <span>ATENCION RAPIDA</span>
+            <span class="moneda">3.200</span>
+        </div>
+    </div>    <div class="movimiento fila-impar">
+        <div class="mov-header">
+            <span>09:46 • Doc 99-1764</span>
+            <span class="badge badge-ingreso">Ingreso</span>
+        </div>
+        <div class="mov-detalle">
+            <span>ATENCION RAPIDA</span>
+            <span class="moneda">2.500</span>
+        </div>
+    </div>    <div class="movimiento fila-par">
+        <div class="mov-header">
+            <span>09:47 • Doc 99-1767</span>
+            <span class="badge badge-ingreso">Ingreso</span>
+        </div>
+        <div class="mov-detalle">
+            <span>ATENCION RAPIDA</span>
+            <span class="moneda">2.000</span>
+        </div>
+    </div>    <div class="movimiento fila-impar">
+        <div class="mov-header">
+            <span>09:48 • Doc 99-1763</span>
+            <span class="badge badge-ingreso">Ingreso</span>
+        </div>
+        <div class="mov-detalle">
+            <span>ATENCION RAPIDA</span>
+            <span class="moneda">800</span>
+        </div>
+    </div>    </div>
+
+    <div class="formas-pago">
+        <h3>RESUMEN GENERAL</h3>
+        <div class="total-row">
+            <span>Total Ingresos:</span>
+            <span class="moneda ingreso">51.350</span>
+        </div>
+        <div class="total-row">
+            <span>Total Egresos:</span>
+            <span class="moneda egreso">0</span>
+        </div>
+        <div class="total-row total-final">
+            <span>Saldo Final:</span>
+            <span class="moneda">51.350</span>
+        </div>
+    </div>
+    
+    <div class="formas-pago">
+        <h3>FORMAS DE PAGO</h3>
+        <table class="fp-table">
+            <thead>
+                <tr>
+                    <th>F. de Pago</th>
+                    <th class="text-center">+</th>
+                    <th class="text-center">-</th>
+                    <th class="text-right">Ingresos</th>
+                    <th class="text-right">Gastos</th>
+                </tr>
+            </thead>
+            <tbody>                        <tr>
+                            <td>EFECTIVO</td>
+                            <td class="text-center">8</td>
+                            <td class="text-center">0</td>
+                            <td class="moneda ingreso">28.700</td>
+                            <td class="moneda egreso">0</td>
+                        </tr>                        <tr>
+                            <td>T.DÉBITO</td>
+                            <td class="text-center">1</td>
+                            <td class="text-center">0</td>
+                            <td class="moneda ingreso">10.650</td>
+                            <td class="moneda egreso">0</td>
+                        </tr>                        <tr>
+                            <td>TRANSFER.</td>
+                            <td class="text-center">1</td>
+                            <td class="text-center">0</td>
+                            <td class="moneda ingreso">12.000</td>
+                            <td class="moneda egreso">0</td>
+                        </tr>                    <tr class="fp-totals">
+                        <td>TOTALES</td>
+                        <td class="text-center">10</td>
+                        <td class="text-center">0</td>
+                        <td class="moneda ingreso">51.350</td>
+                        <td class="moneda egreso">0</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+</body>
+</html>

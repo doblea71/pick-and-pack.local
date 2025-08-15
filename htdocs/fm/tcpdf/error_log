@@ -1,0 +1,41 @@
+[24-Apr-2025 14:58:58 America/Santiago] PHP Fatal error:  Uncaught Error: Call to undefined method TCPDF::serializeTCPDFtagParameters() in /home/facture1/public_html/fm/tcpdf/pedido_pdf.php:189
+Stack trace:
+#0 /home/facture1/public_html/fm/tcpdf/pedido_pdf.php(4): imprime_ticket_pdf(30, 1)
+#1 {main}
+  thrown in /home/facture1/public_html/fm/tcpdf/pedido_pdf.php on line 189
+[24-Apr-2025 15:00:09 America/Santiago] PHP Fatal error:  Uncaught Error: Call to undefined method TCPDF::serializeTCPDFtagParameters() in /home/facture1/public_html/fm/tcpdf/pedido_pdf.php:188
+Stack trace:
+#0 /home/facture1/public_html/fm/tcpdf/pedido_pdf.php(4): imprime_ticket_pdf(30, 1)
+#1 {main}
+  thrown in /home/facture1/public_html/fm/tcpdf/pedido_pdf.php on line 188
+[24-Apr-2025 15:01:18 America/Santiago] PHP Fatal error:  Uncaught Error: Call to undefined method TCPDF::serializeTCPDFtagParameters() in /home/facture1/public_html/fm/tcpdf/pedido_pdf.php:194
+Stack trace:
+#0 /home/facture1/public_html/fm/tcpdf/pedido_pdf.php(4): imprime_ticket_pdf(30, 1)
+#1 {main}
+  thrown in /home/facture1/public_html/fm/tcpdf/pedido_pdf.php on line 194
+[24-Apr-2025 15:03:01 America/Santiago] PHP Fatal error:  Uncaught Error: Call to undefined method TCPDF::serializeTCPDFtagParameters() in /home/facture1/public_html/fm/tcpdf/pedido_pdf.php:198
+Stack trace:
+#0 /home/facture1/public_html/fm/tcpdf/pedido_pdf.php(4): imprime_ticket_pdf(30, 1)
+#1 {main}
+  thrown in /home/facture1/public_html/fm/tcpdf/pedido_pdf.php on line 198
+[24-Apr-2025 15:04:15 America/Santiago] PHP Fatal error:  Uncaught Error: Call to undefined method TCPDF::serializeTCPDFtagParameters() in /home/facture1/public_html/fm/tcpdf/pedido_pdf.php:201
+Stack trace:
+#0 /home/facture1/public_html/fm/tcpdf/pedido_pdf.php(4): imprime_ticket_pdf(30, 1)
+#1 {main}
+  thrown in /home/facture1/public_html/fm/tcpdf/pedido_pdf.php on line 201
+[24-Apr-2025 15:04:47 America/Santiago] PHP Fatal error:  Uncaught Error: Call to undefined method TCPDF::serializeTCPDFtagParameters() in /home/facture1/public_html/fm/tcpdf/pedido_pdf.php:205
+Stack trace:
+#0 /home/facture1/public_html/fm/tcpdf/pedido_pdf.php(4): imprime_ticket_pdf(30, 1)
+#1 {main}
+  thrown in /home/facture1/public_html/fm/tcpdf/pedido_pdf.php on line 205
+[24-Apr-2025 15:05:24 America/Santiago] PHP Fatal error:  Uncaught Error: Call to undefined method TCPDF::serializeTCPDFtagParameters() in /home/facture1/public_html/fm/tcpdf/pedido_pdf.php:205
+Stack trace:
+#0 /home/facture1/public_html/fm/tcpdf/pedido_pdf.php(4): imprime_ticket_pdf(30, 1)
+#1 {main}
+  thrown in /home/facture1/public_html/fm/tcpdf/pedido_pdf.php on line 205
+[24-Apr-2025 15:05:26 America/Santiago] PHP Fatal error:  Uncaught Error: Call to undefined method TCPDF::serializeTCPDFtagParameters() in /home/facture1/public_html/fm/tcpdf/pedido_pdf.php:205
+Stack trace:
+#0 /home/facture1/public_html/fm/tcpdf/pedido_pdf.php(4): imprime_ticket_pdf(30, 1)
+#1 {main}
+  thrown in /home/facture1/public_html/fm/tcpdf/pedido_pdf.php on line 205
+[24-Apr-2025 15:06:35 America/Santiago] PHP Notice:  Undefined variable: codsalida in /home/facture1/public_html/fm/tcpdf/pedido_pdf.php on line 208

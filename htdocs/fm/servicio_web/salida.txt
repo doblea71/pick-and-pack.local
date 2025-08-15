@@ -1,0 +1,1 @@
+Existe? : C:\xampplite\htdocs\fm\xml_dte\dte\DTE_34_112_2015-07-29_empacado.xml<BR>No existe : DTE_34_112_2015-07-29_empacado.xml<BR>Existe? : C:\xampplite\htdocs\fm\xml_dte\dte\DTE_34_89_2015-07-16_empacado.xml<BR>No existe : DTE_34_89_2015-07-16_empacado.xml<BR>

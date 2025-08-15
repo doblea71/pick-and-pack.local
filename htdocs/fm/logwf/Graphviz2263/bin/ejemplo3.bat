@@ -1,0 +1,1 @@
+dot.exe -Tpng ejemplo4.dot -o ejemplo4.png

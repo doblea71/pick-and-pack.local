@@ -1,0 +1,411 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<EnvioBOLETA xmlns="http://www.sii.cl/SiiDte" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sii.cl/SiiDte EnvioBOLETA_v11.xsd" version="1.0">
+<SetDTE ID="EnlaceFactura_SetDoc">
+	<Caratula version="1.0">
+		<RutEmisor>78115104-1</RutEmisor>
+		<RutEnvia>26822475-0</RutEnvia>
+		<RutReceptor>60803000-K</RutReceptor>
+		<FchResol>2014-08-22</FchResol>
+		<NroResol>80</NroResol>
+		<TmstFirmaEnv>2025-05-13T12:05:38</TmstFirmaEnv>
+		<SubTotDTE>
+			<TpoDTE>39</TpoDTE>
+			<NroDTE>1</NroDTE>
+		</SubTotDTE>
+	</Caratula>
+	<DTE version="1.0">
+<Documento ID="EnlaceFactura_T39F10099">
+	<Encabezado>
+		<IdDoc>
+			<TipoDTE>39</TipoDTE>
+			<Folio>10099</Folio>
+			<FchEmis>2025-05-13</FchEmis>
+			<IndServicio>3</IndServicio>
+			</IdDoc>
+		<Emisor>
+			<RUTEmisor>78115104-1</RUTEmisor>
+			<RznSocEmisor>PUNTO PREMIUM LIMITADA</RznSocEmisor>
+			<GiroEmisor>VENTA ARTICULOS PERFUMERIA TOCADOR Y BELLEZA</GiroEmisor>
+			<DirOrigen>SALVADOR SANFUENTES 3023</DirOrigen>
+			<CmnaOrigen>SANTIAGO</CmnaOrigen>
+		</Emisor>
+		<Receptor>
+			<RUTRecep>99999999-9</RUTRecep>
+			<RznSocRecep>ATENCION RAPIDA</RznSocRecep>
+			<DirRecep>DIRECCION CLIENTE</DirRecep>
+			<CmnaRecep>CIUDAD</CmnaRecep>
+		</Receptor>
+		<Totales>
+			<MntNeto>87448</MntNeto>
+		<IVA>20512</IVA>
+		<MntTotal>107960</MntTotal>
+		</Totales>
+	</Encabezado>
+	<Detalle>
+	<NroLinDet>1</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>Z226-T</TpoCodigo>
+	<VlrCodigo>Z226-T</VlrCodigo>
+	</CdgItem>
+	<NmbItem>ESMALTE 18ML pack 3000</NmbItem>
+	<QtyItem>1.000</QtyItem>
+	<PrcItem>3000.00</PrcItem>
+	<MontoItem>3000</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>2</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>110540</TpoCodigo>
+	<VlrCodigo>110540</VlrCodigo>
+	</CdgItem>
+	<NmbItem>SET DE PEINETAS</NmbItem>
+	<QtyItem>4.000</QtyItem>
+	<PrcItem>700.01</PrcItem>
+	<MontoItem>2800</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>3</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>1523-4</TpoCodigo>
+	<VlrCodigo>1523-4</VlrCodigo>
+	</CdgItem>
+	<NmbItem>SET DE CEPILLOS Y BOWL TINTURA</NmbItem>
+	<QtyItem>4.000</QtyItem>
+	<PrcItem>1000.00</PrcItem>
+	<MontoItem>4000</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>4</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>Z01R</TpoCodigo>
+	<VlrCodigo>Z01R</VlrCodigo>
+	</CdgItem>
+	<NmbItem>QUITA ESMALTE PETALOS 30PK X 24 UNID.</NmbItem>
+	<QtyItem>24.000</QtyItem>
+	<PrcItem>339.99</PrcItem>
+	<MontoItem>8160</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>5</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>SZYL-06</TpoCodigo>
+	<VlrCodigo>SZYL-06</VlrCodigo>
+	</CdgItem>
+	<NmbItem>SET 4 CEPILLOS TINTURA X12</NmbItem>
+	<QtyItem>4.000</QtyItem>
+	<PrcItem>500.00</PrcItem>
+	<MontoItem>2000</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>6</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>TXT10</TpoCodigo>
+	<VlrCodigo>TXT10</VlrCodigo>
+	</CdgItem>
+	<NmbItem>PARCHE LEVANTA BUSTO 5 PARES X CAJITA</NmbItem>
+	<QtyItem>4.000</QtyItem>
+	<PrcItem>600.00</PrcItem>
+	<MontoItem>2400</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>7</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>GRT01-Y</TpoCodigo>
+	<VlrCodigo>GRT01-Y</VlrCodigo>
+	</CdgItem>
+	<NmbItem>CUBRE PEZON PEGATINA</NmbItem>
+	<QtyItem>4.000</QtyItem>
+	<PrcItem>1200.00</PrcItem>
+	<MontoItem>4800</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>8</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>SMY-FP03</TpoCodigo>
+	<VlrCodigo>SMY-FP03</VlrCodigo>
+	</CdgItem>
+	<NmbItem>ESPONJA DE MAQUILLAJE</NmbItem>
+	<QtyItem>4.000</QtyItem>
+	<PrcItem>1000.00</PrcItem>
+	<MontoItem>4000</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>9</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>S211</TpoCodigo>
+	<VlrCodigo>S211</VlrCodigo>
+	</CdgItem>
+	<NmbItem>Cortaunas                               </NmbItem>
+	<QtyItem>7.000</QtyItem>
+	<PrcItem>600.00</PrcItem>
+	<MontoItem>4200</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>10</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>Z20C</TpoCodigo>
+	<VlrCodigo>Z20C</VlrCodigo>
+	</CdgItem>
+	<NmbItem>SET REMOVEDOR DE ESMALTE 6UNI</NmbItem>
+	<QtyItem>1.000</QtyItem>
+	<PrcItem>2400.00</PrcItem>
+	<MontoItem>2400</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>11</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>JPBN-11</TpoCodigo>
+	<VlrCodigo>JPBN-11</VlrCodigo>
+	</CdgItem>
+	<NmbItem>UNAS POSTIZAS, BRILLANTE, DE UN SOLO COL</NmbItem>
+	<QtyItem>12.000</QtyItem>
+	<PrcItem>600.00</PrcItem>
+	<MontoItem>7200</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>12</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>AM-G07</TpoCodigo>
+	<VlrCodigo>AM-G07</VlrCodigo>
+	</CdgItem>
+	<NmbItem>PERFILADORA DE CEJAS</NmbItem>
+	<QtyItem>4.000</QtyItem>
+	<PrcItem>300.00</PrcItem>
+	<MontoItem>1200</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>13</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>ZJJS13</TpoCodigo>
+	<VlrCodigo>ZJJS13</VlrCodigo>
+	</CdgItem>
+	<NmbItem>PACK DE PEGAMENTO DE UNAS( 5UNI)</NmbItem>
+	<QtyItem>4.000</QtyItem>
+	<PrcItem>600.00</PrcItem>
+	<MontoItem>2400</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>14</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>H113</TpoCodigo>
+	<VlrCodigo>H113</VlrCodigo>
+	</CdgItem>
+	<NmbItem>PEGAMENTO PARA PESTANAS 60 PACK X 12 UNI</NmbItem>
+	<QtyItem>4.000</QtyItem>
+	<PrcItem>500.00</PrcItem>
+	<MontoItem>2000</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>15</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>LDZ-03</TpoCodigo>
+	<VlrCodigo>LDZ-03</VlrCodigo>
+	</CdgItem>
+	<NmbItem>PINZA PARA CEJAS</NmbItem>
+	<QtyItem>12.000</QtyItem>
+	<PrcItem>300.00</PrcItem>
+	<MontoItem>3600</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>16</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>JC-SW07</TpoCodigo>
+	<VlrCodigo>JC-SW07</VlrCodigo>
+	</CdgItem>
+	<NmbItem>SET DE HERRAMIENTAS PARA PEDICURE</NmbItem>
+	<QtyItem>4.000</QtyItem>
+	<PrcItem>1200.00</PrcItem>
+	<MontoItem>4800</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>17</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>LDZ-04</TpoCodigo>
+	<VlrCodigo>LDZ-04</VlrCodigo>
+	</CdgItem>
+	<NmbItem>PLANTILLA PARA CEJAS</NmbItem>
+	<QtyItem>12.000</QtyItem>
+	<PrcItem>500.00</PrcItem>
+	<MontoItem>6000</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>18</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>103266</TpoCodigo>
+	<VlrCodigo>103266</VlrCodigo>
+	</CdgItem>
+	<NmbItem>UNAS POSTIZAS</NmbItem>
+	<QtyItem>4.000</QtyItem>
+	<PrcItem>549.99</PrcItem>
+	<MontoItem>2200</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>19</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>8.5CM(3X)</TpoCodigo>
+	<VlrCodigo>8.5CM(3X)</VlrCodigo>
+	</CdgItem>
+	<NmbItem>ESPEJO DE 8.5 CM (3X)48PCS</NmbItem>
+	<QtyItem>4.000</QtyItem>
+	<PrcItem>549.99</PrcItem>
+	<MontoItem>2200</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>20</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>Z01E</TpoCodigo>
+	<VlrCodigo>Z01E</VlrCodigo>
+	</CdgItem>
+	<NmbItem>QUITA ESMALTE</NmbItem>
+	<QtyItem>6.000</QtyItem>
+	<PrcItem>800.00</PrcItem>
+	<MontoItem>4800</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>21</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>SMY-FP15</TpoCodigo>
+	<VlrCodigo>SMY-FP15</VlrCodigo>
+	</CdgItem>
+	<NmbItem>SET ESPONJAS DIFUMINADORAS X12</NmbItem>
+	<QtyItem>2.000</QtyItem>
+	<PrcItem>2500.00</PrcItem>
+	<MontoItem>5000</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>22</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>ZHU01</TpoCodigo>
+	<VlrCodigo>ZHU01</VlrCodigo>
+	</CdgItem>
+	<NmbItem>ENCRESPADOR MANUAL DE PESTANAS</NmbItem>
+	<QtyItem>4.000</QtyItem>
+	<PrcItem>1200.00</PrcItem>
+	<MontoItem>4800</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>23</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>PR206</TpoCodigo>
+	<VlrCodigo>PR206</VlrCodigo>
+	</CdgItem>
+	<NmbItem>PERFUME HOMBRE 100ML 48 UNID. X</NmbItem>
+	<QtyItem>4.000</QtyItem>
+	<PrcItem>3000.00</PrcItem>
+	<MontoItem>12000</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>24</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>54HS</TpoCodigo>
+	<VlrCodigo>54HS</VlrCodigo>
+	</CdgItem>
+	<NmbItem>SET PERFUMES 30ML + LOCION CORPORAL 50ML</NmbItem>
+	<QtyItem>4.000</QtyItem>
+	<PrcItem>3000.00</PrcItem>
+	<MontoItem>12000</MontoItem>
+	</Detalle>
+	<TED version="1.0"><DD><RE>78115104-1</RE><TD>39</TD><F>10099</F><FE>2025-05-13</FE><RR>99999999-9</RR><RSR>ATENCION RAPIDA</RSR><MNT>107960</MNT><IT1>ESMALTE 18ML pack 3000</IT1><CAF version="1.0"><DA><RE>78115104-1</RE><RS>PUNTO PREMIUM LIMITADA</RS><TD>39</TD><RNG><D>10002</D><H>11001</H></RNG><FA>2025-04-29</FA><RSAPK><M>rPcVeYPH9eSGkXPkkgM1sIyRudKzfm8MQ52TyDhqUP1hDrowPUNFCf/HFCkvnb+81Ib4ppaEO2ibx3mxiiyCyQ==</M><E>Aw==</E></RSAPK><IDK>300</IDK></DA><FRMA algoritmo="SHA1withRSA">SUaCPzozu6eLlNmq7dQF85wX3JB6vxHIqQS55qyFtzdxUg2+D+/Ly8yc+etwxzHIJsPLakf1hLyzM8NMAIch6A==</FRMA></CAF><TSTED>2025-05-13T12:05:38</TSTED></DD><FRMT algoritmo="SHA1withRSA">T+ykw6/xrtPwEG6kuJAejkYWA+/8rQay75YA7KzXDuc9UE4vo/snLf84LwGP2Zygo1+K7B7EVH2Bc1DWkWiF5A==</FRMT></TED>
+<TmstFirma>2025-05-13T12:05:38</TmstFirma></Documento>
+<Signature xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo xmlns="http://www.w3.org/2000/09/xmldsig#"><CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1"/><Reference URI="#EnlaceFactura_T39F10099"><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1"/><DigestValue>brjgKp23ZMijvit0R43Pn/5Cies=</DigestValue></Reference></SignedInfo><SignatureValue>0dYkjFPJO/cH50K42HxJRb8kpo3LBvFAb6+zGq+aCoCCP4KXm6z08UAG+wMIJJ+Y
+ehhA+lbRasidTJhqsMq6gtb7H44FGgHCTtQI3qpmxw/CSBcABSjlMqTAq6VLPOYs
+rebs43WhI5MKB7yvFWObqBG31dmklSU3OGbtaNbalo/Ov60iXR9iZAi+/tjh436f
+FAXEmWR36SwLbZQt4DNnJDFxOsdf7kos7IKkKO3rixoKOghS3DSPiouOk8lGf5Fl
+LnSUXa75htjNOoVSXaKyAINwtz4v4exrVTY8Lh4GeSO8uBBQitVyvnW8F1rf5085
+Fjw/GpW0yuSmpYk9YcHXSw==</SignatureValue><KeyInfo><KeyValue><RSAKeyValue><Modulus>1cwkvKE48/BA1HsgZ5iNOELDADcYj2Kl4dH3IOy4T13t4xPeIwX0KImeZ0qfoEJJ
+WsRTMkarhbi4atREcKVWR6gbbHsMqJCci6EjdMKdvO96QYRW7NnIzF8AQiO8Oz1l
+Hbh6xTLOV89CP42gXPFiW1r6f33K+rWGxWgsQUWlZjRmTWS8MB/2WoSCiWRs8LVY
+/us6hJcbtlHj5sxHL4GY8TdLHDanfCXl4AGblX87zSBcojr0/Qh4/0waCUBw1Ked
+4c7hDDN6gnHeaazjpSoqxDfqkQdwGb9f2VhRoUBgwci4rfEpK1jCtdY98kvtdGGh
+NZSOR6swdW9I9y54y8h5rQ==</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><X509Data><X509Certificate>MIIHrDCCBZSgAwIBAgIKG7B0zAABAA3egTANBgkqhkiG9w0BAQsFADCBvzELMAkG
+A1UEBhMCQ0wxHTAbBgNVBAgTFFJlZ2lvbiBNZXRyb3BvbGl0YW5hMREwDwYDVQQH
+EwhTYW50aWFnbzEUMBIGA1UEChMLRS1DRVJUQ0hJTEUxIDAeBgNVBAsTF0F1dG9y
+aWRhZCBDZXJ0aWZpY2Fkb3JhMR4wHAYDVQQDExVFLUNFUlRDSElMRSBDQSBGRVMg
+MDIxJjAkBgkqhkiG9w0BCQEWF3NjbGllbnRlQGUtY2VydGNoaWxlLmNsMB4XDTI1
+MDQwNzE3MDMxN1oXDTI4MDQwNjE3MDMxN1owgagxCzAJBgNVBAYTAkNMMSIwIAYD
+VQQIExlNRVRST1BPTElUQU5BIERFIFNBTlRJQUdPMREwDwYDVQQHEwhTQU5USUFH
+TzERMA8GA1UEChMISFVBTkNIT1UxCjAIBgNVBAsMASoxGDAWBgNVBAMTD0hVQU5D
+SE9VIExJQU5HIDEpMCcGCSqGSIb3DQEJARYaT1NDQVJQSVpBUlJPQ1JVWkBHTUFJ
+TC5DT00wggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIBAQDVzCS8oTjz8EDU
+eyBnmI04QsMANxiPYqXh0fcg7LhPXe3jE94jBfQoiZ5nSp+gQklaxFMyRquFuLhq
+1ERwpVZHqBtsewyokJyLoSN0wp2873pBhFbs2cjMXwBCI7w7PWUduHrFMs5Xz0I/
+jaBc8WJbWvp/fcr6tYbFaCxBRaVmNGZNZLwwH/ZahIKJZGzwtVj+6zqElxu2UePm
+zEcvgZjxN0scNqd8JeXgAZuVfzvNIFyiOvT9CHj/TBoJQHDUp53hzuEMM3qCcd5p
+rOOlKirEN+qRB3AZv1/ZWFGhQGDByLit8SkrWMK11j3yS+10YaE1lI5HqzB1b0j3
+LnjLyHmtAgMBAAGjggK9MIICuTCCAV8GA1UdIASCAVYwggFSMIIBTgYIKwYBBAHD
+UgUwggFAMD0GCCsGAQUFBwIBFjFodHRwczovL3d3dy5lLWNlcnRjaGlsZS5jbC9w
+b2xpdGljYXMteS1wcmFjdGljYXMvMIH+BggrBgEFBQcCAjCB8R6B7gBFAGwAIABy
+AGUAcwBwAG8AbgBkAGUAcgAgAGUAcwB0AGUAIABmAG8AcgBtAHUAbABhAHIAaQBv
+ACAAZQBzACAAdQBuACAAcgBlAHEAdQBpAHMAaQB0AG8AIABpAG4AZABpAHMAcABl
+AG4AcwBhAGIAbABlACAAcABhAHIAYQAgAGQAYQByACAAaQBuAGkAYwBpAG8AIABh
+AGwAIABwAHIAbwBjAGUAcwBvACAAZABlACAAYwBlAHIAdABpAGYAaQBjAGEAYwBp
+APMAbgAuACAAUABvAHMAdABlAHIAaQBvAHIAbQBlAG4AdABlACwwHQYDVR0OBBYE
+FBtpfRYA9V47I2HjIwDYCo5FNQxmMAsGA1UdDwQEAwIE8DAjBgNVHREEHDAaoBgG
+CCsGAQQBwQEBoAwWCjI2ODIyNDc1LTAwHwYDVR0jBBgwFoAUdNYhs/Ra6C18u1kG
+Y0PvabQ6kwQwQAYDVR0fBDkwNzA1oDOgMYYvaHR0cDovL2NybC5lY2VydGNoaWxl
+LmNsL0UtQ0VSVENISUxFQ0FGRVMwMi5jcmwwPQYIKwYBBQUHAQEEMTAvMC0GCCsG
+AQUFBzABhiFodHRwOi8vb2NzcGZlcy5lY2VydGNoaWxlLmNsL29jc3AwPAYJKwYB
+BAGCNxUHBC8wLQYlKwYBBAGCNxUIgd3STZfUOoaJnQaHiM5vg6/MYEWG0uwIhsfK
+fQIBZAIBBzAjBgNVHRIEHDAaoBgGCCsGAQQBwQECoAwWCjk2OTI4MTgwLTUwDQYJ
+KoZIhvcNAQELBQADggIBACh7dEG926HzEBc0yko0WaPVxIPhGYjruf5SmByJxpfo
+GlcG6eFoPYH/Ls8aavIfc0mx8OElmP3/ZLD4CRh1b3raK1FCMAQcS9+N2PPCaTAu
+CEfhln/BJa7cVsl16/elenGslB8DXYJwAm6S6Uspq69s6UjuaDs3Qx+yTTF3yG67
+FRgN7ApF5osaDm6ym+WIQitFsfA9KakVVBNuvJppjdGJueFDl9iJ+Bfv9g9m9wvt
+GGUJ5c3nn4v+zD9w3aDm4wPqqEbmX46toSG7sbecVWMY9HkWZ3rdZQHzRF2DhSvp
+8kIUqYfZ4jOoxDjHNwctcms5cWmRxT0GFPJAiKlIRIskWmOJOvGM6ivf2Jk/9eLu
+buji3ppsJ2qqMRChFsj2I/45xhYsRMPuhDzHPPFdcIgyzVIgbuaK44ZFOuo/KpCu
+jgwE/y7bLCau6zEW/ugg/9l4ySn4ZRxzod9rQNzfQSZq1vExZ/vkJsYKINYy6Ft9
+AteY8nQPnYEjTHea5YMgbF7bYEHlS7eDIIHs5UxmdM505oycJDCqdfqOyvCheR9l
+l+qeZPZdN9yIWIqOKoVyaSyMm7nayH1n6fOa78fyPgg4zxiHbIFNdQt85b50rl/z
+dvqMu210tCUN4NW0kh/8XDMor/V6S3vtLTlEujRXcJWbrHfZX+q0/1505tIywVlV</X509Certificate></X509Data></KeyInfo></Signature></DTE>
+	</SetDTE><Signature xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo xmlns="http://www.w3.org/2000/09/xmldsig#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"><CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1"/><Reference URI="#EnlaceFactura_SetDoc"><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1"/><DigestValue>ZeOnlZjeucIHEpjRLhM3zR89p/g=</DigestValue></Reference></SignedInfo><SignatureValue>wigoRi/ENyuZB6PII7hSlWVDYpGXRUkz1gXCVDOiN/Sd5naCdy731TOnhGnKsu6N
+6+qjAjkkWbh3JO8T2w2cDSauJMss0WOezVi9NAmy/72qHWVO/bkDOnRX0pkj9q8/
+crQI7mq9Krxc3xKho63wzc+zIT95cfJNjfVKTq8UnY61YlqLD0Gfu6lMsaoTIPKi
+rCUGT1PMefyhmVIMSh4BkLnO81SOxG+JM2WgD642v8FlK+IO+vmIA/Wlec07CGpz
+ucYuIWsbu5T8MHcdfnYKaKrhvzIL4Hli/xwVjqjIKMjSNxHBcOSWWQYt3yR7k0by
+jR90fThTmQYd33FB6xVj2A==</SignatureValue><KeyInfo><KeyValue><RSAKeyValue><Modulus>1cwkvKE48/BA1HsgZ5iNOELDADcYj2Kl4dH3IOy4T13t4xPeIwX0KImeZ0qfoEJJ
+WsRTMkarhbi4atREcKVWR6gbbHsMqJCci6EjdMKdvO96QYRW7NnIzF8AQiO8Oz1l
+Hbh6xTLOV89CP42gXPFiW1r6f33K+rWGxWgsQUWlZjRmTWS8MB/2WoSCiWRs8LVY
+/us6hJcbtlHj5sxHL4GY8TdLHDanfCXl4AGblX87zSBcojr0/Qh4/0waCUBw1Ked
+4c7hDDN6gnHeaazjpSoqxDfqkQdwGb9f2VhRoUBgwci4rfEpK1jCtdY98kvtdGGh
+NZSOR6swdW9I9y54y8h5rQ==</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><X509Data><X509Certificate>MIIHrDCCBZSgAwIBAgIKG7B0zAABAA3egTANBgkqhkiG9w0BAQsFADCBvzELMAkG
+A1UEBhMCQ0wxHTAbBgNVBAgTFFJlZ2lvbiBNZXRyb3BvbGl0YW5hMREwDwYDVQQH
+EwhTYW50aWFnbzEUMBIGA1UEChMLRS1DRVJUQ0hJTEUxIDAeBgNVBAsTF0F1dG9y
+aWRhZCBDZXJ0aWZpY2Fkb3JhMR4wHAYDVQQDExVFLUNFUlRDSElMRSBDQSBGRVMg
+MDIxJjAkBgkqhkiG9w0BCQEWF3NjbGllbnRlQGUtY2VydGNoaWxlLmNsMB4XDTI1
+MDQwNzE3MDMxN1oXDTI4MDQwNjE3MDMxN1owgagxCzAJBgNVBAYTAkNMMSIwIAYD
+VQQIExlNRVRST1BPTElUQU5BIERFIFNBTlRJQUdPMREwDwYDVQQHEwhTQU5USUFH
+TzERMA8GA1UEChMISFVBTkNIT1UxCjAIBgNVBAsMASoxGDAWBgNVBAMTD0hVQU5D
+SE9VIExJQU5HIDEpMCcGCSqGSIb3DQEJARYaT1NDQVJQSVpBUlJPQ1JVWkBHTUFJ
+TC5DT00wggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIBAQDVzCS8oTjz8EDU
+eyBnmI04QsMANxiPYqXh0fcg7LhPXe3jE94jBfQoiZ5nSp+gQklaxFMyRquFuLhq
+1ERwpVZHqBtsewyokJyLoSN0wp2873pBhFbs2cjMXwBCI7w7PWUduHrFMs5Xz0I/
+jaBc8WJbWvp/fcr6tYbFaCxBRaVmNGZNZLwwH/ZahIKJZGzwtVj+6zqElxu2UePm
+zEcvgZjxN0scNqd8JeXgAZuVfzvNIFyiOvT9CHj/TBoJQHDUp53hzuEMM3qCcd5p
+rOOlKirEN+qRB3AZv1/ZWFGhQGDByLit8SkrWMK11j3yS+10YaE1lI5HqzB1b0j3
+LnjLyHmtAgMBAAGjggK9MIICuTCCAV8GA1UdIASCAVYwggFSMIIBTgYIKwYBBAHD
+UgUwggFAMD0GCCsGAQUFBwIBFjFodHRwczovL3d3dy5lLWNlcnRjaGlsZS5jbC9w
+b2xpdGljYXMteS1wcmFjdGljYXMvMIH+BggrBgEFBQcCAjCB8R6B7gBFAGwAIABy
+AGUAcwBwAG8AbgBkAGUAcgAgAGUAcwB0AGUAIABmAG8AcgBtAHUAbABhAHIAaQBv
+ACAAZQBzACAAdQBuACAAcgBlAHEAdQBpAHMAaQB0AG8AIABpAG4AZABpAHMAcABl
+AG4AcwBhAGIAbABlACAAcABhAHIAYQAgAGQAYQByACAAaQBuAGkAYwBpAG8AIABh
+AGwAIABwAHIAbwBjAGUAcwBvACAAZABlACAAYwBlAHIAdABpAGYAaQBjAGEAYwBp
+APMAbgAuACAAUABvAHMAdABlAHIAaQBvAHIAbQBlAG4AdABlACwwHQYDVR0OBBYE
+FBtpfRYA9V47I2HjIwDYCo5FNQxmMAsGA1UdDwQEAwIE8DAjBgNVHREEHDAaoBgG
+CCsGAQQBwQEBoAwWCjI2ODIyNDc1LTAwHwYDVR0jBBgwFoAUdNYhs/Ra6C18u1kG
+Y0PvabQ6kwQwQAYDVR0fBDkwNzA1oDOgMYYvaHR0cDovL2NybC5lY2VydGNoaWxl
+LmNsL0UtQ0VSVENISUxFQ0FGRVMwMi5jcmwwPQYIKwYBBQUHAQEEMTAvMC0GCCsG
+AQUFBzABhiFodHRwOi8vb2NzcGZlcy5lY2VydGNoaWxlLmNsL29jc3AwPAYJKwYB
+BAGCNxUHBC8wLQYlKwYBBAGCNxUIgd3STZfUOoaJnQaHiM5vg6/MYEWG0uwIhsfK
+fQIBZAIBBzAjBgNVHRIEHDAaoBgGCCsGAQQBwQECoAwWCjk2OTI4MTgwLTUwDQYJ
+KoZIhvcNAQELBQADggIBACh7dEG926HzEBc0yko0WaPVxIPhGYjruf5SmByJxpfo
+GlcG6eFoPYH/Ls8aavIfc0mx8OElmP3/ZLD4CRh1b3raK1FCMAQcS9+N2PPCaTAu
+CEfhln/BJa7cVsl16/elenGslB8DXYJwAm6S6Uspq69s6UjuaDs3Qx+yTTF3yG67
+FRgN7ApF5osaDm6ym+WIQitFsfA9KakVVBNuvJppjdGJueFDl9iJ+Bfv9g9m9wvt
+GGUJ5c3nn4v+zD9w3aDm4wPqqEbmX46toSG7sbecVWMY9HkWZ3rdZQHzRF2DhSvp
+8kIUqYfZ4jOoxDjHNwctcms5cWmRxT0GFPJAiKlIRIskWmOJOvGM6ivf2Jk/9eLu
+buji3ppsJ2qqMRChFsj2I/45xhYsRMPuhDzHPPFdcIgyzVIgbuaK44ZFOuo/KpCu
+jgwE/y7bLCau6zEW/ugg/9l4ySn4ZRxzod9rQNzfQSZq1vExZ/vkJsYKINYy6Ft9
+AteY8nQPnYEjTHea5YMgbF7bYEHlS7eDIIHs5UxmdM505oycJDCqdfqOyvCheR9l
+l+qeZPZdN9yIWIqOKoVyaSyMm7nayH1n6fOa78fyPgg4zxiHbIFNdQt85b50rl/z
+dvqMu210tCUN4NW0kh/8XDMor/V6S3vtLTlEujRXcJWbrHfZX+q0/1505tIywVlV</X509Certificate></X509Data></KeyInfo></Signature></EnvioBOLETA>

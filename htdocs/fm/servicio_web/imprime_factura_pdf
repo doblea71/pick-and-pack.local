@@ -1,0 +1,22 @@
+<?php
+
+	header("Content-type: application/pdf");
+	date_default_timezone_set('America/Santiago');
+	include( "../tcpdf/genera_pdf417.php" );
+
+	$folio = isset($_GET['folio']) ? (int)$_GET['folio'] : 0;
+
+	session_start();
+	$rutempresa = $_SESSION['datos_sesion']['rut_emisor'];
+	$locempresa = $_SESSION['datos_sesion']['loc_emp'];	
+	$directorio_pfx = dirname($_SERVER['DOCUMENT_ROOT'])."/fmas/$rutempresa/pfx/"; 
+	$directorio_33  = dirname($_SERVER['DOCUMENT_ROOT'])."/fmas/$rutempresa/33/"; 
+
+	$archivo=genera_dte_pdf( $folio );		
+		
+	if ( file_exists( $archivo ) ) {
+		header("Content-length: ".filesize($archivo));
+		readfile($archivo);
+	}
+	
+?>

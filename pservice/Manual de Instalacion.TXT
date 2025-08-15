@@ -1,0 +1,117 @@
+
+REQUERIMIENTOS:
+
+Compatibilidad del Script PowerShell con Windows
+El script modificado es compatible con Windows 7 SP1 y versiones posteriores, incluyendo todas las versiones modernas 
+(8/8.1, 10, 11, Server 2012+). Estos son los requisitos clave para su funcionamiento:
+
+✅ Requisitos Esenciales
+
+1- PowerShell 5.1 o superior
+*(Instalado por defecto en Windows 10/11 y Server 2016+)*
+Para Windows 7/8.1: Instalar Windows Management Framework 5.1
+
+2- Permisos de Sistema:
+Acceso de escritura en la carpeta C:\PrtWrk\PRT1
+Permisos para imprimir en la impresora compartida
+Derechos de administrador para ejecutar servicios (si se usa como servicio)
+
+3- Configuración de Impresora:
+La impresora debe estar compartida con nombre sin espacios
+Usar controlador genérico: "Generic / Text Only"
+Habilitar compatibilidad con modo RAW
+
+⚠️ Limitaciones en Versiones Antiguas de Windows
+Si necesitas compatibilidad con sistemas muy antiguos:
+
+Windows Version	  			Soporte			Acción Requerida
+Windows 7 SP1	   				✅				Instalar WMF 5.1
+Windows 8/8.1	   				✅				Instalar WMF 5.1
+Windows 10/11	   				✅ Nativo		Ninguna
+Windows Server 2008 R2			✅				Instalar WMF 5.1
+Windows Vista o anterior		❌				No compatible
+
+
+🔧 Configuración Necesaria en Todos los Sistemas
+1- Política de Ejecución de PowerShell:
+		powershell
+		Set-ExecutionPolicy RemoteSigned -Scope CurrentUser
+
+2- Compartir Impresora Correctamente:
+		powershell
+		# Verificar acceso a impresora compartida:
+		Test-Path "\\localhost\$printerName"
+
+3- Firewall:
+		Habilitar reglas para "Compartir impresoras y archivos"
+		Permitir puerto 445 (SMB)
+
+
+IMPORTANTE:
+================
+La impresora debe quedar compartida y establecida como por defecto
+
+PARA INSTALAR NSSM:
+
+Test-Path "C:\nssm\nssm-2.24\win64\nssm.exe"
+
+Invoke-WebRequest -Uri "https://nssm.cc/release/nssm-2.24.zip" -OutFile "$env:TEMP\nssm.zip"
+Expand-Archive -Path "$env:TEMP\nssm.zip" -DestinationPath "C:\nssm"
+Test-Path "C:\nssm\nssm-2.24\win64\nssm.exe"
+
+PARA INSTALAR EL SERVICIO:
+=================================
+C:\nssm\nssm-2.24\win64\nssm.exe remove POSPrinterService confirm
+C:\nssm\nssm-2.24\win64\nssm.exe install POSPrinterService "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe"
+C:\nssm\nssm-2.24\win64\nssm.exe set POSPrinterService AppParameters "-NoProfile -ExecutionPolicy Bypass -File `"C:\xampp\pservice\printer-service.ps1`""
+C:\nssm\nssm-2.24\win64\nssm.exe set POSPrinterService AppDirectory "C:\xampp\pservice"
+C:\nssm\nssm-2.24\win64\nssm.exe set POSPrinterService DisplayName "FactureMas POS Printer Service"
+C:\nssm\nssm-2.24\win64\nssm.exe set POSPrinterService Start SERVICE_AUTO_START
+
+Stop-Service POSPrinterService -Force
+Get-Service POSPrinterService
+Start-Service POSPrinterService
+Restart-Service POSPrinterService -Force
+
+Para ver la configuración actual:
+C:\nssm\nssm-2.24\win64\nssm.exe dump POSPrinterService
+
+PERMISOS PARA SYSTEM:
+=============================
+
+icacls "C:\PrtWrk\PRT1" /grant "NT AUTHORITY\SYSTEM:(OI)(CI)(M)" 
+
+# 1. Restringir permisos innecesarios (seguridad)
+icacls "C:\xampp\pservice\printer-service.ps1" /remove "Todos" /remove "Usuarios autentificados"
+# 2. Asegurar acceso mínimo necesario
+icacls "C:\xampp\pservice\printer-service.ps1" /grant "NT AUTHORITY\SYSTEM:(F)" /grant "BUILTIN\Administradores:(F)" /grant "BUILTIN\Usuarios:(RX)"
+# 3. Verificar cambios
+icacls "C:\xampp\pservice\printer-service.ps1"
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

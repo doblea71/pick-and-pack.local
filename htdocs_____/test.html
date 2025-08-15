@@ -1,0 +1,83 @@
+<button onclick="imprimirTicketEjemplo()">Imprimir Ticket</button>
+
+<script>
+function imprimirTicketEjemplo() {
+    const datosEjemplo = {
+        nombreTienda: "MI NEGOCIO",
+        numeroTicket: "0001",
+        productos: [
+            { nombre: "PRODUCTO 1", cantidad: 2, total: 100 },
+            { nombre: "PRODUCTO 2", cantidad: 1, total: 50 }
+        ],
+        total: 150
+    };
+    
+    imprimirTicketRAW(datosEjemplo);
+}
+
+
+
+function imprimirTicketRAW(datosVenta) {
+    // 1. Generar contenido del ticket con comandos ESC/POS
+    const contenidoTicket = generarContenidoESC_POS(datosVenta);
+    
+    // 2. Crear blob con el contenido RAW
+    const blob = new Blob([contenidoTicket], { type: 'application/octet-stream' });
+    
+    // 3. Crear enlace de descarga
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = `ticket_${Date.now()}.prn`; // Extensión .prn para reconocimiento
+    
+    // 4. Simular click para descarga
+    document.body.appendChild(a);
+    a.click();
+    
+    // 5. Limpiar
+    setTimeout(() => {
+        document.body.removeChild(a);
+        window.URL.revokeObjectURL(url);
+    }, 100);
+}
+
+function generarContenidoESC_POS(datos) {
+    // Comandos ESC/POS (puedes ajustarlos según tu impresora)
+    let cmd = '';
+    
+    // Reset printer
+    cmd += '\x1B@';
+    
+    // Text center alignment
+    cmd += '\x1B\x61\x01';
+    
+    // Store name (double size)
+    cmd += '\x1D\x21\x11'; // Double height and width
+    cmd += `${datos.nombreTienda}\n`;
+    cmd += '\x1D\x21\x00'; // Reset text size
+    
+    // Normal text
+    cmd += `Fecha: ${new Date().toLocaleString()}\n`;
+    cmd += `Ticket: ${datos.numeroTicket}\n`;
+    cmd += '------------------------\n';
+    
+    // Products
+    datos.productos.forEach(p => {
+        cmd += `${p.cantidad}x ${p.nombre}\n`;
+        cmd += `$${p.total}\n`;
+    });
+    
+    // Total
+    cmd += '------------------------\n';
+    cmd += `TOTAL: $${datos.total}\n`;
+    
+    // Cut paper (partial cut)
+    cmd += '\x1D\x56\x41\x10';
+    
+    return cmd;
+}
+
+</script>
+
+
+

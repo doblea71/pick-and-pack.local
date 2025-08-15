@@ -1,0 +1,2 @@
+[22-Oct-2009 21:48:39] PHP Warning:  mysql_num_rows(): supplied argument is not a valid MySQL result resource in /home/puertasd/public_html/fm/albaranes_clientes/guardar_guia.php on line 79
+[10-Nov-2009 16:16:21] PHP Warning:  mysql_num_rows(): supplied argument is not a valid MySQL result resource in /home/puertasd/public_html/fm/albaranes_proveedores/ver_articulos.php on line 98

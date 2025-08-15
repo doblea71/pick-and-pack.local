@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<EnvioDTE xmlns="http://www.sii.cl/SiiDte" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sii.cl/SiiDte EnvioDTE_v10.xsd" version="1.0">
+<SetDTE ID="EnlaceFactura_SetDoc">
+	<Caratula version="1.0">
+		<RutEmisor>77948610-9</RutEmisor>
+		<RutEnvia>10818171-0</RutEnvia>
+		<RutReceptor>60803000-K</RutReceptor>
+		<FchResol>2015-07-02</FchResol>
+		<NroResol>0</NroResol>
+		<TmstFirmaEnv>2025-03-29T20:57:18</TmstFirmaEnv>
+		<SubTotDTE>
+			<TpoDTE>33</TpoDTE>
+			<NroDTE>1</NroDTE>
+		</SubTotDTE>
+	</Caratula>
+	<DTE version="1.0">
+<Documento ID="EnlaceFactura_T33F13">
+	<Encabezado>
+		<IdDoc>
+			<TipoDTE>33</TipoDTE>
+			<Folio>13</Folio>
+			<FchEmis>2025-03-29</FchEmis>
+			<FmaPago>1</FmaPago>
+			<FchCancel>2025-03-29</FchCancel>
+		<FchVenc>2025-03-29</FchVenc>
+		</IdDoc>
+		<Emisor>
+			<RUTEmisor>77948610-9</RUTEmisor>
+			<RznSoc>IMPORTADORA Y EXPORTADORA HASTOR LIMITAD</RznSoc>
+			<GiroEmis>FERRETERIA VENTA ARTICULOS DE FERRETERIA</GiroEmis>
+			<Acteco>523410</Acteco>
+			<CdgSIISucur>118</CdgSIISucur>
+			<DirOrigen>SAZIE 2896 -2</DirOrigen>
+			<CmnaOrigen>SANTIAGO</CmnaOrigen>
+		<CiudadOrigen>SANTIAGO</CiudadOrigen>
+		</Emisor>
+		<Receptor>
+			<RUTRecep>76175824-1</RUTRecep>
+			<RznSocRecep>ASESORIAS INFORMATICAS OSCAR PIZARRO CR</RznSocRecep>
+			<GiroRecep>DESARROLLO INFORMATICO</GiroRecep>
+			<DirRecep>Antuhuenu 7277</DirRecep>
+			<CmnaRecep>SANTIAGO</CmnaRecep>
+		<CiudadRecep>SANTIAGO</CiudadRecep>
+		</Receptor>
+		<RUTSolicita>10818171-0</RUTSolicita>
+			<Totales>
+			<MntNeto>714</MntNeto>
+		<TasaIVA>19</TasaIVA>
+		<IVA>136</IVA>
+		<MntTotal>850</MntTotal>
+		</Totales>
+	</Encabezado>
+	<Detalle>
+	<NroLinDet>1</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>glosa</TpoCodigo>
+	<VlrCodigo>glosa</VlrCodigo>
+	</CdgItem>
+	<NmbItem>Producto</NmbItem>
+	<DscItem>Producto</DscItem>
+	<QtyItem>1.000</QtyItem>
+	<PrcItem>714.000</PrcItem>
+	<MontoItem>714</MontoItem>
+	</Detalle>
+	<TED version="1.0"><DD><RE>77948610-9</RE><TD>33</TD><F>13</F><FE>2025-03-29</FE><RR>76175824-1</RR><RSR>ASESORIAS INFORMATICAS OSCAR PIZARRO CR</RSR><MNT>850</MNT><IT1>Producto</IT1><CAF version="1.0"><DA><RE>77948610-9</RE><RS>IMPORTADORA Y EXPORTADORA HASTOR LIMITAD</RS><TD>33</TD><RNG><D>1</D><H>400</H></RNG><FA>2015-07-25</FA><RSAPK><M>usrU9uSAuB8orzWP2qOsDmFEwB+9n5Pt9SGhu1RwVV4pfVPDTa/ujuDMbL9YL9PunulwFVYzCO6yXWOmXt32fw==</M><E>Aw==</E></RSAPK><IDK>100</IDK></DA><FRMA algoritmo="SHA1withRSA">QVYEf67GdJ0rbQ7PWADB+OhglXUfRsgIq0yQCO63CNz7mpLM/g7EexJUl7B78B2FBopGtuZouMrnPBbQ8dmKCQ==</FRMA></CAF><TSTED>2025-03-29T20:57:18</TSTED></DD><FRMT algoritmo="SHA1withRSA">JBy5sWID4s0AFmZN/Ni3wHLvNhJT9jc1rCZBCqfontKW6Xa3r/5MXKXYutAiV6ODBw3FYBw4A0c2/PGK66XBOQ==</FRMT></TED>
+<TmstFirma>2025-03-29T20:57:18</TmstFirma></Documento>
+<Signature xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo xmlns="http://www.w3.org/2000/09/xmldsig#"><CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1"/><Reference URI="#EnlaceFactura_T33F13"><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1"/><DigestValue>9j5IiQ1cOtmXbD7rwBji4yAc7zY=</DigestValue></Reference></SignedInfo><SignatureValue>hJ9DNEEQWv3CAAWFPYnZxy2GpEuvnlkabUOI0W93ImmTHGIhlMTk9GXkt3VCyi0g
+PRXKMVsn5lie4F4b9620k7AzdmxWfPgfI7y3xsRkXriFPkvO+HYVjwid8LIKeZ3w
+E6fQbJ6H0mdObpOzhnci1/Q+S5JNI67ISfOVFZg+JuG1C4nOsFaVBN9DR12h9QOd
+AxIZSg1jwklk3m7S9bZT6I30iGm3m1qVRMmTwdKWoehRIbDfXuUmHrtDnXwDdtxt
+L1CMSmEo5lKOhHnNFUdJSZmdV4JfhJKnL65xQbEi/7L7rTL2ruE2CzALhFDuVAHf
+mHuNsg8CAIYuAAKpmqq8aQ==</SignatureValue><KeyInfo><KeyValue><RSAKeyValue><Modulus>soUmZfITuJI4v9yKKankl43yFh6YNXlKyNZ+vR+z8SiT1dloyG5IXpGQxvPxW/rT
+SMVanezR9zlNP26boMh/NdniubQtTJZUqnWzHNPVX0JtTjk9m5Xb9fvzxqXYcI9I
+/s+m2YfTslpZ5TAtvadiNaA6HA7mDdR5FATo7Mw337Y6J+i6F7yWr5/cv/y5Ex6/
+iRecuLSiwRPvEY5S4VrW4EoHceRDAEcN3cgWo4VCkCdO/QNdtk2/j1iU90lN3bsu
+Rf1/2QvyKHdNQvFLknlUCOIdCkEaAr/DeqPgFanZqnM362Bg7dIYC8MsW3gGaMIp
+EeeaMIem4D+KBqmFET8Ftw==</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><X509Data><X509Certificate>MIIGbDCCBVSgAwIBAgIDAka6MA0GCSqGSIb3DQEBCwUAMIGmMQswCQYDVQQGEwJD
+TDEYMBYGA1UEChMPQWNlcHRhLmNvbSBTLkEuMUgwRgYDVQQDEz9BY2VwdGEuY29t
+IEF1dG9yaWRhZCBDZXJ0aWZpY2Fkb3JhIENsYXNlIDMgUGVyc29uYSBOYXR1cmFs
+IC0gRzQxHjAcBgkqhkiG9w0BCQEWD2luZm9AYWNlcHRhLmNvbTETMBEGA1UEBRMK
+OTY5MTkwNTAtODAeFw0yMjA1MTExOTE0NDBaFw0yNTA1MTExOTE0NDBaMHwxCzAJ
+BgNVBAYTAkNMMRgwFgYDVQQMEw9QRVJTT05BIE5BVFVSQUwxFjAUBgNVBAMTDVhJ
+VSBNSU5HIE1BIC4xJjAkBgkqhkiG9w0BCQEWF1hJVU1JTkdNQTIwMjJAR01BSUwu
+Q09NMRMwEQYDVQQFEwoxMDgxODE3MS0wMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8A
+MIIBCgKCAQEAsoUmZfITuJI4v9yKKankl43yFh6YNXlKyNZ+vR+z8SiT1dloyG5I
+XpGQxvPxW/rTSMVanezR9zlNP26boMh/NdniubQtTJZUqnWzHNPVX0JtTjk9m5Xb
+9fvzxqXYcI9I/s+m2YfTslpZ5TAtvadiNaA6HA7mDdR5FATo7Mw337Y6J+i6F7yW
+r5/cv/y5Ex6/iRecuLSiwRPvEY5S4VrW4EoHceRDAEcN3cgWo4VCkCdO/QNdtk2/
+j1iU90lN3bsuRf1/2QvyKHdNQvFLknlUCOIdCkEaAr/DeqPgFanZqnM362Bg7dIY
+C8MsW3gGaMIpEeeaMIem4D+KBqmFET8FtwIDAQABo4ICyjCCAsYwHwYDVR0jBBgw
+FoAUqv29xek3TfaZTVeOwXEa+evDBuMwHQYDVR0OBBYEFJw/qGjmlfJvJatHAeba
+rfZnMCleMAsGA1UdDwQEAwIE8DAdBgNVHSUEFjAUBggrBgEFBQcDAgYIKwYBBQUH
+AwQwEQYJYIZIAYb4QgEBBAQDAgWgMIH6BgNVHSAEgfIwge8wgewGCCsGAQQBtWsC
+MIHfMDEGCCsGAQUFBwIBFiVodHRwczovL2FjZzQuYWNlcHRhLmNvbS9DUFMtQWNl
+cHRhY29tMIGpBggrBgEFBQcCAjCBnDAWFg9BY2VwdGEuY29tIFMuQS4wAwIBAhqB
+gUVsIHRpdHVsYXIgaGEgc2lkbyB2YWxpZGFkbyBlbiBmb3JtYSBwcmVzZW5jaWFs
+LCBxdWVkYW5kbyBoYWJpbGl0YWRvIGVsIENlcnRpZmljYWRvIHBhcmEgdXNvIHRy
+aWJ1dGFyaW8sIHBhZ29zLCBjb21lcmNpbyB5IG90cm9zLjBaBgNVHRIEUzBRoBgG
+CCsGAQQBwQECoAwWCjk2OTE5MDUwLTigJAYIKwYBBQUHCAOgGDAWDAo5NjkxOTA1
+MC04BggrBgEEAcEBAoEPaW5mb0BhY2VwdGEuY29tMGIGA1UdEQRbMFmgGAYIKwYB
+BAHBAQGgDBYKMTA4MTgxNzEtMKAkBggrBgEFBQcIA6AYMBYMCjEwODE4MTcxLTAG
+CCsGAQQBwQECgRdYSVVNSU5HTUEyMDIyQEdNQUlMLkNPTTBHBggrBgEFBQcBAQQ7
+MDkwNwYIKwYBBQUHMAGGK2h0dHBzOi8vYWNnNC5hY2VwdGEuY29tL2FjZzQvb2Nz
+cC9DbGFzZTMtRzQwPwYDVR0fBDgwNjA0oDKgMIYuaHR0cHM6Ly9hY2c0LmFjZXB0
+YS5jb20vYWNnNC9jcmwvQ2xhc2UzLUc0LmNybDANBgkqhkiG9w0BAQsFAAOCAQEA
+gZND9jPubShNPkRyJnaBnEGUBlKkDTHnu6WW5LagOuWyynzYujZTZYC/JiAtlIV7
+joUY8etnnOcILrU79Fw6J9jdSNtttIEFRmfCavi2ssjJ8tsIfEHVtvhrlzZ+wkM0
+zqqTNHkmvRV4QVPc1SFlre/rPxtomxOcPYlJ9OyGxfi0qErRkuHVeaDEGADzdUWx
+PxYKYeTN4Pnw2+aekL7RomQRizY6epy9kz7u5K0QPPebE32SCNY6+aYseU4CjVx4
+fF6Owu6eFR9veX5OloaNzk/WWA8C5b8XzaBxbHX534/gL7q83WY/yb9J1Waz2pw0
+cdKBKojuAYG5D/jTH4X1CA==</X509Certificate></X509Data></KeyInfo></Signature></DTE>
+	</SetDTE><Signature xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo xmlns="http://www.w3.org/2000/09/xmldsig#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"><CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1"/><Reference URI="#EnlaceFactura_SetDoc"><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1"/><DigestValue>OQPneEOnq02p/K2pvz7FoY0c8kU=</DigestValue></Reference></SignedInfo><SignatureValue>DQjjA5jqXpynT971wUsfmiNckt6zX7h9PGidvLf1MlzA92eGilcpQm7zqty2+Nej
+lX5wAEho2iWc28/oTpJOPax+eo9MZ7WNtG95K93e4s29HaQZlPXEgC94WCezymJ1
+3j8o9EFn/zObFmd+ahaJ6LVZM/Jm+7VQVcFhtPk0O+5qSDuJBa039KlbfjBUm19i
+3yhfQku+m+Xxs4MnPCVYp/h5x8wc7pUAUQ58n93p7Y/A2/BO4t3bjm0qiAYSW+ZK
+AQ1i1Joq5Rk19N7TT1S3rAgv2EW8XllSeuKlnPa3MCzk2lOcc7rrkcKY5A/j+54t
+lwrlPzOX/ytb0MVqKqptsg==</SignatureValue><KeyInfo><KeyValue><RSAKeyValue><Modulus>soUmZfITuJI4v9yKKankl43yFh6YNXlKyNZ+vR+z8SiT1dloyG5IXpGQxvPxW/rT
+SMVanezR9zlNP26boMh/NdniubQtTJZUqnWzHNPVX0JtTjk9m5Xb9fvzxqXYcI9I
+/s+m2YfTslpZ5TAtvadiNaA6HA7mDdR5FATo7Mw337Y6J+i6F7yWr5/cv/y5Ex6/
+iRecuLSiwRPvEY5S4VrW4EoHceRDAEcN3cgWo4VCkCdO/QNdtk2/j1iU90lN3bsu
+Rf1/2QvyKHdNQvFLknlUCOIdCkEaAr/DeqPgFanZqnM362Bg7dIYC8MsW3gGaMIp
+EeeaMIem4D+KBqmFET8Ftw==</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><X509Data><X509Certificate>MIIGbDCCBVSgAwIBAgIDAka6MA0GCSqGSIb3DQEBCwUAMIGmMQswCQYDVQQGEwJD
+TDEYMBYGA1UEChMPQWNlcHRhLmNvbSBTLkEuMUgwRgYDVQQDEz9BY2VwdGEuY29t
+IEF1dG9yaWRhZCBDZXJ0aWZpY2Fkb3JhIENsYXNlIDMgUGVyc29uYSBOYXR1cmFs
+IC0gRzQxHjAcBgkqhkiG9w0BCQEWD2luZm9AYWNlcHRhLmNvbTETMBEGA1UEBRMK
+OTY5MTkwNTAtODAeFw0yMjA1MTExOTE0NDBaFw0yNTA1MTExOTE0NDBaMHwxCzAJ
+BgNVBAYTAkNMMRgwFgYDVQQMEw9QRVJTT05BIE5BVFVSQUwxFjAUBgNVBAMTDVhJ
+VSBNSU5HIE1BIC4xJjAkBgkqhkiG9w0BCQEWF1hJVU1JTkdNQTIwMjJAR01BSUwu
+Q09NMRMwEQYDVQQFEwoxMDgxODE3MS0wMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8A
+MIIBCgKCAQEAsoUmZfITuJI4v9yKKankl43yFh6YNXlKyNZ+vR+z8SiT1dloyG5I
+XpGQxvPxW/rTSMVanezR9zlNP26boMh/NdniubQtTJZUqnWzHNPVX0JtTjk9m5Xb
+9fvzxqXYcI9I/s+m2YfTslpZ5TAtvadiNaA6HA7mDdR5FATo7Mw337Y6J+i6F7yW
+r5/cv/y5Ex6/iRecuLSiwRPvEY5S4VrW4EoHceRDAEcN3cgWo4VCkCdO/QNdtk2/
+j1iU90lN3bsuRf1/2QvyKHdNQvFLknlUCOIdCkEaAr/DeqPgFanZqnM362Bg7dIY
+C8MsW3gGaMIpEeeaMIem4D+KBqmFET8FtwIDAQABo4ICyjCCAsYwHwYDVR0jBBgw
+FoAUqv29xek3TfaZTVeOwXEa+evDBuMwHQYDVR0OBBYEFJw/qGjmlfJvJatHAeba
+rfZnMCleMAsGA1UdDwQEAwIE8DAdBgNVHSUEFjAUBggrBgEFBQcDAgYIKwYBBQUH
+AwQwEQYJYIZIAYb4QgEBBAQDAgWgMIH6BgNVHSAEgfIwge8wgewGCCsGAQQBtWsC
+MIHfMDEGCCsGAQUFBwIBFiVodHRwczovL2FjZzQuYWNlcHRhLmNvbS9DUFMtQWNl
+cHRhY29tMIGpBggrBgEFBQcCAjCBnDAWFg9BY2VwdGEuY29tIFMuQS4wAwIBAhqB
+gUVsIHRpdHVsYXIgaGEgc2lkbyB2YWxpZGFkbyBlbiBmb3JtYSBwcmVzZW5jaWFs
+LCBxdWVkYW5kbyBoYWJpbGl0YWRvIGVsIENlcnRpZmljYWRvIHBhcmEgdXNvIHRy
+aWJ1dGFyaW8sIHBhZ29zLCBjb21lcmNpbyB5IG90cm9zLjBaBgNVHRIEUzBRoBgG
+CCsGAQQBwQECoAwWCjk2OTE5MDUwLTigJAYIKwYBBQUHCAOgGDAWDAo5NjkxOTA1
+MC04BggrBgEEAcEBAoEPaW5mb0BhY2VwdGEuY29tMGIGA1UdEQRbMFmgGAYIKwYB
+BAHBAQGgDBYKMTA4MTgxNzEtMKAkBggrBgEFBQcIA6AYMBYMCjEwODE4MTcxLTAG
+CCsGAQQBwQECgRdYSVVNSU5HTUEyMDIyQEdNQUlMLkNPTTBHBggrBgEFBQcBAQQ7
+MDkwNwYIKwYBBQUHMAGGK2h0dHBzOi8vYWNnNC5hY2VwdGEuY29tL2FjZzQvb2Nz
+cC9DbGFzZTMtRzQwPwYDVR0fBDgwNjA0oDKgMIYuaHR0cHM6Ly9hY2c0LmFjZXB0
+YS5jb20vYWNnNC9jcmwvQ2xhc2UzLUc0LmNybDANBgkqhkiG9w0BAQsFAAOCAQEA
+gZND9jPubShNPkRyJnaBnEGUBlKkDTHnu6WW5LagOuWyynzYujZTZYC/JiAtlIV7
+joUY8etnnOcILrU79Fw6J9jdSNtttIEFRmfCavi2ssjJ8tsIfEHVtvhrlzZ+wkM0
+zqqTNHkmvRV4QVPc1SFlre/rPxtomxOcPYlJ9OyGxfi0qErRkuHVeaDEGADzdUWx
+PxYKYeTN4Pnw2+aekL7RomQRizY6epy9kz7u5K0QPPebE32SCNY6+aYseU4CjVx4
+fF6Owu6eFR9veX5OloaNzk/WWA8C5b8XzaBxbHX534/gL7q83WY/yb9J1Waz2pw0
+cdKBKojuAYG5D/jTH4X1CA==</X509Certificate></X509Data></KeyInfo></Signature></EnvioDTE>

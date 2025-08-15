@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Punto de Venta</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+</head>
+<body>
+
+    <div class="container mt-4">
+        <h2 class="text-center mb-4">PUNTO DE VENTA FACTUREMAS</h2>
+
+        <div class="card p-4 shadow">
+            <form id="pos-form">
+                <!-- Primera fila: Cliente y venta rápida -->
+                <div class="row align-items-center mb-3">
+                    <div class="col-md-2 d-flex align-items-center">
+                        <input type="checkbox" id="venta_rapida" class="form-check-input me-2">
+                        <label for="venta_rapida" class="m-0">Venta rápida</label>
+                    </div>
+                    <div class="col-md-6">
+                        <input type="text" id="cliente_busqueda" class="form-control" placeholder="Buscar Cliente por RUT o Nombre">
+                        <div id="cliente_sugerencias" class="list-group mt-1" style="max-height: 200px; overflow-y: auto; display: none;"></div>
+                        <input type="hidden" id="cliente" value="0">
+                    </div>
+                    <div class="col-md-2">
+                        <button type="button" id="limpiar_cliente" class="btn btn-warning w-100">Limpiar</button>
+                    </div>
+                    <div class="col-md-2">
+                        <input type="date" id="fecha_documento" class="form-control">
+                    </div>
+                </div>
+
+                <!-- Segunda fila: Datos del cliente -->
+                <div class="row mb-3">
+                    <div class="col-md-3">
+                        <label>RUT</label>
+                        <input type="text" id="rut" class="form-control">
+                    </div>
+                    <div class="col-md-6">
+                        <label>Razón Social (Nombre)</label>
+                        <input type="text" id="razon_social" class="form-control">
+                    </div>
+                    <div class="col-md-3">
+                        <label>Pedido</label>
+                        <input type="text" id="pedido" class="form-control">
+                    </div>
+                </div>
+
+                <!-- Tercera fila: Dirección y contacto -->
+                <div class="row mb-3">
+                    <div class="col-md-6">
+                        <label>Dirección</label>
+                        <input type="text" id="direccion" class="form-control">
+                    </div>
+                    <div class="col-md-3">
+                        <label>Comuna</label>
+                        <input type="text" id="comuna" class="form-control">
+                    </div>
+                    <div class="col-md-3">
+                        <label>Ciudad</label>
+                        <input type="text" id="ciudad" class="form-control">
+                    </div>
+                </div>
+
+                <div class="row mb-3">
+                    <div class="col-md-6">
+                        <label>Giro</label>
+                        <input type="text" id="giro" class="form-control">
+                    </div>
+                    <div class="col-md-3">
+                        <label>Correo Electrónico</label>
+                        <input type="text" id="email" class="form-control">
+                    </div>
+                    <div class="col-md-3">
+                        <label>Celular</label>
+                        <input type="text" id="celular" class="form-control">
+                    </div>
+                </div>
+
+                <!-- Cuarta fila: Tipo de documento y método de pago -->
+                <div class="row mb-3">
+                    <div class="col-md-3">
+                        <label>Tipo Documento</label>
+                        <select id="tipodoc" class="form-select">
+                            <option value="39">Boleta</option>
+                            <option value="33">Factura</option>
+                            <option value="99">Pedido</option>
+                        </select>
+                    </div>
+                    <div class="col-md-3">
+                        <label>Método de Pago</label>
+                        <select id="metodo_pago" class="form-select">
+                            <option value="efectivo">Efectivo</option>
+                            <option value="tarjeta">Tarjeta</option>
+                            <option value="transferencia">Transferencia</option>
+                        </select>
+                    </div>
+                    <div class="col-md-3 d-flex align-items-end">
+                        <button type="button" id="guardar_cliente" class="btn btn-primary w-100">Guardar Cliente</button>
+                    </div>
+                </div>
+
+                <!-- Campo de búsqueda de productos -->
+                <div class="input-group mb-3">
+                    <input type="text" id="producto_busqueda" class="form-control" placeholder="Busque por Código de Barras / SKU / Descripción">
+                    <div id="producto_sugerencias" class="list-group mt-1" style="max-height: 200px; overflow-y: auto; display: none;"></div>
+                    <input type="hidden" id="codigo_producto" value="">
+                </div>
+
+                <!-- Tabla de productos -->
+                <table class="table table-striped">
+                    <thead>
+                        <tr>
+                            <th>#</th>
+                            <th>Producto</th>
+                            <th>Cantidad</th>
+                            <th>Neto</th>
+                            <th>Total</th>
+                            <th>Eliminar</th>
+                        </tr>
+                    </thead>
+                    <tbody id="lista_productos">
+                        <!-- Productos agregados dinámicamente -->
+                    </tbody>
+                </table>
+
+                <!-- Sección de totales -->
+                <div class="row mt-3">
+                    <div class="col-md-4">
+                        <button type="button" id="procesar_venta" class="btn btn-success w-100">CONFIRMA</button>
+                    </div>
+                    <div class="col-md-8 text-end">
+                        <div class="d-flex justify-content-between">
+                            <label class="fw-bold">Descuento (%):</label>
+                            <input type="number" id="descuento" class="form-control w-25" value="0" min="0" max="100">
+                        </div>
+                        <div class="d-flex justify-content-between">
+                            <label class="fw-bold">Neto:</label>
+                            <span id="neto">$0</span>
+                        </div>
+                        <div class="d-flex justify-content-between">
+                            <label class="fw-bold">IVA (19%):</label>
+                            <span id="iva">$0</span>
+                        </div>
+                        <div class="d-flex justify-content-between">
+                            <h4 class="fw-bold">Total con IVA:</h4>
+                            <h4 id="total">$0</h4>
+                        </div>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

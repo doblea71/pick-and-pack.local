@@ -1,0 +1,852 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<EnvioDTE xmlns="http://www.sii.cl/SiiDte" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sii.cl/SiiDte EnvioDTE_v10.xsd" version="1.0">
+<SetDTE ID="EnlaceFactura_SetDoc">
+	<Caratula version="1.0">
+		<RutEmisor>77948610-9</RutEmisor>
+		<RutEnvia>10818171-0</RutEnvia>
+		<RutReceptor>60803000-K</RutReceptor>
+		<FchResol>2014-08-22</FchResol>
+		<NroResol>80</NroResol>
+		<TmstFirmaEnv>2025-06-09T16:05:52</TmstFirmaEnv>
+		<SubTotDTE>
+			<TpoDTE>33</TpoDTE>
+			<NroDTE>1</NroDTE>
+		</SubTotDTE>
+	</Caratula>
+	<DTE version="1.0">
+<Documento ID="EnlaceFactura_T33F25965">
+	<Encabezado>
+		<IdDoc>
+			<TipoDTE>33</TipoDTE>
+			<Folio>25965</Folio>
+			<FchEmis>2025-06-09</FchEmis>
+			<FmaPago>2</FmaPago>
+			<FchCancel>2025-06-09</FchCancel>
+		<FchVenc>2025-06-09</FchVenc>
+		</IdDoc>
+		<Emisor>
+			<RUTEmisor>77948610-9</RUTEmisor>
+			<RznSoc>IMPORTADORA Y EXPORTADORA HASTOR LIMITAD</RznSoc>
+			<GiroEmis>FERRETERIA VENTA ARTICULOS DE FERRETERIA</GiroEmis>
+			<Acteco>523410</Acteco>
+			<CdgSIISucur>118</CdgSIISucur>
+			<DirOrigen>SAZIE 2896 -2</DirOrigen>
+			<CmnaOrigen>SANTIAGO</CmnaOrigen>
+		<CiudadOrigen>SANTIAGO</CiudadOrigen>
+		</Emisor>
+		<Receptor>
+			<RUTRecep>78040039-0</RUTRecep>
+			<RznSocRecep>SOCIEDAD COMERCIAL DUPAL LIMITADA</RznSocRecep>
+			<GiroRecep>ferreteria</GiroRecep>
+			<DirRecep>COLON 1299</DirRecep>
+			<CmnaRecep>CURICO</CmnaRecep>
+		<CiudadRecep>CURICO</CiudadRecep>
+		</Receptor>
+		<RUTSolicita>10818171-0</RUTSolicita>
+			<Totales>
+			<MntNeto>557521</MntNeto>
+		<TasaIVA>19</TasaIVA>
+		<IVA>105929</IVA>
+		<MntTotal>663450</MntTotal>
+		</Totales>
+	</Encabezado>
+	<Detalle>
+	<NroLinDet>1</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>KM2218</VlrCodigo>
+	</CdgItem>
+	<NmbItem>PICAPORTE RECTO DORADA 1.5</NmbItem>
+	<DscItem>PICAPORTE RECTO DORADA 1.5</DscItem>
+	<QtyItem>12.000</QtyItem>
+	<PrcItem>378.150</PrcItem>
+	<MontoItem>4538</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>2</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>YOS105</VlrCodigo>
+	</CdgItem>
+	<NmbItem>SETLLAVE COMBINADA 5PCS GRANDE ALE-MAN 1</NmbItem>
+	<DscItem>SETLLAVE COMBINADA 5PCS GRANDE ALE-MAN 1</DscItem>
+	<QtyItem>5.000</QtyItem>
+	<PrcItem>1756.300</PrcItem>
+	<MontoItem>8782</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>3</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>16579-3</VlrCodigo>
+	</CdgItem>
+	<NmbItem>MANGUERA ALIMENTACION LAVADORA 2M</NmbItem>
+	<DscItem>MANGUERA ALIMENTACION LAVADORA 2M</DscItem>
+	<QtyItem>5.000</QtyItem>
+	<PrcItem>1554.620</PrcItem>
+	<MontoItem>7773</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>4</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>ASK09372</VlrCodigo>
+	</CdgItem>
+	<NmbItem>NIVEL DE ALUMINIO 12 ASAKI CIMAN</NmbItem>
+	<DscItem>NIVEL DE ALUMINIO 12 ASAKI CIMAN</DscItem>
+	<QtyItem>5.000</QtyItem>
+	<PrcItem>1445.380</PrcItem>
+	<MontoItem>7227</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>5</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>KM185</VlrCodigo>
+	</CdgItem>
+	<NmbItem>NIVEL ALUMINIO CIMAN 18 KAMASA</NmbItem>
+	<DscItem>NIVEL ALUMINIO CIMAN 18 KAMASA</DscItem>
+	<QtyItem>3.000</QtyItem>
+	<PrcItem>2344.540</PrcItem>
+	<MontoItem>7034</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>6</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>KM187</VlrCodigo>
+	</CdgItem>
+	<NmbItem>NIVEL ALUMINIO CMAN 24 KAMASA</NmbItem>
+	<DscItem>NIVEL ALUMINIO CMAN 24 KAMASA</DscItem>
+	<QtyItem>4.000</QtyItem>
+	<PrcItem>2773.110</PrcItem>
+	<MontoItem>11092</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>7</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>KM598</VlrCodigo>
+	</CdgItem>
+	<NmbItem>NIVEL ALUMINIO CIMAN 40 KAMASA</NmbItem>
+	<DscItem>NIVEL ALUMINIO CIMAN 40 KAMASA</DscItem>
+	<QtyItem>3.000</QtyItem>
+	<PrcItem>4277.310</PrcItem>
+	<MontoItem>12832</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>8</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>ASK09361</VlrCodigo>
+	</CdgItem>
+	<NmbItem>NIVEL PLASTICO 9 ASAKI con iman</NmbItem>
+	<DscItem>NIVEL PLASTICO 9 ASAKI con iman</DscItem>
+	<QtyItem>10.000</QtyItem>
+	<PrcItem>672.270</PrcItem>
+	<MontoItem>6723</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>9</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>KM2222</VlrCodigo>
+	</CdgItem>
+	<NmbItem>PICAPORTE RECTO DORADO 4 KAMASA</NmbItem>
+	<DscItem>PICAPORTE RECTO DORADO 4 KAMASA</DscItem>
+	<QtyItem>12.000</QtyItem>
+	<PrcItem>747.900</PrcItem>
+	<MontoItem>8975</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>10</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>PIC010</VlrCodigo>
+	</CdgItem>
+	<NmbItem>PICAPORTE CARCELERO 10 NEGRO</NmbItem>
+	<DscItem>PICAPORTE CARCELERO 10 NEGRO</DscItem>
+	<QtyItem>8.000</QtyItem>
+	<PrcItem>2815.130</PrcItem>
+	<MontoItem>22521</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>11</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>Y00629</VlrCodigo>
+	</CdgItem>
+	<NmbItem>CARCELEROS 8 DORADO</NmbItem>
+	<DscItem>CARCELEROS 8 DORADO</DscItem>
+	<QtyItem>8.000</QtyItem>
+	<PrcItem>924.370</PrcItem>
+	<MontoItem>7395</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>12</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>AK15805</VlrCodigo>
+	</CdgItem>
+	<NmbItem>PRENSA PARA CONECTAR TIERRA 300A</NmbItem>
+	<DscItem>PRENSA PARA CONECTAR TIERRA 300A</DscItem>
+	<QtyItem>5.000</QtyItem>
+	<PrcItem>1168.070</PrcItem>
+	<MontoItem>5840</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>13</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>KM323</VlrCodigo>
+	</CdgItem>
+	<NmbItem>PROTECTOR DE OREJA EY23-1Y</NmbItem>
+	<DscItem>PROTECTOR DE OREJA EY23-1Y</DscItem>
+	<QtyItem>6.000</QtyItem>
+	<PrcItem>2260.500</PrcItem>
+	<MontoItem>13563</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>14</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>ASK08421</VlrCodigo>
+	</CdgItem>
+	<NmbItem>SERRUCHO COSTILLA CON CAJA 12300MM</NmbItem>
+	<DscItem>SERRUCHO COSTILLA CON CAJA 12300MM</DscItem>
+	<QtyItem>6.000</QtyItem>
+	<PrcItem>1806.720</PrcItem>
+	<MontoItem>10840</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>15</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>Y00407</VlrCodigo>
+	</CdgItem>
+	<NmbItem>DUCHA BOLSA NEGRA</NmbItem>
+	<DscItem>DUCHA BOLSA NEGRA</DscItem>
+	<QtyItem>6.000</QtyItem>
+	<PrcItem>2008.400</PrcItem>
+	<MontoItem>12050</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>16</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>E1808</VlrCodigo>
+	</CdgItem>
+	<NmbItem>SET DUCHA RENDONDA CROMADA GRIS CON FLEX</NmbItem>
+	<DscItem>SET DUCHA RENDONDA CROMADA GRIS CON FLEX</DscItem>
+	<QtyItem>5.000</QtyItem>
+	<PrcItem>2512.610</PrcItem>
+	<MontoItem>12563</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>17</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>TN0138</VlrCodigo>
+	</CdgItem>
+	<NmbItem>SET PRENSA C 3 4 Y 5</NmbItem>
+	<DscItem>SET PRENSA C 3 4 Y 5</DscItem>
+	<QtyItem>5.000</QtyItem>
+	<PrcItem>4445.380</PrcItem>
+	<MontoItem>22227</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>18</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>KM1058</VlrCodigo>
+	</CdgItem>
+	<NmbItem>JGO. SIERRA COPA 6PCS KAMASA</NmbItem>
+	<DscItem>JGO. SIERRA COPA 6PCS KAMASA</DscItem>
+	<QtyItem>6.000</QtyItem>
+	<PrcItem>1932.770</PrcItem>
+	<MontoItem>11597</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>19</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>TBA002</VlrCodigo>
+	</CdgItem>
+	<NmbItem>TRAMPA RATON METAL GRANDE</NmbItem>
+	<DscItem>TRAMPA RATON METAL GRANDE</DscItem>
+	<QtyItem>10.000</QtyItem>
+	<PrcItem>756.300</PrcItem>
+	<MontoItem>7563</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>20</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>ASK16051</VlrCodigo>
+	</CdgItem>
+	<NmbItem>JUEGO DE ACOPLE RAPIDO PARA COMPRESOR 5P</NmbItem>
+	<DscItem>JUEGO DE ACOPLE RAPIDO PARA COMPRESOR 5P</DscItem>
+	<QtyItem>5.000</QtyItem>
+	<PrcItem>1840.340</PrcItem>
+	<MontoItem>9202</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>21</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>KM2226</VlrCodigo>
+	</CdgItem>
+	<NmbItem>ALDABA 2.5 KAMASA</NmbItem>
+	<DscItem>ALDABA 2.5 KAMASA</DscItem>
+	<QtyItem>20.000</QtyItem>
+	<PrcItem>420.170</PrcItem>
+	<MontoItem>8403</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>22</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>ADG002</VlrCodigo>
+	</CdgItem>
+	<NmbItem>ALDABA GALVANIZADA 2 UYUSTOOLS</NmbItem>
+	<DscItem>ALDABA GALVANIZADA 2 UYUSTOOLS</DscItem>
+	<QtyItem>20.000</QtyItem>
+	<PrcItem>369.750</PrcItem>
+	<MontoItem>7395</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>23</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>KM2228</VlrCodigo>
+	</CdgItem>
+	<NmbItem>ALDABA 4.5 KAMASA</NmbItem>
+	<DscItem>ALDABA 4.5 KAMASA</DscItem>
+	<QtyItem>10.000</QtyItem>
+	<PrcItem>915.970</PrcItem>
+	<MontoItem>9160</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>24</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>TN0712</VlrCodigo>
+	</CdgItem>
+	<NmbItem>ALDABAGANCON CON OJO 3 X CAJA DE 144PCS</NmbItem>
+	<DscItem>ALDABAGANCON CON OJO 3 X CAJA DE 144PCS</DscItem>
+	<QtyItem>1.000</QtyItem>
+	<PrcItem>7983.190</PrcItem>
+	<MontoItem>7983</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>25</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>ASK05501</VlrCodigo>
+	</CdgItem>
+	<NmbItem>ALICATE PICOLORO 10 ASAKI</NmbItem>
+	<DscItem>ALICATE PICOLORO 10 ASAKI</DscItem>
+	<QtyItem>6.000</QtyItem>
+	<PrcItem>2932.770</PrcItem>
+	<MontoItem>17597</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>26</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>ASK05056</VlrCodigo>
+	</CdgItem>
+	<NmbItem>ALICATE UNIVERSAL 6165MM</NmbItem>
+	<DscItem>ALICATE UNIVERSAL 6165MM</DscItem>
+	<QtyItem>6.000</QtyItem>
+	<PrcItem>2058.820</PrcItem>
+	<MontoItem>12353</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>27</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>ASK05052</VlrCodigo>
+	</CdgItem>
+	<NmbItem>ALICATE UNIVERSAL 8 200MM ASAKI</NmbItem>
+	<DscItem>ALICATE UNIVERSAL 8 200MM ASAKI</DscItem>
+	<QtyItem>6.000</QtyItem>
+	<PrcItem>2260.500</PrcItem>
+	<MontoItem>13563</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>28</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>TN0331</VlrCodigo>
+	</CdgItem>
+	<NmbItem>BISAGRA 1.5 X CAJA 12 PARES</NmbItem>
+	<DscItem>BISAGRA 1.5 X CAJA 12 PARES</DscItem>
+	<QtyItem>5.000</QtyItem>
+	<PrcItem>2092.440</PrcItem>
+	<MontoItem>10462</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>29</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>TN0332</VlrCodigo>
+	</CdgItem>
+	<NmbItem>BISAGRA 2 X CAJA DE 12 PARES</NmbItem>
+	<DscItem>BISAGRA 2 X CAJA DE 12 PARES</DscItem>
+	<QtyItem>5.000</QtyItem>
+	<PrcItem>2260.500</PrcItem>
+	<MontoItem>11303</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>30</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>KM1573</VlrCodigo>
+	</CdgItem>
+	<NmbItem>BROCA PARA METAL ESCALONADA 4-12MM5STEP</NmbItem>
+	<DscItem>BROCA PARA METAL ESCALONADA 4-12MM5STEP</DscItem>
+	<QtyItem>3.000</QtyItem>
+	<PrcItem>1957.980</PrcItem>
+	<MontoItem>5874</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>31</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>ASK01122</VlrCodigo>
+	</CdgItem>
+	<NmbItem>BROCA ESCALONADA 4-20MM9STEP</NmbItem>
+	<DscItem>BROCA ESCALONADA 4-20MM9STEP</DscItem>
+	<QtyItem>3.000</QtyItem>
+	<PrcItem>2260.500</PrcItem>
+	<MontoItem>6782</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>32</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>ASK01123</VlrCodigo>
+	</CdgItem>
+	<NmbItem>BROCA ESCALONADA ASAKI 4-32MM15STEP</NmbItem>
+	<DscItem>BROCA ESCALONADA ASAKI 4-32MM15STEP</DscItem>
+	<QtyItem>3.000</QtyItem>
+	<PrcItem>3605.040</PrcItem>
+	<MontoItem>10815</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>33</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>KM606</VlrCodigo>
+	</CdgItem>
+	<NmbItem>BROCA SDS PLUS 12X210MM</NmbItem>
+	<DscItem>BROCA SDS PLUS 12X210MM</DscItem>
+	<QtyItem>6.000</QtyItem>
+	<PrcItem>1084.030</PrcItem>
+	<MontoItem>6504</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>34</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>KM610</VlrCodigo>
+	</CdgItem>
+	<NmbItem>BROCA SDS PLUS 12X450MM</NmbItem>
+	<DscItem>BROCA SDS PLUS 12X450MM</DscItem>
+	<QtyItem>6.000</QtyItem>
+	<PrcItem>1756.300</PrcItem>
+	<MontoItem>10538</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>35</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>KM738</VlrCodigo>
+	</CdgItem>
+	<NmbItem>BROCA SDS PLUS 14X210MM KAMASA</NmbItem>
+	<DscItem>BROCA SDS PLUS 14X210MM KAMASA</DscItem>
+	<QtyItem>10.000</QtyItem>
+	<PrcItem>630.250</PrcItem>
+	<MontoItem>6303</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>36</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>KM605</VlrCodigo>
+	</CdgItem>
+	<NmbItem>BROCA SDS PLUS 38X210MM KAMASA</NmbItem>
+	<DscItem>BROCA SDS PLUS 38X210MM KAMASA</DscItem>
+	<QtyItem>6.000</QtyItem>
+	<PrcItem>915.970</PrcItem>
+	<MontoItem>5496</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>37</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>ASK02015</VlrCodigo>
+	</CdgItem>
+	<NmbItem>CUCHILLO CARTONERO ALEACION ALUMINIO ASA</NmbItem>
+	<DscItem>CUCHILLO CARTONERO ALEACION ALUMINIO ASA</DscItem>
+	<QtyItem>6.000</QtyItem>
+	<PrcItem>1756.300</PrcItem>
+	<MontoItem>10538</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>38</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>ASK02003</VlrCodigo>
+	</CdgItem>
+	<NmbItem>CUCHILLO CARTONERO MODELO ASK02003</NmbItem>
+	<DscItem>CUCHILLO CARTONERO MODELO ASK02003</DscItem>
+	<QtyItem>15.000</QtyItem>
+	<PrcItem>638.660</PrcItem>
+	<MontoItem>9580</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>39</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>ASK02016</VlrCodigo>
+	</CdgItem>
+	<NmbItem>CUCHILLO CARTONERO ALEACION DE ALUMINIO</NmbItem>
+	<DscItem>CUCHILLO CARTONERO ALEACION DE ALUMINIO</DscItem>
+	<QtyItem>15.000</QtyItem>
+	<PrcItem>831.930</PrcItem>
+	<MontoItem>12479</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>40</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>KM080</VlrCodigo>
+	</CdgItem>
+	<NmbItem>CUCHILLO PCORTAR CUERO</NmbItem>
+	<DscItem>CUCHILLO PCORTAR CUERO</DscItem>
+	<QtyItem>6.000</QtyItem>
+	<PrcItem>2260.500</PrcItem>
+	<MontoItem>13563</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>41</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>KM084</VlrCodigo>
+	</CdgItem>
+	<NmbItem>CUCHILLO CARTONERO 102X18M KAMASA</NmbItem>
+	<DscItem>CUCHILLO CARTONERO 102X18M KAMASA</DscItem>
+	<QtyItem>15.000</QtyItem>
+	<PrcItem>747.900</PrcItem>
+	<MontoItem>11219</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>42</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>FAS4</VlrCodigo>
+	</CdgItem>
+	<NmbItem>CINTA DOBLE FAS 2PCS</NmbItem>
+	<DscItem>CINTA DOBLE FAS 2PCS</DscItem>
+	<QtyItem>15.000</QtyItem>
+	<PrcItem>378.150</PrcItem>
+	<MontoItem>5672</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>43</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>TN0510</VlrCodigo>
+	</CdgItem>
+	<NmbItem>MACETA DE GOMA 16OZ</NmbItem>
+	<DscItem>MACETA DE GOMA 16OZ</DscItem>
+	<QtyItem>6.000</QtyItem>
+	<PrcItem>1252.100</PrcItem>
+	<MontoItem>7513</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>44</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>TN0509</VlrCodigo>
+	</CdgItem>
+	<NmbItem>MACETA 12OZ</NmbItem>
+	<DscItem>MACETA 12OZ</DscItem>
+	<QtyItem>4.000</QtyItem>
+	<PrcItem>915.970</PrcItem>
+	<MontoItem>3664</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>45</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>KM1396</VlrCodigo>
+	</CdgItem>
+	<NmbItem>CORCHETE P GRAPADORA 1.2X10X10MM KAMASA</NmbItem>
+	<DscItem>CORCHETE P GRAPADORA 1.2X10X10MM KAMASA</DscItem>
+	<QtyItem>20.000</QtyItem>
+	<PrcItem>462.180</PrcItem>
+	<MontoItem>9244</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>46</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>KM1397</VlrCodigo>
+	</CdgItem>
+	<NmbItem>CORCHETE P GRAPADORA 1.2X10X12MM KAMASA</NmbItem>
+	<DscItem>CORCHETE P GRAPADORA 1.2X10X12MM KAMASA</DscItem>
+	<QtyItem>20.000</QtyItem>
+	<PrcItem>546.220</PrcItem>
+	<MontoItem>10924</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>47</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>KM1390</VlrCodigo>
+	</CdgItem>
+	<NmbItem>CORCHETE P GRAPADORA 0.7X10X6MM KAMASA</NmbItem>
+	<DscItem>CORCHETE P GRAPADORA 0.7X10X6MM KAMASA</DscItem>
+	<QtyItem>20.000</QtyItem>
+	<PrcItem>294.120</PrcItem>
+	<MontoItem>5882</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>48</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>TN0466</VlrCodigo>
+	</CdgItem>
+	<NmbItem>CORCHETE 8MMX1.2MM</NmbItem>
+	<DscItem>CORCHETE 8MMX1.2MM</DscItem>
+	<QtyItem>20.000</QtyItem>
+	<PrcItem>420.170</PrcItem>
+	<MontoItem>8403</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>49</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>COD008</VlrCodigo>
+	</CdgItem>
+	<NmbItem>CORDEL 8MM X 15M</NmbItem>
+	<DscItem>CORDEL 8MM X 15M</DscItem>
+	<QtyItem>10.000</QtyItem>
+	<PrcItem>915.970</PrcItem>
+	<MontoItem>9160</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>50</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>COD010</VlrCodigo>
+	</CdgItem>
+	<NmbItem>CORDEL 10MM X 15M</NmbItem>
+	<DscItem>CORDEL 10MM X 15M</DscItem>
+	<QtyItem>10.000</QtyItem>
+	<PrcItem>1504.200</PrcItem>
+	<MontoItem>15042</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>51</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>COD006</VlrCodigo>
+	</CdgItem>
+	<NmbItem>CORDEL 6MM X 15M</NmbItem>
+	<DscItem>CORDEL 6MM X 15M</DscItem>
+	<QtyItem>10.000</QtyItem>
+	<PrcItem>546.220</PrcItem>
+	<MontoItem>5462</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>52</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>Y00376</VlrCodigo>
+	</CdgItem>
+	<NmbItem>CUELLO PLAVAPLAVO 34 FLEXIBLE</NmbItem>
+	<DscItem>CUELLO PLAVAPLAVO 34 FLEXIBLE</DscItem>
+	<QtyItem>5.000</QtyItem>
+	<PrcItem>1840.340</PrcItem>
+	<MontoItem>9202</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>53</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>KM1718</VlrCodigo>
+	</CdgItem>
+	<NmbItem>CUNA DE NIVELACION CERAMICA KAMASA 100PC</NmbItem>
+	<DscItem>CUNA DE NIVELACION CERAMICA KAMASA 100PC</DscItem>
+	<QtyItem>3.000</QtyItem>
+	<PrcItem>2008.400</PrcItem>
+	<MontoItem>6025</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>54</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>KM1764</VlrCodigo>
+	</CdgItem>
+	<NmbItem>DISCO PPULIR MADERA 100MM TIPO INCLINADO</NmbItem>
+	<DscItem>DISCO PPULIR MADERA 100MM TIPO INCLINADO</DscItem>
+	<QtyItem>3.000</QtyItem>
+	<PrcItem>3100.840</PrcItem>
+	<MontoItem>9303</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>55</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>KM1762</VlrCodigo>
+	</CdgItem>
+	<NmbItem>DISCO PARA PULIR DE MADERA 100MM TIPO PL</NmbItem>
+	<DscItem>DISCO PARA PULIR DE MADERA 100MM TIPO PL</DscItem>
+	<QtyItem>3.000</QtyItem>
+	<PrcItem>2798.320</PrcItem>
+	<MontoItem>8395</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>56</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>KM1767</VlrCodigo>
+	</CdgItem>
+	<NmbItem>DISCO PPULIR MADERA 100MM TIPO CURVO</NmbItem>
+	<DscItem>DISCO PPULIR MADERA 100MM TIPO CURVO</DscItem>
+	<QtyItem>3.000</QtyItem>
+	<PrcItem>2605.040</PrcItem>
+	<MontoItem>7815</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>57</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>TN0223</VlrCodigo>
+	</CdgItem>
+	<NmbItem>DISCO PARA PULIR 115MM</NmbItem>
+	<DscItem>DISCO PARA PULIR 115MM</DscItem>
+	<QtyItem>3.000</QtyItem>
+	<PrcItem>4361.340</PrcItem>
+	<MontoItem>13084</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>58</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>ASK08881</VlrCodigo>
+	</CdgItem>
+	<NmbItem>DISCO PARA PULIR 115MM ASAKI</NmbItem>
+	<DscItem>DISCO PARA PULIR 115MM ASAKI</DscItem>
+	<QtyItem>6.000</QtyItem>
+	<PrcItem>747.900</PrcItem>
+	<MontoItem>4487</MontoItem>
+	</Detalle>
+	<TED version="1.0"><DD><RE>77948610-9</RE><TD>33</TD><F>25965</F><FE>2025-06-09</FE><RR>78040039-0</RR><RSR>SOCIEDAD COMERCIAL DUPAL LIMITADA</RSR><MNT>663450</MNT><IT1>PICAPORTE RECTO DORADA 1.5</IT1><CAF version="1.0"><DA><RE>77948610-9</RE><RS>IMPORTADORA Y EXPORTADORA HASTOR LIMITAD</RS><TD>33</TD><RNG><D>25439</D><H>26526</H></RNG><FA>2025-03-27</FA><RSAPK><M>5SBtQfx84jC2DosPruzqkIsAPXVc/qJgwfomv1Qgqf29+g3xYpIFuAiHkN3s+YUd9c7NNiah0lrTYA2YWosBrQ==</M><E>Aw==</E></RSAPK><IDK>300</IDK></DA><FRMA algoritmo="SHA1withRSA">f9TbVPqoQnCI0kly2fVi/wHhY5Hy48NAeX4DSzwSA9xOf05w3+KAIkZ6q0QlXecy3OSKYl6eUFOA4uKyZsntJA==</FRMA></CAF><TSTED>2025-06-09T16:05:52</TSTED></DD><FRMT algoritmo="SHA1withRSA">JR3KbtfB6jpQVXEnp/Y1kd0sIZrOCRiHuonvzL6ZvniicUX6aJRLfkL4JPuflcCo05uhRhZxqV/WWSEXwDt8sw==</FRMT></TED>
+<TmstFirma>2025-06-09T16:05:52</TmstFirma></Documento>
+<Signature xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo xmlns="http://www.w3.org/2000/09/xmldsig#"><CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1"/><Reference URI="#EnlaceFactura_T33F25965"><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1"/><DigestValue>UOAbtb8Wvp9QeACE5x2JY8my57w=</DigestValue></Reference></SignedInfo><SignatureValue>ornoekXYM7FdTFnv4yxCmZvPaYrk+M9o06E5oZt8X9nQgHrMUdwqymJWEEoSFHk8
+rUWg4DGK68Ie5uIL7VLCNnCLnRFrmwOAKOvRiBlDu4CjXApUoM0xzgjc6YIRx01O
+u2COtYeO/5+SSVm+f+yxJ7d0WkWeHDQ3l9Hs1FiVdKyrz3JFWY4yJBTKBDinrrRY
+6fNNyWX0NwkpQrre3jvOEjlQNoHmcEUgZY/hrl4W0x4EDbTtQBap0yWWtTN/8n2T
+XHqzxtP/JnBKZ0koDeg9Vh8J6akIGxynjYFED8IDFPgo+YYnj9BTDM8tocHRFHMS
+g7IP9Xbn6HlZ6x/VdD5VHA==</SignatureValue><KeyInfo><KeyValue><RSAKeyValue><Modulus>1XXFIu6IozpuYoEqBRcX59NzKwM5dB0xSxUyMvYrSO9+sh1god+DcKqfATtayyrE
+8H0RgogyaSwjKQqjHCzF9GhmTXw+2ciKFIcPnMfVjux+UeGLYvOqWteBQIkkuskM
+fGLgt7lyVFg6Dre25REvN1W/sWhglzvT69QsaJWvocSU5VjsylyCiih5YTPaKbio
+F2LTfFzVFzdK71Pu+QG9J07lMN4i3DxEg00Vpih4yk8S4bFFnqyDzzvjvGHTz9R9
+PrNc1alTvh8UJvPePCKZaZHqJwDjkZnKAXNxrVz76iVjigsOtw4VpdZ7u+0W4r6+
+nLUfP55wyOllbIp386oXPw==</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><X509Data><X509Certificate>MIIHqTCCBZGgAwIBAgIKNZXV9AABAA3vujANBgkqhkiG9w0BAQsFADCBvzELMAkG
+A1UEBhMCQ0wxHTAbBgNVBAgTFFJlZ2lvbiBNZXRyb3BvbGl0YW5hMREwDwYDVQQH
+EwhTYW50aWFnbzEUMBIGA1UEChMLRS1DRVJUQ0hJTEUxIDAeBgNVBAsTF0F1dG9y
+aWRhZCBDZXJ0aWZpY2Fkb3JhMR4wHAYDVQQDExVFLUNFUlRDSElMRSBDQSBGRVMg
+MDIxJjAkBgkqhkiG9w0BCQEWF3NjbGllbnRlQGUtY2VydGNoaWxlLmNsMB4XDTI1
+MDQxMjE3NDQzMloXDTI4MDQxMTE3NDQzMlowgaUxCzAJBgNVBAYTAkNMMSIwIAYD
+VQQIExlNRVRST1BPTElUQU5BIERFIFNBTlRJQUdPMREwDwYDVQQHEwhTQU5USUFH
+TzERMA8GA1UEChMIWElVIE1JTkcxCjAIBgNVBAsMASoxFTATBgNVBAMTDFhJVSBN
+SU5HIE1BIDEpMCcGCSqGSIb3DQEJARYaT1NDQVJQSVpBUlJPQ1JVWkBHTUFJTC5D
+T00wggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIBAQDVdcUi7oijOm5igSoF
+Fxfn03MrAzl0HTFLFTIy9itI736yHWCh34Nwqp8BO1rLKsTwfRGCiDJpLCMpCqMc
+LMX0aGZNfD7ZyIoUhw+cx9WO7H5R4Yti86pa14FAiSS6yQx8YuC3uXJUWDoOt7bl
+ES83Vb+xaGCXO9Pr1Cxola+hxJTlWOzKXIKKKHlhM9opuKgXYtN8XNUXN0rvU+75
+Ab0nTuUw3iLcPESDTRWmKHjKTxLhsUWerIPPO+O8YdPP1H0+s1zVqVO+HxQm8948
+IplpkeonAOORmcoBc3GtXPvqJWOKCw63DhWl1nu77Rbivr6ctR8/nnDI6WVsinfz
+qhc/AgMBAAGjggK9MIICuTCCAV8GA1UdIASCAVYwggFSMIIBTgYIKwYBBAHDUgUw
+ggFAMD0GCCsGAQUFBwIBFjFodHRwczovL3d3dy5lLWNlcnRjaGlsZS5jbC9wb2xp
+dGljYXMteS1wcmFjdGljYXMvMIH+BggrBgEFBQcCAjCB8R6B7gBFAGwAIAByAGUA
+cwBwAG8AbgBkAGUAcgAgAGUAcwB0AGUAIABmAG8AcgBtAHUAbABhAHIAaQBvACAA
+ZQBzACAAdQBuACAAcgBlAHEAdQBpAHMAaQB0AG8AIABpAG4AZABpAHMAcABlAG4A
+cwBhAGIAbABlACAAcABhAHIAYQAgAGQAYQByACAAaQBuAGkAYwBpAG8AIABhAGwA
+IABwAHIAbwBjAGUAcwBvACAAZABlACAAYwBlAHIAdABpAGYAaQBjAGEAYwBpAPMA
+bgAuACAAUABvAHMAdABlAHIAaQBvAHIAbQBlAG4AdABlACwwHQYDVR0OBBYEFKMk
+qNe8e8m+B6nxtm48BRUbDgJIMAsGA1UdDwQEAwIE8DAjBgNVHREEHDAaoBgGCCsG
+AQQBwQEBoAwWCjEwODE4MTcxLTAwHwYDVR0jBBgwFoAUdNYhs/Ra6C18u1kGY0Pv
+abQ6kwQwQAYDVR0fBDkwNzA1oDOgMYYvaHR0cDovL2NybC5lY2VydGNoaWxlLmNs
+L0UtQ0VSVENISUxFQ0FGRVMwMi5jcmwwPQYIKwYBBQUHAQEEMTAvMC0GCCsGAQUF
+BzABhiFodHRwOi8vb2NzcGZlcy5lY2VydGNoaWxlLmNsL29jc3AwPAYJKwYBBAGC
+NxUHBC8wLQYlKwYBBAGCNxUIgd3STZfUOoaJnQaHiM5vg6/MYEWG0uwIhsfKfQIB
+ZAIBBzAjBgNVHRIEHDAaoBgGCCsGAQQBwQECoAwWCjk2OTI4MTgwLTUwDQYJKoZI
+hvcNAQELBQADggIBAGC/eh7CCP5+MNjVCIww/S2g2PgwK4hUr1ULt2pNJ2MR9v1h
+O/Cnaso78kkXYZ84Qaj5sBrcA1f/RdLpn3pkdY7R0n68aT23ByZOZYhfR7bHWC9+
+99he0ouTU4oln2BIXrk/4lfMedRVUmMt5dnDxottHOSg8AEEB2hy6HmgGg5GOmnG
+fmXPQS2SNLMa31qoUamjwLK690nlRDNrCuRoR/h3e93WoCC5donKbgWqIsrlU3/e
+IIsxHlF5wNZr6m54nu/t97dtASjeHogjdbbUsaHCSXLW8C3sYaZz8eBTwybhMl3/
+YAjAkiVYUqBQTunJb/QjQkGvsBYsatdJpjQMpBza9XQhXvsQXlSWysRj/SQfaSsb
+amRp5HktQBjvyvM9gmcGeccKJC50e31bgtpfKxq311vxRVaEBUz0CTgy3WkVOvaF
+FUtd/u9K3yrRvcAdwd+7vJezZwIN2ls6OEiRsXI221PLM6gPFCUrDzbE7CNP1nhp
+dIWjrYYVuhJsRKcHdk2kzV8AoR90+d2ndwbfQnsvMrA+YJr/H/odBBJ0nhuBZv0D
+7kl2rOJF85lWs5WveYlWIUNWcDzmPbbyR3J5ntEpSJy6buSlre7nE+0+tKIgn18X
+n4OL8tzH+nTataExpZNZ5/5TADiM0h4k+z64n1fnDAJ1KfpzXU21lX1b/PQ6</X509Certificate></X509Data></KeyInfo></Signature></DTE>
+	</SetDTE><Signature xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo xmlns="http://www.w3.org/2000/09/xmldsig#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"><CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1"/><Reference URI="#EnlaceFactura_SetDoc"><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1"/><DigestValue>EQaN7WxetZedfi/iRnH7ZgYhRMw=</DigestValue></Reference></SignedInfo><SignatureValue>xhRhRxhz4pJhgNpwo9ckga9hXnktRQyjmeWbdcG/mJfIUzJf88LIHVSIT6OM9j5X
+Xu2nbtHAlxrcHr0Gw8uvM7c/9dF+Y9tY6hm6yZPt5D143cqelOjZn9L62wzY4/Sn
+GojYIAhH/a7r2WCLVN4niRjqGDY8PwWdunF46uv6CKcEEi8KxF4+1mbD2sEXFmZC
+z81Cc1RxkAZzJGPPKYGsNmQgsHxqVRer+r3JqkhPGiugGXo+SmsYW5SGJUc8tHPy
+tSsqT1H0cbGs9kcSRCH3wKJZFAwT0yPYHroek/H5oGvA8ANdueuevcCbA7gg2Hta
+/4r6Vl5MZ8BskcVzzy52FA==</SignatureValue><KeyInfo><KeyValue><RSAKeyValue><Modulus>1XXFIu6IozpuYoEqBRcX59NzKwM5dB0xSxUyMvYrSO9+sh1god+DcKqfATtayyrE
+8H0RgogyaSwjKQqjHCzF9GhmTXw+2ciKFIcPnMfVjux+UeGLYvOqWteBQIkkuskM
+fGLgt7lyVFg6Dre25REvN1W/sWhglzvT69QsaJWvocSU5VjsylyCiih5YTPaKbio
+F2LTfFzVFzdK71Pu+QG9J07lMN4i3DxEg00Vpih4yk8S4bFFnqyDzzvjvGHTz9R9
+PrNc1alTvh8UJvPePCKZaZHqJwDjkZnKAXNxrVz76iVjigsOtw4VpdZ7u+0W4r6+
+nLUfP55wyOllbIp386oXPw==</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><X509Data><X509Certificate>MIIHqTCCBZGgAwIBAgIKNZXV9AABAA3vujANBgkqhkiG9w0BAQsFADCBvzELMAkG
+A1UEBhMCQ0wxHTAbBgNVBAgTFFJlZ2lvbiBNZXRyb3BvbGl0YW5hMREwDwYDVQQH
+EwhTYW50aWFnbzEUMBIGA1UEChMLRS1DRVJUQ0hJTEUxIDAeBgNVBAsTF0F1dG9y
+aWRhZCBDZXJ0aWZpY2Fkb3JhMR4wHAYDVQQDExVFLUNFUlRDSElMRSBDQSBGRVMg
+MDIxJjAkBgkqhkiG9w0BCQEWF3NjbGllbnRlQGUtY2VydGNoaWxlLmNsMB4XDTI1
+MDQxMjE3NDQzMloXDTI4MDQxMTE3NDQzMlowgaUxCzAJBgNVBAYTAkNMMSIwIAYD
+VQQIExlNRVRST1BPTElUQU5BIERFIFNBTlRJQUdPMREwDwYDVQQHEwhTQU5USUFH
+TzERMA8GA1UEChMIWElVIE1JTkcxCjAIBgNVBAsMASoxFTATBgNVBAMTDFhJVSBN
+SU5HIE1BIDEpMCcGCSqGSIb3DQEJARYaT1NDQVJQSVpBUlJPQ1JVWkBHTUFJTC5D
+T00wggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIBAQDVdcUi7oijOm5igSoF
+Fxfn03MrAzl0HTFLFTIy9itI736yHWCh34Nwqp8BO1rLKsTwfRGCiDJpLCMpCqMc
+LMX0aGZNfD7ZyIoUhw+cx9WO7H5R4Yti86pa14FAiSS6yQx8YuC3uXJUWDoOt7bl
+ES83Vb+xaGCXO9Pr1Cxola+hxJTlWOzKXIKKKHlhM9opuKgXYtN8XNUXN0rvU+75
+Ab0nTuUw3iLcPESDTRWmKHjKTxLhsUWerIPPO+O8YdPP1H0+s1zVqVO+HxQm8948
+IplpkeonAOORmcoBc3GtXPvqJWOKCw63DhWl1nu77Rbivr6ctR8/nnDI6WVsinfz
+qhc/AgMBAAGjggK9MIICuTCCAV8GA1UdIASCAVYwggFSMIIBTgYIKwYBBAHDUgUw
+ggFAMD0GCCsGAQUFBwIBFjFodHRwczovL3d3dy5lLWNlcnRjaGlsZS5jbC9wb2xp
+dGljYXMteS1wcmFjdGljYXMvMIH+BggrBgEFBQcCAjCB8R6B7gBFAGwAIAByAGUA
+cwBwAG8AbgBkAGUAcgAgAGUAcwB0AGUAIABmAG8AcgBtAHUAbABhAHIAaQBvACAA
+ZQBzACAAdQBuACAAcgBlAHEAdQBpAHMAaQB0AG8AIABpAG4AZABpAHMAcABlAG4A
+cwBhAGIAbABlACAAcABhAHIAYQAgAGQAYQByACAAaQBuAGkAYwBpAG8AIABhAGwA
+IABwAHIAbwBjAGUAcwBvACAAZABlACAAYwBlAHIAdABpAGYAaQBjAGEAYwBpAPMA
+bgAuACAAUABvAHMAdABlAHIAaQBvAHIAbQBlAG4AdABlACwwHQYDVR0OBBYEFKMk
+qNe8e8m+B6nxtm48BRUbDgJIMAsGA1UdDwQEAwIE8DAjBgNVHREEHDAaoBgGCCsG
+AQQBwQEBoAwWCjEwODE4MTcxLTAwHwYDVR0jBBgwFoAUdNYhs/Ra6C18u1kGY0Pv
+abQ6kwQwQAYDVR0fBDkwNzA1oDOgMYYvaHR0cDovL2NybC5lY2VydGNoaWxlLmNs
+L0UtQ0VSVENISUxFQ0FGRVMwMi5jcmwwPQYIKwYBBQUHAQEEMTAvMC0GCCsGAQUF
+BzABhiFodHRwOi8vb2NzcGZlcy5lY2VydGNoaWxlLmNsL29jc3AwPAYJKwYBBAGC
+NxUHBC8wLQYlKwYBBAGCNxUIgd3STZfUOoaJnQaHiM5vg6/MYEWG0uwIhsfKfQIB
+ZAIBBzAjBgNVHRIEHDAaoBgGCCsGAQQBwQECoAwWCjk2OTI4MTgwLTUwDQYJKoZI
+hvcNAQELBQADggIBAGC/eh7CCP5+MNjVCIww/S2g2PgwK4hUr1ULt2pNJ2MR9v1h
+O/Cnaso78kkXYZ84Qaj5sBrcA1f/RdLpn3pkdY7R0n68aT23ByZOZYhfR7bHWC9+
+99he0ouTU4oln2BIXrk/4lfMedRVUmMt5dnDxottHOSg8AEEB2hy6HmgGg5GOmnG
+fmXPQS2SNLMa31qoUamjwLK690nlRDNrCuRoR/h3e93WoCC5donKbgWqIsrlU3/e
+IIsxHlF5wNZr6m54nu/t97dtASjeHogjdbbUsaHCSXLW8C3sYaZz8eBTwybhMl3/
+YAjAkiVYUqBQTunJb/QjQkGvsBYsatdJpjQMpBza9XQhXvsQXlSWysRj/SQfaSsb
+amRp5HktQBjvyvM9gmcGeccKJC50e31bgtpfKxq311vxRVaEBUz0CTgy3WkVOvaF
+FUtd/u9K3yrRvcAdwd+7vJezZwIN2ls6OEiRsXI221PLM6gPFCUrDzbE7CNP1nhp
+dIWjrYYVuhJsRKcHdk2kzV8AoR90+d2ndwbfQnsvMrA+YJr/H/odBBJ0nhuBZv0D
+7kl2rOJF85lWs5WveYlWIUNWcDzmPbbyR3J5ntEpSJy6buSlre7nE+0+tKIgn18X
+n4OL8tzH+nTataExpZNZ5/5TADiM0h4k+z64n1fnDAJ1KfpzXU21lX1b/PQ6</X509Certificate></X509Data></KeyInfo></Signature></EnvioDTE>

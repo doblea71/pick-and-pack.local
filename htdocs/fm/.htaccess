@@ -1,0 +1,26 @@
+
+# Protege el directorio raíz
+<FilesMatch "^\.ht">
+    Require all denied
+</FilesMatch>
+
+# Deshabilitar listado de directorios:
+Options -Indexes
+
+# Limitar métodos HTTP:
+<FilesMatch "\.(htaccess|htpasswd|ini|phps|fla|psd|log|sh|inc|bak|sql)$">
+    Order Allow,Deny
+    Deny from all
+</FilesMatch>
+
+# Proteger archivos sensibles
+<FilesMatch "\.(htaccess|htpasswd|ini|phps|fla|psd|log|sh|inc|bak|sql)$">
+    Order Allow,Deny
+    Deny from all
+</FilesMatch>
+
+#AuthType Basic
+#AuthName "Área restringida"
+#AuthUserFile "C:/xampp/.htpasswd"
+#Require valid-user
+

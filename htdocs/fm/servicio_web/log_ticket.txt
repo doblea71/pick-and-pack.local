@@ -1,0 +1,121 @@
+77614859-8
+77614859-8
+77614859-8
+77614859-8
+77614859-8
+articulos_77614859
+ 
+			SELECT pe.descuentototal, pe.impresora, cl.nombre, cl.nif 
+			FROM pedidos_77614859 pe 
+			LEFT JOIN clientes_77614859 cl ON pe.codcliente=cl.codcliente 	
+			WHERE pe.codpedido='43'
+		
+/home/facture1/fmas/dtes/43_0.txt
+77614859-8
+articulos_77614859
+ 
+			SELECT pe.descuentototal, pe.impresora, cl.nombre, cl.nif 
+			FROM pedidos_77614859 pe 
+			LEFT JOIN clientes_77614859 cl ON pe.codcliente=cl.codcliente 	
+			WHERE pe.codpedido='40'
+		
+/home/facture1/fmas/dtes/40_0.txt
+77614859-8
+articulos_77614859
+ 
+			SELECT pe.descuentototal, pe.impresora, cl.nombre, cl.nif 
+			FROM pedidos_77614859 pe 
+			LEFT JOIN clientes_77614859 cl ON pe.codcliente=cl.codcliente 	
+			WHERE pe.codpedido='44'
+		
+/home/facture1/fmas/dtes/44_0.txt
+77614859-8
+articulos_77614859
+ 
+			SELECT pe.descuentototal, pe.impresora, cl.nombre, cl.nif 
+			FROM pedidos_77614859 pe 
+			LEFT JOIN clientes_77614859 cl ON pe.codcliente=cl.codcliente 	
+			WHERE pe.codpedido='45'
+		
+/home/facture1/fmas/dtes/45_0.txt
+77614859-8
+articulos_77614859
+ 
+			SELECT pe.descuentototal, pe.impresora, cl.nombre, cl.nif 
+			FROM pedidos_77614859 pe 
+			LEFT JOIN clientes_77614859 cl ON pe.codcliente=cl.codcliente 	
+			WHERE pe.codpedido='46'
+		
+/home/facture1/fmas/dtes/46_0.txt
+77614859-8
+articulos_77614859
+ 
+			SELECT pe.descuentototal, pe.impresora, cl.nombre, cl.nif 
+			FROM pedidos_77614859 pe 
+			LEFT JOIN clientes_77614859 cl ON pe.codcliente=cl.codcliente 	
+			WHERE pe.codpedido='47'
+		
+/home/facture1/fmas/dtes/47_0.txt
+77614859-8
+articulos_77614859
+ 
+			SELECT pe.descuentototal, pe.impresora, cl.nombre, cl.nif 
+			FROM pedidos_77614859 pe 
+			LEFT JOIN clientes_77614859 cl ON pe.codcliente=cl.codcliente 	
+			WHERE pe.codpedido='46'
+		
+/home/facture1/fmas/dtes/46_0.txt
+77614859-8
+articulos_77614859
+ 
+			SELECT pe.descuentototal, pe.impresora, cl.nombre, cl.nif 
+			FROM pedidos_77614859 pe 
+			LEFT JOIN clientes_77614859 cl ON pe.codcliente=cl.codcliente 	
+			WHERE pe.codpedido='46'
+		
+/home/facture1/fmas/dtes/46_0.txt
+77614859-8
+articulos_77614859
+ 
+			SELECT pe.descuentototal, pe.impresora, cl.nombre, cl.nif 
+			FROM pedidos_77614859 pe 
+			LEFT JOIN clientes_77614859 cl ON pe.codcliente=cl.codcliente 	
+			WHERE pe.codpedido='48'
+		
+/home/facture1/fmas/dtes/48_0.txt
+77614859-8
+articulos_77614859
+ 
+			SELECT pe.descuentototal, pe.impresora, cl.nombre, cl.nif 
+			FROM pedidos_77614859 pe 
+			LEFT JOIN clientes_77614859 cl ON pe.codcliente=cl.codcliente 	
+			WHERE pe.codpedido='49'
+		
+/home/facture1/fmas/dtes/49_0.txt
+77614859-8
+articulos_77614859
+ 
+			SELECT pe.descuentototal, pe.impresora, cl.nombre, cl.nif 
+			FROM pedidos_77614859 pe 
+			LEFT JOIN clientes_77614859 cl ON pe.codcliente=cl.codcliente 	
+			WHERE pe.codpedido='50'
+		
+/home/facture1/fmas/dtes/50_0.txt
+77614859-8
+articulos_77614859
+ 
+			SELECT pe.descuentototal, pe.impresora, cl.nombre, cl.nif 
+			FROM pedidos_77614859 pe 
+			LEFT JOIN clientes_77614859 cl ON pe.codcliente=cl.codcliente 	
+			WHERE pe.codpedido='51'
+		
+/home/facture1/fmas/dtes/51_0.txt
+77614859-8
+articulos_77614859
+ 
+			SELECT pe.descuentototal, pe.impresora, cl.nombre, cl.nif 
+			FROM pedidos_77614859 pe 
+			LEFT JOIN clientes_77614859 cl ON pe.codcliente=cl.codcliente 	
+			WHERE pe.codpedido='49'
+		
+/home/facture1/fmas/dtes/49_0.txt

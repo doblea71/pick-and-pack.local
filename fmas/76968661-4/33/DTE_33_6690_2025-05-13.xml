@@ -1,0 +1,427 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<EnvioDTE xmlns="http://www.sii.cl/SiiDte" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sii.cl/SiiDte EnvioDTE_v10.xsd" version="1.0">
+<SetDTE ID="EnlaceFactura_SetDoc">
+	<Caratula version="1.0">
+		<RutEmisor>76968661-4</RutEmisor>
+		<RutEnvia>24489422-4</RutEnvia>
+		<RutReceptor>60803000-K</RutReceptor>
+		<FchResol>2014-08-22</FchResol>
+		<NroResol>80</NroResol>
+		<TmstFirmaEnv>2025-05-13T18:04:15</TmstFirmaEnv>
+		<SubTotDTE>
+			<TpoDTE>33</TpoDTE>
+			<NroDTE>1</NroDTE>
+		</SubTotDTE>
+	</Caratula>
+	<DTE version="1.0">
+<Documento ID="EnlaceFactura_T33F6690">
+	<Encabezado>
+		<IdDoc>
+			<TipoDTE>33</TipoDTE>
+			<Folio>6690</Folio>
+			<FchEmis>2025-05-13</FchEmis>
+			<FmaPago>1</FmaPago>
+			<FchCancel>2025-05-13</FchCancel>
+		<FchVenc>2025-05-13</FchVenc>
+		</IdDoc>
+		<Emisor>
+			<RUTEmisor>76968661-4</RUTEmisor>
+			<RznSoc>FERRETERIA AKILDA TEMUCO LIMITADA</RznSoc>
+			<GiroEmis>VENTA AL POR MENOR DE ARTICULOS  DE FERRETERIA Y MATERIALES DE CONSTRUCCION</GiroEmis>
+			<Acteco>475201</Acteco>
+			<CdgSIISucur>108</CdgSIISucur>
+			<DirOrigen>RODRIGUEZ 1301 LOCAL 4</DirOrigen>
+			<CmnaOrigen>TEMUCO</CmnaOrigen>
+		<CiudadOrigen>TEMUCO</CiudadOrigen>
+		</Emisor>
+		<Receptor>
+			<RUTRecep>78154863-4</RUTRecep>
+			<RznSocRecep>FERRETERIA HÉCTOR MORENO MELLA E.I.R.L</RznSocRecep>
+			<GiroRecep>FERRETERIA</GiroRecep>
+			<DirRecep>VENECIA 2116 NULL</DirRecep>
+			<CmnaRecep>TEMUCO</CmnaRecep>
+		<CiudadRecep>TEMUCO</CiudadRecep>
+		</Receptor>
+		<RUTSolicita>24489422-4</RUTSolicita>
+			<Totales>
+			<MntNeto>96348</MntNeto>
+		<TasaIVA>19</TasaIVA>
+		<IVA>18306</IVA>
+		<MntTotal>114654</MntTotal>
+		</Totales>
+	</Encabezado>
+	<Detalle>
+	<NroLinDet>1</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>TN0528</VlrCodigo>
+	</CdgItem>
+	<NmbItem>BROCA PUNTA DE FLECHA 8"TORO-NEGRO</NmbItem>
+	<DscItem>BROCA PUNTA DE FLECHA 8"TORO-NEGRO</DscItem>
+	<QtyItem>6.000</QtyItem>
+	<PrcItem>744.540</PrcItem>
+	<MontoItem>4467</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>2</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>TN0527</VlrCodigo>
+	</CdgItem>
+	<NmbItem>BROCA PUNTA DE FLECHA 6"TORO-NEGRO</NmbItem>
+	<DscItem>BROCA PUNTA DE FLECHA 6"TORO-NEGRO</DscItem>
+	<QtyItem>6.000</QtyItem>
+	<PrcItem>565.550</PrcItem>
+	<MontoItem>3393</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>3</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>A0560-03</VlrCodigo>
+	</CdgItem>
+	<NmbItem>BROCA ESCALONADA PARA METAL 3PCS</NmbItem>
+	<DscItem>BROCA ESCALONADA PARA METAL 3PCS</DscItem>
+	<QtyItem>1.000</QtyItem>
+	<PrcItem>9642.860</PrcItem>
+	<MontoItem>9643</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>4</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>TN0248</VlrCodigo>
+	</CdgItem>
+	<NmbItem>TIZA DURA MARCAR METAL</NmbItem>
+	<DscItem>TIZA DURA MARCAR METAL</DscItem>
+	<QtyItem>3.000</QtyItem>
+	<PrcItem>1701.680</PrcItem>
+	<MontoItem>5105</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>5</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>TN0862</VlrCodigo>
+	</CdgItem>
+	<NmbItem>LAPIZ MACA METAL</NmbItem>
+	<DscItem>LAPIZ MACA METAL</DscItem>
+	<QtyItem>3.000</QtyItem>
+	<PrcItem>900.840</PrcItem>
+	<MontoItem>2703</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>6</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>KM 134</VlrCodigo>
+	</CdgItem>
+	<NmbItem>REPUESTO D/CUCHILLO DE CUERO KAMASA</NmbItem>
+	<DscItem>REPUESTO D/CUCHILLO DE CUERO KAMASA</DscItem>
+	<QtyItem>4.000</QtyItem>
+	<PrcItem>462.180</PrcItem>
+	<MontoItem>1849</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>7</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>ASK02101</VlrCodigo>
+	</CdgItem>
+	<NmbItem>HOJA PARA CUHILLO DE PAPEL 18X100MM 10PC</NmbItem>
+	<DscItem>HOJA PARA CUHILLO DE PAPEL 18X100MM 10PC</DscItem>
+	<QtyItem>20.000</QtyItem>
+	<PrcItem>302.520</PrcItem>
+	<MontoItem>6050</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>8</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>TN0381</VlrCodigo>
+	</CdgItem>
+	<NmbItem>CARTONERO TORO-NEGRO</NmbItem>
+	<DscItem>CARTONERO TORO-NEGRO</DscItem>
+	<QtyItem>12.000</QtyItem>
+	<PrcItem>698.320</PrcItem>
+	<MontoItem>8380</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>9</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>MK0482</VlrCodigo>
+	</CdgItem>
+	<NmbItem>CUCHILLO PARA CORTAR CUERO MAKAWA</NmbItem>
+	<DscItem>CUCHILLO PARA CORTAR CUERO MAKAWA</DscItem>
+	<QtyItem>3.000</QtyItem>
+	<PrcItem>2489.920</PrcItem>
+	<MontoItem>7470</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>10</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>ASK02016</VlrCodigo>
+	</CdgItem>
+	<NmbItem>CUCHILLO CARTONERO ALENACION DE ALUMINIO</NmbItem>
+	<DscItem>CUCHILLO CARTONERO ALENACION DE ALUMINIO</DscItem>
+	<QtyItem>4.000</QtyItem>
+	<PrcItem>1142.860</PrcItem>
+	<MontoItem>4571</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>11</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>KM1761</VlrCodigo>
+	</CdgItem>
+	<NmbItem>DISCO PARA PULIR DE MADERA 100</NmbItem>
+	<DscItem>DISCO PARA PULIR DE MADERA 100</DscItem>
+	<QtyItem>2.000</QtyItem>
+	<PrcItem>3642.860</PrcItem>
+	<MontoItem>7286</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>12</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>KM1763</VlrCodigo>
+	</CdgItem>
+	<NmbItem>DISCO PARA PULIR DE MADERA 100</NmbItem>
+	<DscItem>DISCO PARA PULIR DE MADERA 100</DscItem>
+	<QtyItem>2.000</QtyItem>
+	<PrcItem>3828.570</PrcItem>
+	<MontoItem>7657</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>13</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>KM1634</VlrCodigo>
+	</CdgItem>
+	<NmbItem>BROCA PILOTO AVELLANADOR KAMASA</NmbItem>
+	<DscItem>BROCA PILOTO AVELLANADOR KAMASA</DscItem>
+	<QtyItem>4.000</QtyItem>
+	<PrcItem>1113.450</PrcItem>
+	<MontoItem>4454</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>14</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>MK0189</VlrCodigo>
+	</CdgItem>
+	<NmbItem>BOMBIN BICICLETA 30X400MM MKAWA</NmbItem>
+	<DscItem>BOMBIN BICICLETA 30X400MM MKAWA</DscItem>
+	<QtyItem>4.000</QtyItem>
+	<PrcItem>1451.260</PrcItem>
+	<MontoItem>5805</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>15</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>MK0842</VlrCodigo>
+	</CdgItem>
+	<NmbItem>JGO HOJA SIERRA P CALADORA X10PCS MAKAWA</NmbItem>
+	<DscItem>JGO HOJA SIERRA P CALADORA X10PCS MAKAWA</DscItem>
+	<QtyItem>2.000</QtyItem>
+	<PrcItem>3121.850</PrcItem>
+	<MontoItem>6244</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>16</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>TN0425</VlrCodigo>
+	</CdgItem>
+	<NmbItem>BROCA PUNTA DE FLECHA 10MM</NmbItem>
+	<DscItem>BROCA PUNTA DE FLECHA 10MM</DscItem>
+	<QtyItem>3.000</QtyItem>
+	<PrcItem>2042.020</PrcItem>
+	<MontoItem>6126</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>17</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>E-2579</VlrCodigo>
+	</CdgItem>
+	<NmbItem>CORDEL 8MMX15 YTS</NmbItem>
+	<DscItem>CORDEL 8MMX15 YTS</DscItem>
+	<QtyItem>6.000</QtyItem>
+	<PrcItem>952.940</PrcItem>
+	<MontoItem>5718</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>18</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>TN3102</VlrCodigo>
+	</CdgItem>
+	<NmbItem>SET ESCOFINA</NmbItem>
+	<DscItem>SET ESCOFINA</DscItem>
+	<QtyItem>2.000</QtyItem>
+	<PrcItem>1554.620</PrcItem>
+	<MontoItem>3109</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>19</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>a0876-715</VlrCodigo>
+	</CdgItem>
+	<NmbItem>MASCARA ANTI POLVO</NmbItem>
+	<DscItem>MASCARA ANTI POLVO</DscItem>
+	<QtyItem>2.000</QtyItem>
+	<PrcItem>2151.260</PrcItem>
+	<MontoItem>4303</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>20</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>F3105</VlrCodigo>
+	</CdgItem>
+	<NmbItem>JUEGOS DE DADOS PARA TALADOR 3/8 5PCS</NmbItem>
+	<DscItem>JUEGOS DE DADOS PARA TALADOR 3/8 5PCS</DscItem>
+	<QtyItem>3.000</QtyItem>
+	<PrcItem>1328.570</PrcItem>
+	<MontoItem>3986</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>21</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>F3104</VlrCodigo>
+	</CdgItem>
+	<NmbItem>JUEGO DE DADOS PARA TALADOR 13MM 5PCS</NmbItem>
+	<DscItem>JUEGO DE DADOS PARA TALADOR 13MM 5PCS</DscItem>
+	<QtyItem>2.000</QtyItem>
+	<PrcItem>1991.600</PrcItem>
+	<MontoItem>3983</MontoItem>
+	</Detalle>
+	<Detalle>
+	<NroLinDet>22</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>F3103</VlrCodigo>
+	</CdgItem>
+	<NmbItem>JUEGO DE DADOS PARA TALADOR 11MM</NmbItem>
+	<DscItem>JUEGO DE DADOS PARA TALADOR 11MM</DscItem>
+	<QtyItem>2.000</QtyItem>
+	<PrcItem>1890.760</PrcItem>
+	<MontoItem>3782</MontoItem>
+	</Detalle>
+	<DscRcgGlobal>
+	<NroLinDR>1</NroLinDR>
+	<TpoMov>D</TpoMov>
+	<GlosaDR>Descuento Global</GlosaDR>
+	<TpoValor>%</TpoValor>
+	<ValorDR>17.00</ValorDR>
+	</DscRcgGlobal>
+	<TED version="1.0"><DD><RE>76968661-4</RE><TD>33</TD><F>6690</F><FE>2025-05-13</FE><RR>78154863-4</RR><RSR>FERRETERIA HÉCTOR MORENO MELLA E.I.R.L</RSR><MNT>114654</MNT><IT1>BROCA PUNTA DE FLECHA 8"TORO-NEGRO</IT1><CAF version="1.0"><DA><RE>76968661-4</RE><RS>FERRETERIA AKILDA TEMUCO LIMITADA</RS><TD>33</TD><RNG><D>6099</D><H>6698</H></RNG><FA>2025-01-18</FA><RSAPK><M>1xkERHijdBjZj35HUEJipMeFqG12b8bGEzPoMdu1uz5oU+o1FnblsmOZyhWTne7/AXK8jQOrIIc6iIs4rtDTWQ==</M><E>Aw==</E></RSAPK><IDK>300</IDK></DA><FRMA algoritmo="SHA1withRSA">ExFFvk6ux2Iak9yn9yf882RyZgLNbzBXP4H4lia8u4npxTncbBM4oyhaTkbEv+zvEhNdOfbX5rY/3M60h8c3mg==</FRMA></CAF><TSTED>2025-05-13T18:04:15</TSTED></DD><FRMT algoritmo="SHA1withRSA">kxhqFoj9dROq7bnY4APpFx5/7tqspyYpe3aejOC7IT7PyUMDulk3dgRJwP/ph3jixOzeqa5f7JDG/bZ9c9XwXg==</FRMT></TED>
+<TmstFirma>2025-05-13T18:04:15</TmstFirma></Documento>
+<Signature xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo xmlns="http://www.w3.org/2000/09/xmldsig#"><CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1"/><Reference URI="#EnlaceFactura_T33F6690"><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1"/><DigestValue>nwq3czPyX0zMLXRo444HW1c6hCw=</DigestValue></Reference></SignedInfo><SignatureValue>IENd92lastxBCL9Hs7wK+2cRqYg3Lf9rlU+qaz2Kpwh5gJ+S1FSs/eKO2sa8SIlv
+zaEcPTouicDXRTg2pcqUMkKS+p0Esqmu3hL82B3U2PgEMSi2vtwRbHre9pGozSF3
+Lg3FPMUn93Spjx09YYdXUMFepEFOwmMv+oXD+o+iBRR61Ez+W0wQH43gjfYMyeyC
+0WzqbjgprYj2oz2PUP/rv0ToJwUJeOdh53ub8Eyfh0LgSnV+RVd216Y3llfX1HBf
+Jy4xOU5GmM7i2+66mJ4oaxeB1tmdvpGKiNCkqdczmVPdjflTaXk4KmTSXotFBaoY
+ctRTWU93/ToVgUOoB26wwA==</SignatureValue><KeyInfo><KeyValue><RSAKeyValue><Modulus>r6YdCaNTJEpeWdfW8ZWANpyq5ZFFJ6sPoss8logJnKj3v0bIxUxOOc0W5Kky0I+0
+a8BraAD0Kw5Yu3yRPsgEFnTTxt0TrGFjxe0PlClQJDOuZIzLlfEE/Qw1IZLEhpzy
+CXkHJk00Ta7KYz5rVeXZhBiC3fxYUno9GB+srPbBT3ayLbAoF7mG1QEdgASrjlrV
+3iLyTMJ0e9U5xKr1Rnl7EsqpbWERmvf+ebojMizhNIC7qE+mmDYPxQvsSgL7KMJp
+l45sG9+BIxVJ/sMU51PEFpPT2n/kXFx7MjIy6AZDReZTyF5bDGRd8RxUY7uq7F9g
+qUAPnq6Jiid+utMuxvpYHw==</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><X509Data><X509Certificate>MIIHoTCCBYmgAwIBAgIKZ3La/AABAAXpNjANBgkqhkiG9w0BAQsFADCBvzELMAkG
+A1UEBhMCQ0wxHTAbBgNVBAgTFFJlZ2lvbiBNZXRyb3BvbGl0YW5hMREwDwYDVQQH
+EwhTYW50aWFnbzEUMBIGA1UEChMLRS1DRVJUQ0hJTEUxIDAeBgNVBAsTF0F1dG9y
+aWRhZCBDZXJ0aWZpY2Fkb3JhMR4wHAYDVQQDExVFLUNFUlRDSElMRSBDQSBGRVMg
+MDIxJjAkBgkqhkiG9w0BCQEWF3NjbGllbnRlQGUtY2VydGNoaWxlLmNsMB4XDTIz
+MDUxNTE1NTkzMFoXDTI2MDUxNDE1NTkzMFowgZ0xCzAJBgNVBAYTAkNMMRYwFAYD
+VQQIDA1MQSBBUkFVQ0FOw41BMRAwDgYDVQQHDAdDQVVUw41OMRUwEwYDVQQKEwxa
+SElST05HIFlBTkcxCjAIBgNVBAsMASoxFjAUBgNVBAMTDVpISVJPTkcgWUFORyAx
+KTAnBgkqhkiG9w0BCQEWGk9TQ0FSUElaQVJST0NSVVpAR01BSUwuQ09NMIIBIjAN
+BgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAr6YdCaNTJEpeWdfW8ZWANpyq5ZFF
+J6sPoss8logJnKj3v0bIxUxOOc0W5Kky0I+0a8BraAD0Kw5Yu3yRPsgEFnTTxt0T
+rGFjxe0PlClQJDOuZIzLlfEE/Qw1IZLEhpzyCXkHJk00Ta7KYz5rVeXZhBiC3fxY
+Uno9GB+srPbBT3ayLbAoF7mG1QEdgASrjlrV3iLyTMJ0e9U5xKr1Rnl7EsqpbWER
+mvf+ebojMizhNIC7qE+mmDYPxQvsSgL7KMJpl45sG9+BIxVJ/sMU51PEFpPT2n/k
+XFx7MjIy6AZDReZTyF5bDGRd8RxUY7uq7F9gqUAPnq6Jiid+utMuxvpYHwIDAQAB
+o4ICvTCCArkwggFfBgNVHSAEggFWMIIBUjCCAU4GCCsGAQQBw1IFMIIBQDA9Bggr
+BgEFBQcCARYxaHR0cHM6Ly93d3cuZS1jZXJ0Y2hpbGUuY2wvcG9saXRpY2FzLXkt
+cHJhY3RpY2FzLzCB/gYIKwYBBQUHAgIwgfEege4ARQBsACAAcgBlAHMAcABvAG4A
+ZABlAHIAIABlAHMAdABlACAAZgBvAHIAbQB1AGwAYQByAGkAbwAgAGUAcwAgAHUA
+bgAgAHIAZQBxAHUAaQBzAGkAdABvACAAaQBuAGQAaQBzAHAAZQBuAHMAYQBiAGwA
+ZQAgAHAAYQByAGEAIABkAGEAcgAgAGkAbgBpAGMAaQBvACAAYQBsACAAcAByAG8A
+YwBlAHMAbwAgAGQAZQAgAGMAZQByAHQAaQBmAGkAYwBhAGMAaQDzAG4ALgAgAFAA
+bwBzAHQAZQByAGkAbwByAG0AZQBuAHQAZQAsMB0GA1UdDgQWBBTqG/b4/R7l9oCH
+UgFgo6S8fQ7nGzALBgNVHQ8EBAMCBPAwIwYDVR0RBBwwGqAYBggrBgEEAcEBAaAM
+FgoyNDQ4OTQyMi00MB8GA1UdIwQYMBaAFHTWIbP0WugtfLtZBmND72m0OpMEMEAG
+A1UdHwQ5MDcwNaAzoDGGL2h0dHA6Ly9jcmwuZWNlcnRjaGlsZS5jbC9FLUNFUlRD
+SElMRUNBRkVTMDIuY3JsMD0GCCsGAQUFBwEBBDEwLzAtBggrBgEFBQcwAYYhaHR0
+cDovL29jc3BmZXMuZWNlcnRjaGlsZS5jbC9vY3NwMDwGCSsGAQQBgjcVBwQvMC0G
+JSsGAQQBgjcVCIHd0k2X1DqGiZ0Gh4jOb4OvzGBFhtLsCIbHyn0CAWQCAQcwIwYD
+VR0SBBwwGqAYBggrBgEEAcEBAqAMFgo5NjkyODE4MC01MA0GCSqGSIb3DQEBCwUA
+A4ICAQAunnW70FbzTaeZsLiwV7nPmvJojQ6CTOdD0AtUMR11hgw04ssKRKyupWzZ
++kptWCtN/iUxyJY0OTeU1Maol8YVvmKNnzC41juMAUTVilY52xwvHJg7hgAI73h3
+Y6YhgTCnk2vKx33Cy8o/lHOgcw8qm/qPvAYKHKSBksLCEuCahgHE1HxlJCUku7KU
+5qj0Zf5OP4hrNAHQIDXJgG/Xn8X2Qn0n1DLdQDKeGzpzcd7OrnjKw/vd/UUYzM1s
+NSPaImTciJWGv4pbyeUcxVl/jMhKJYN7r/OaPVNWOhN1j7lksoP7LmWzKFqBeg0+
+zUdXQNSlfXK3x2TV3cIufrGj6E50UtgdYsDmwgR8Fwvkq9D2DrxX+12DaY4LQoMm
+Y2VVi3mkPbRy6kYeeHwG0F3/s+a3ShVHw/+zuz0iGLXBd5p+hGoCu+ZUV2a6rWIE
+jDPrQe6qpW6e/hnPUKCVxI3f6EfV2T2IvtUB4SU6Y8q0hvQJdsFY/gDP05DykSh4
+AoAohiTUl3tQfkJ2agh6/UHaLyMVEX0PHDFFxaKrNCwcD4XZyXIF0/zs25kZs7fE
+vbQqhGwNwVMF/uBh7wVieBBdLKvjrm2lSPSybEWTxBmce5p/lI4LJjSQQP4m+s6n
+t0hC3OOjeepsgW2UOUY7sX8S6KOi3Z1gGb0EBhj2nDNW64tRtA==</X509Certificate></X509Data></KeyInfo></Signature></DTE>
+	</SetDTE><Signature xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo xmlns="http://www.w3.org/2000/09/xmldsig#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"><CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1"/><Reference URI="#EnlaceFactura_SetDoc"><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1"/><DigestValue>r4ltPcUCQqHoZMaKzLzEKzhHo3Y=</DigestValue></Reference></SignedInfo><SignatureValue>B4gtTf4RDzlLINUhx2ZGb0eCw3lB6ztxFTXbPoSU5jIUunU9lN1YDi1Vab1lkZIT
+x7+xyjlR5owI8igHq1laHKymP1AnHXJiLdKLLKjd4/cOjPNl6jd4c50JvjR6UZIf
+qkPunZ85cSp8SgUtegmvp210AsOdDV6E1toh2BDf7I9twkyDmgk1QNRvqC0JMT+A
+IEpKxmCMWjyJMFmWQQtCl/hcRG8ZKpMyeHrZQcJ6eeDljsFTclMpgffnjPizuPw5
+DOFLdj7aMzlSDvDugT+aqTVpymSX1zQnvDM2LS0EmeRXkZoCyCmk7iIOG2JOLYsl
+zo5m6uvnBPF/5WLqxy+fEg==</SignatureValue><KeyInfo><KeyValue><RSAKeyValue><Modulus>r6YdCaNTJEpeWdfW8ZWANpyq5ZFFJ6sPoss8logJnKj3v0bIxUxOOc0W5Kky0I+0
+a8BraAD0Kw5Yu3yRPsgEFnTTxt0TrGFjxe0PlClQJDOuZIzLlfEE/Qw1IZLEhpzy
+CXkHJk00Ta7KYz5rVeXZhBiC3fxYUno9GB+srPbBT3ayLbAoF7mG1QEdgASrjlrV
+3iLyTMJ0e9U5xKr1Rnl7EsqpbWERmvf+ebojMizhNIC7qE+mmDYPxQvsSgL7KMJp
+l45sG9+BIxVJ/sMU51PEFpPT2n/kXFx7MjIy6AZDReZTyF5bDGRd8RxUY7uq7F9g
+qUAPnq6Jiid+utMuxvpYHw==</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><X509Data><X509Certificate>MIIHoTCCBYmgAwIBAgIKZ3La/AABAAXpNjANBgkqhkiG9w0BAQsFADCBvzELMAkG
+A1UEBhMCQ0wxHTAbBgNVBAgTFFJlZ2lvbiBNZXRyb3BvbGl0YW5hMREwDwYDVQQH
+EwhTYW50aWFnbzEUMBIGA1UEChMLRS1DRVJUQ0hJTEUxIDAeBgNVBAsTF0F1dG9y
+aWRhZCBDZXJ0aWZpY2Fkb3JhMR4wHAYDVQQDExVFLUNFUlRDSElMRSBDQSBGRVMg
+MDIxJjAkBgkqhkiG9w0BCQEWF3NjbGllbnRlQGUtY2VydGNoaWxlLmNsMB4XDTIz
+MDUxNTE1NTkzMFoXDTI2MDUxNDE1NTkzMFowgZ0xCzAJBgNVBAYTAkNMMRYwFAYD
+VQQIDA1MQSBBUkFVQ0FOw41BMRAwDgYDVQQHDAdDQVVUw41OMRUwEwYDVQQKEwxa
+SElST05HIFlBTkcxCjAIBgNVBAsMASoxFjAUBgNVBAMTDVpISVJPTkcgWUFORyAx
+KTAnBgkqhkiG9w0BCQEWGk9TQ0FSUElaQVJST0NSVVpAR01BSUwuQ09NMIIBIjAN
+BgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAr6YdCaNTJEpeWdfW8ZWANpyq5ZFF
+J6sPoss8logJnKj3v0bIxUxOOc0W5Kky0I+0a8BraAD0Kw5Yu3yRPsgEFnTTxt0T
+rGFjxe0PlClQJDOuZIzLlfEE/Qw1IZLEhpzyCXkHJk00Ta7KYz5rVeXZhBiC3fxY
+Uno9GB+srPbBT3ayLbAoF7mG1QEdgASrjlrV3iLyTMJ0e9U5xKr1Rnl7EsqpbWER
+mvf+ebojMizhNIC7qE+mmDYPxQvsSgL7KMJpl45sG9+BIxVJ/sMU51PEFpPT2n/k
+XFx7MjIy6AZDReZTyF5bDGRd8RxUY7uq7F9gqUAPnq6Jiid+utMuxvpYHwIDAQAB
+o4ICvTCCArkwggFfBgNVHSAEggFWMIIBUjCCAU4GCCsGAQQBw1IFMIIBQDA9Bggr
+BgEFBQcCARYxaHR0cHM6Ly93d3cuZS1jZXJ0Y2hpbGUuY2wvcG9saXRpY2FzLXkt
+cHJhY3RpY2FzLzCB/gYIKwYBBQUHAgIwgfEege4ARQBsACAAcgBlAHMAcABvAG4A
+ZABlAHIAIABlAHMAdABlACAAZgBvAHIAbQB1AGwAYQByAGkAbwAgAGUAcwAgAHUA
+bgAgAHIAZQBxAHUAaQBzAGkAdABvACAAaQBuAGQAaQBzAHAAZQBuAHMAYQBiAGwA
+ZQAgAHAAYQByAGEAIABkAGEAcgAgAGkAbgBpAGMAaQBvACAAYQBsACAAcAByAG8A
+YwBlAHMAbwAgAGQAZQAgAGMAZQByAHQAaQBmAGkAYwBhAGMAaQDzAG4ALgAgAFAA
+bwBzAHQAZQByAGkAbwByAG0AZQBuAHQAZQAsMB0GA1UdDgQWBBTqG/b4/R7l9oCH
+UgFgo6S8fQ7nGzALBgNVHQ8EBAMCBPAwIwYDVR0RBBwwGqAYBggrBgEEAcEBAaAM
+FgoyNDQ4OTQyMi00MB8GA1UdIwQYMBaAFHTWIbP0WugtfLtZBmND72m0OpMEMEAG
+A1UdHwQ5MDcwNaAzoDGGL2h0dHA6Ly9jcmwuZWNlcnRjaGlsZS5jbC9FLUNFUlRD
+SElMRUNBRkVTMDIuY3JsMD0GCCsGAQUFBwEBBDEwLzAtBggrBgEFBQcwAYYhaHR0
+cDovL29jc3BmZXMuZWNlcnRjaGlsZS5jbC9vY3NwMDwGCSsGAQQBgjcVBwQvMC0G
+JSsGAQQBgjcVCIHd0k2X1DqGiZ0Gh4jOb4OvzGBFhtLsCIbHyn0CAWQCAQcwIwYD
+VR0SBBwwGqAYBggrBgEEAcEBAqAMFgo5NjkyODE4MC01MA0GCSqGSIb3DQEBCwUA
+A4ICAQAunnW70FbzTaeZsLiwV7nPmvJojQ6CTOdD0AtUMR11hgw04ssKRKyupWzZ
++kptWCtN/iUxyJY0OTeU1Maol8YVvmKNnzC41juMAUTVilY52xwvHJg7hgAI73h3
+Y6YhgTCnk2vKx33Cy8o/lHOgcw8qm/qPvAYKHKSBksLCEuCahgHE1HxlJCUku7KU
+5qj0Zf5OP4hrNAHQIDXJgG/Xn8X2Qn0n1DLdQDKeGzpzcd7OrnjKw/vd/UUYzM1s
+NSPaImTciJWGv4pbyeUcxVl/jMhKJYN7r/OaPVNWOhN1j7lksoP7LmWzKFqBeg0+
+zUdXQNSlfXK3x2TV3cIufrGj6E50UtgdYsDmwgR8Fwvkq9D2DrxX+12DaY4LQoMm
+Y2VVi3mkPbRy6kYeeHwG0F3/s+a3ShVHw/+zuz0iGLXBd5p+hGoCu+ZUV2a6rWIE
+jDPrQe6qpW6e/hnPUKCVxI3f6EfV2T2IvtUB4SU6Y8q0hvQJdsFY/gDP05DykSh4
+AoAohiTUl3tQfkJ2agh6/UHaLyMVEX0PHDFFxaKrNCwcD4XZyXIF0/zs25kZs7fE
+vbQqhGwNwVMF/uBh7wVieBBdLKvjrm2lSPSybEWTxBmce5p/lI4LJjSQQP4m+s6n
+t0hC3OOjeepsgW2UOUY7sX8S6KOi3Z1gGb0EBhj2nDNW64tRtA==</X509Certificate></X509Data></KeyInfo></Signature></EnvioDTE>

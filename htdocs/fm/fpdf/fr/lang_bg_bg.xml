@@ -1,0 +1,1538 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Reader>
+<Menus>
+<menu id="128">
+<popup id="|0" text="&amp;Файл">
+<menuitem id="57601" text="&amp;Отвори...\tCtrl+O"/>
+<menuitem id="33111" text="&amp;Преобразуване на PDF..."/>
+<menuitem id="57602" text="&amp;Затвори\tCtrl+W"/>
+<menuitem id="57603" text="Съхрани\tCtrl+S"/>
+<menuitem id="32932" text="Съхрани като...\tCtrl+Shift+S"/>
+<menuitem id="57607" text="&amp;Печат...\tCtrl+P"/>
+<menuitem id="57606" text="&amp;Настройка за печат..."/>
+<menuitem id="57616" text="Последни файлове"/>
+<menuitem id="32776" text="&amp;Свойства..."/>
+<menuitem id="57665" text="Изход\tCtrl+Q"/>
+</popup>
+<popup id="|1" text="&amp;Редактиране">
+<menuitem id="33112" text="&amp;Редактиране на съдържанието..."/>
+<menuitem id="57634" text="&amp;Копиране\tCtrl+C"/>
+<menuitem id="57636" text="&amp;Търсене текст...\tCtrl+F"/>
+<menuitem id="32903" text="Намери следващ\tF3"/>
+<menuitem id="32985" text="&amp;Настройки...\tCtrl+K"/>
+</popup>
+<popup id="|2" text="&amp;Изглед">
+<menuitem id="32782" text="&amp;Съдържание\tAlt+1"/>
+<menuitem id="32783" text="&amp;На цял екран\tAlt+2"/>
+<menuitem id="32787" text="Увеличи\tCtrl+Num +"/>
+<menuitem id="32788" text="Намали\tCtrl+Num -"/>
+<menuitem id="32789" text="Посочи...\tCtrl+M"/>
+<menuitem id="32790" text="Реален размер\tCtrl+1"/>
+<menuitem id="32791" text="На цяла страница\tCtrl+2"/>
+<menuitem id="32792" text="По широчината на страницата\tCtrl+3"/>
+<popup id="|2|12" text="&amp;Изглед на страница">
+<menuitem id="32925" text="&amp;Една страница"/>
+<menuitem id="32926" text="&amp;Непрекъсната"/>
+<menuitem id="32938" text="&amp;Като книга"/>
+<menuitem id="32939" text="&amp;Като книга, непрекъсната"/>
+</popup>
+<popup id="|2|14" text="&amp;Завъртане">
+<menuitem id="32935" text="По часовниковата стрелка\tShift+Ctrl+Plus"/>
+<menuitem id="32941" text="Срещу часовниковата стрелка\tShift+Ctrl+Minus"/>
+</popup>
+<menuitem id="32942" text="&amp;Промяна на местата"/>
+<menuitem id="32930" text="&amp;Рекламa"/>
+<menuitem id="33134" text="Hide Document &amp;Message Bar"/>
+<popup id="|2|22" text="&amp;Панел с инструменти">
+<menuitem id="33043" text="&amp;Файл"/>
+<menuitem id="33044" text="&amp;Навигация"/>
+<menuitem id="33045" text="&amp;Завъртане"/>
+<menuitem id="33046" text="&amp;Мащаб"/>
+<menuitem id="33042" text="&amp;Стандартни"/>
+<menuitem id="33104" text="&amp;Справка"/>
+<menuitem id="33065" text="&amp;Преглед на текста"/>
+<menuitem id="33048" text="&amp;Отделяне на панели\tAlt+F8"/>
+<menuitem id="33049" text="&amp;Закрепване на всички панели\tCtrl+F8"/>
+<menuitem id="33053" text="Скриване на панели\tF8"/>
+</popup>
+<menuitem id="32898" text="&amp;Меню бар"/>
+<menuitem id="59393" text="&amp;Бар състояние"/>
+</popup>
+<popup id="|3" text="&amp;Език">
+<menuitem id="40801" text="&amp;По подразбиране"/>
+</popup>
+<popup id="|4" text="&amp;Документ">
+<menuitem id="32777" text="Първа страница\tHome"/>
+<menuitem id="32778" text="&amp;Предишна страница\tLeft Arrow"/>
+<menuitem id="32779" text="&amp;Следваща страница\tRight Arrow"/>
+<menuitem id="32780" text="&amp;Последна страница\tEnd"/>
+<menuitem id="33097" text="Предишен изглед\tAlt+Left Arrow "/>
+<menuitem id="33098" text="Следващ изглед\tAlt+Right Arrow"/>
+<menuitem id="32781" text="Премини на страница...\tShift+Ctrl+N"/>
+</popup>
+<popup id="|5" text="&amp;Инструменти">
+<menuitem id="32784" text="Прелистване\tAlt+3"/>
+<menuitem id="32785" text="Намаляване на мащаба\tAlt+4"/>
+<menuitem id="32786" text="Увеличаване на мащаба\tAlt+5"/>
+<menuitem id="32977" text="Маркиране текст\tAlt+6"/>
+<menuitem id="32987" text="Снимка\tAlt+7"/>
+<menuitem id="32793" text="Преглед на текст\tAlt+9"/>
+</popup>
+<popup id="|6" text="&amp;Advanced">
+<popup id="|6|0" text="&amp;Comments Utilities">
+<popup id="|6|0|0" text="&amp;Export comments data">
+<menuitem id="33137" text="To &amp;form data file (FDF) ..."/>
+<menuitem id="33138" text="To &amp;E-mail address ..."/>
+</popup>
+<menuitem id="33139" text="&amp;Import comments data ..."/>
+</popup>
+<menuitem id="33118" text="JavaScript &amp;Console..."/>
+<menuitem id="33117" text="&amp;Document Javascript..."/>
+<popup id="|6|5" text="&amp;Form Utilities">
+<popup id="|6|5|0" text="&amp;Export form data">
+<menuitem id="33132" text="To &amp;form data file (FDF) ..."/>
+<menuitem id="33133" text="To &amp;E-mail address ..."/>
+</popup>
+<menuitem id="33120" text="&amp;Import form data ..."/>
+<menuitem id="33121" text="&amp;Reset form ..."/>
+<menuitem id="33122" text="Set calculation order ..."/>
+<menuitem id="33135" text="Always &amp;Hide Document Message Bar"/>
+</popup>
+</popup>
+<popup id="|7" text="&amp;Прозорец">
+<menuitem id="57648" text="&amp;Нов прозорец"/>
+<menuitem id="57650" text="&amp;Каскaдно"/>
+<menuitem id="57651" text="&amp;Отзад"/>
+<menuitem id="57649" text="&amp;Ръчно подреждане"/>
+<menuitem id="57602" text="&amp;Затвори"/>
+<menuitem id="32795" text="Затвори всички\tCtrl+Shift+W"/>
+</popup>
+<popup id="|8" text="&amp;Помощ">
+<menuitem id="32969" text="&amp;PDF-едитор по подразбиране"/>
+<menuitem id="33116" text="Check for Updates Now..."/>
+<menuitem id="33136" text="Install Update..."/>
+<menuitem id="32774" text="&amp;Web-страница на Foxit Software"/>
+<menuitem id="57664" text="&amp;За програма Foxit Reader..."/>
+</popup>
+</menu>
+<menu id="159">
+<popup id="|0" text="Панели">
+<menuitem id="33043" text="&amp;Файл"/>
+<menuitem id="33044" text="&amp;Навигация"/>
+<menuitem id="33045" text="&amp;Завъртане"/>
+<menuitem id="33046" text="&amp;Мащаб"/>
+<menuitem id="33042" text="&amp;Стандартни"/>
+<menuitem id="33104" text="&amp;Справка"/>
+<menuitem id="33065" text="&amp;Преглед на текст"/>
+<menuitem id="33048" text="&amp;Отделяне на панели\tAlt+F8"/>
+<menuitem id="33049" text="&amp;Закрепване на всички панели\tCtrl+F8"/>
+<menuitem id="33053" text="Скриване на панели\tF8"/>
+<menuitem id="32930" text="&amp;Рекламa"/>
+<menuitem id="33134" text="Hide Document &amp;Message Bar"/>
+<menuitem id="32898" text="&amp;Меню бар"/>
+<menuitem id="59393" text="&amp;Бар състояние"/>
+</popup>
+</menu>
+<menu id="164">
+<popup id="|0" text="Помощ">
+<menuitem id="32969" text="&amp;PDF-едитор по подразбиране"/>
+<menuitem id="33116" text="Check for Updates Now..."/>
+<menuitem id="32774" text="&amp;Web-страница на Foxit Software"/>
+<menuitem id="57664" text="&amp;За програма Foxit Reader..."/>
+</popup>
+</menu>
+<menu id="266">
+<popup id="|0" text="Маркиране на текст">
+<menuitem id="57634" text="&amp;Копиране\tCtrl+C"/>
+</popup>
+</menu>
+<menu id="245">
+<popup id="|0" text="&amp;Изглед">
+<menuitem id="32782" text="&amp;Съдържание\tAlt+1"/>
+<popup id="|0|2" text="&amp;Инструмент">
+<menuitem id="32784" text="&amp;Прелистване\tAlt+3"/>
+<menuitem id="32785" text="Намали\tAlt+4"/>
+<menuitem id="32786" text="Увеличи\tAlt+5"/>
+<menuitem id="32977" text="&amp;Маркиране на текст\tAlt+6"/>
+<menuitem id="32987" text="&amp;Снимка\tAlt+7"/>
+</popup>
+<menuitem id="32930" text="&amp;Рекламa"/>
+<menuitem id="32787" text="&amp;Увеличи\tCtrl+Num +"/>
+<menuitem id="32788" text="&amp;Намали\tCtrl+Num -"/>
+<menuitem id="32789" text="&amp;По избор...\tCtrl+M"/>
+<menuitem id="32790" text="&amp;Оригинален размер\tCtrl+1"/>
+<menuitem id="32791" text="&amp;Цялата страница\tCtrl+2"/>
+<menuitem id="32792" text="&amp;По широчината на страницата\tCtrl+3"/>
+<popup id="|0|14" text="&amp;Изглед на страница">
+<menuitem id="32925" text="&amp;Една страница"/>
+<menuitem id="32926" text="&amp;Непрекъсната"/>
+<menuitem id="32938" text="&amp;Като книга"/>
+<menuitem id="32939" text="&amp;Като книга, непрекъсната"/>
+</popup>
+<popup id="|0|16" text="&amp;Завъртане">
+<menuitem id="32935" text="&amp;По часовниковата стрелка\tShift+Ctrl+Plus"/>
+<menuitem id="32941" text="&amp;Срещу часовниковата стрелка\tShift+Ctrl+Minus"/>
+</popup>
+<menuitem id="32942" text="&amp;Промяна на местата"/>
+</popup>
+</menu>
+<menu id="623">
+<popup id="|0" text="Преглед на текст">
+<menuitem id="57643" text="&amp;Отмени\tCtrl+Z"/>
+<menuitem id="57635" text="Изрежи\tCtrl+X"/>
+<menuitem id="57634" text="&amp;Копиране\tCtrl+C"/>
+<menuitem id="57637" text="&amp;Вмъкване\tCtrl+V"/>
+<menuitem id="32901" text="&amp;Изчисти\tDel"/>
+<menuitem id="57636" text="&amp;Търсене...\tCtrl+F"/>
+<menuitem id="32903" text="Търсене следващ...\tF3"/>
+<menuitem id="57641" text="&amp;Замени...\tCtrl+H"/>
+<menuitem id="57642" text="Изчисти всичко\tCtrl+A"/>
+</popup>
+</menu>
+<menu id="720">
+<popup id="|0" text="Преглед на текст">
+<menuitem id="57634" text="&amp;Копиране\tCtrl+C"/>
+<menuitem id="57636" text="&amp;Търсене...\tCtrl+F"/>
+<menuitem id="32903" text="&amp;Търсене следващ...\tF3"/>
+<menuitem id="57642" text="&amp;Изчисти всичко\tCtrl+A"/>
+</popup>
+</menu>
+<menu id="653">
+<popup id="|0" text="Панели с инструменти">
+<popup id="|0|0" text="Показване надписи кна бутоните">
+<menuitem id="33050" text="&amp;По подразбиране"/>
+<menuitem id="33051" text="&amp;Всички надписи"/>
+<menuitem id="33052" text="&amp;Без надписи"/>
+</popup>
+</popup>
+</menu>
+<menu id="163">
+<popup id="|0" text="&amp;Изглед">
+<menuitem id="32782" text="&amp;Съдържание\tAlt+1"/>
+<menuitem id="32783" text="&amp;На цял екран\tAlt+2"/>
+<popup id="|0|2" text="&amp;Инструменти">
+<menuitem id="32784" text="&amp;Прелистване\tAlt+3"/>
+<menuitem id="32785" text="&amp;Намали\tAlt+4"/>
+<menuitem id="32786" text="&amp;Увеличи\tAlt+5"/>
+<menuitem id="32977" text="&amp;Маркиране на текст\tAlt+6"/>
+<menuitem id="32987" text="&amp;Снимка\tAlt+7"/>
+<menuitem id="32793" text="&amp;Преглед на текст\tAlt+9"/>
+</popup>
+<menuitem id="32787" text="&amp;Увеличи\tCtrl+Num +"/>
+<menuitem id="32788" text="&amp;Намали\tCtrl+Num -"/>
+<menuitem id="32789" text="&amp;По избор...\tCtrl+M"/>
+<menuitem id="32790" text="&amp;Оригинален размер\tCtrl+1"/>
+<menuitem id="32791" text="&amp;Цялата страница\tCtrl+2"/>
+<menuitem id="32792" text="&amp;По широчината на страницата\tCtrl+3"/>
+<popup id="|0|12" text="&amp;Изглед на страница">
+<menuitem id="32925" text="&amp;Една страница"/>
+<menuitem id="32926" text="&amp;Непрекъсната"/>
+<menuitem id="32938" text="&amp;Като книга"/>
+<menuitem id="32939" text="&amp;Като книга, непрекъсната"/>
+</popup>
+<popup id="|0|14" text="&amp;Завъртане">
+<menuitem id="32935" text="&amp;По часовниковата стрелка\tShift+Ctrl+Plus"/>
+<menuitem id="32941" text="&amp;Срещу часовниковата стрелка\tShift+Ctrl+Minus"/>
+</popup>
+<menuitem id="32942" text="&amp;Промяна на местата"/>
+<menuitem id="32930" text="&amp;Рекламa"/>
+<popup id="|0|20" text="&amp;Панели с инструменти">
+<menuitem id="33043" text="&amp;Файл"/>
+<menuitem id="33044" text="&amp;Навигация"/>
+<menuitem id="33045" text="&amp;Завъртане"/>
+<menuitem id="33046" text="&amp;Мащаб"/>
+<menuitem id="33042" text="&amp;Стандартни"/>
+<menuitem id="33104" text="&amp;Справка"/>
+<menuitem id="33065" text="&amp;Преглед на текст"/>
+<menuitem id="33048" text="&amp;Отделяне на панели\tAlt+F8"/>
+<menuitem id="33049" text="&amp;Закрепване на всички панели\tCtrl+F8"/>
+<menuitem id="33053" text="Скриване на панели\tF8"/>
+</popup>
+<menuitem id="59393" text="&amp;Бар състояние"/>
+<menuitem id="32898" text="&amp;Меню бар"/>
+</popup>
+</menu>
+<menu id="160">
+<popup id="|0" text="Увеличи">
+<menuitem id="32865" text="%1600"/>
+<menuitem id="32866" text="%800"/>
+<menuitem id="32867" text="%400"/>
+<menuitem id="32868" text="%200"/>
+<menuitem id="32869" text="%150"/>
+<menuitem id="32870" text="%125"/>
+<menuitem id="32871" text="%100"/>
+</popup>
+</menu>
+<menu id="161">
+<popup id="|0" text="Намали">
+<menuitem id="32871" text="%100"/>
+<menuitem id="32873" text="%50"/>
+<menuitem id="32874" text="%25"/>
+<menuitem id="32875" text="%12.5"/>
+<menuitem id="32876" text="%8.33"/>
+</popup>
+</menu>
+<menu id="129">
+<popup id="|1" text="&amp;Файл">
+<menuitem id="57601" text="&amp;Отвори...\tCtrl+O"/>
+<menuitem id="33111" text="&amp;Преобразуване на PDF..."/>
+<menuitem id="57602" text="&amp;Затвори\tCtrl+W"/>
+<menuitem id="57603" text="Съхрани\tCtrl+S"/>
+<menuitem id="32932" text="&amp;Съхрани като...\tCtrl+Shift+S"/>
+<menuitem id="57607" text="&amp;Печат...\tCtrl+P"/>
+<menuitem id="57606" text="&amp;Настройка за печат..."/>
+<menuitem id="57616" text="Последни файлове"/>
+<menuitem id="32776" text="&amp;Свойства..."/>
+<menuitem id="57665" text="&amp;Изход\tCtrl+Q"/>
+</popup>
+<popup id="|2" text="&amp;Редактиране">
+<menuitem id="33112" text="&amp;Редактиране на съдържанието..."/>
+<menuitem id="57634" text="&amp;Копиране\tCtrl+C"/>
+<menuitem id="57636" text="&amp;Търсене текст...\tCtrl+F"/>
+<menuitem id="32903" text="&amp;Търсене следващ\tF3"/>
+<menuitem id="32985" text="&amp;Настройки...\tCtrl+K"/>
+</popup>
+<popup id="|3" text="&amp;Изглед">
+<menuitem id="32782" text="&amp;Съдържание\tAlt+1"/>
+<menuitem id="32783" text="&amp;На цял екран\tAlt+2"/>
+<menuitem id="32787" text="&amp;Увеличи\tCtrl+Num +"/>
+<menuitem id="32788" text="&amp;Намали\tCtrl+Num -"/>
+<menuitem id="32789" text="&amp;По избор...\tCtrl+M"/>
+<menuitem id="32790" text="&amp;Оригинален размер\tCtrl+1"/>
+<menuitem id="32791" text="&amp;Цялата страница\tCtrl+2"/>
+<menuitem id="32792" text="&amp;По широчината на страницата\tCtrl+3"/>
+<popup id="|3|12" text="&amp;Изглед на страница">
+<menuitem id="32925" text="&amp;Една страница"/>
+<menuitem id="32926" text="&amp;Непрекъсната"/>
+<menuitem id="32938" text="&amp;Като книга"/>
+<menuitem id="32939" text="&amp;Като книга, непрекъсната"/>
+</popup>
+<popup id="|3|14" text="&amp;Завъртане">
+<menuitem id="32935" text="&amp;По часовниковата стрелка\tShift+Ctrl+Plus"/>
+<menuitem id="32941" text="&amp;Срещу часовниковата стрелка\tShift+Ctrl+Minus"/>
+</popup>
+<menuitem id="32942" text="&amp;Промяна на местата"/>
+<menuitem id="32930" text="&amp;Рекламa"/>
+<menuitem id="33134" text="Hide Document &amp;Message Bar"/>
+<popup id="|3|22" text="&amp;Панели с инструменти">
+<menuitem id="33043" text="&amp;Файл"/>
+<menuitem id="33044" text="&amp;Навигация"/>
+<menuitem id="33045" text="&amp;Завъртане"/>
+<menuitem id="33046" text="&amp;Мащаб"/>
+<menuitem id="33042" text="&amp;Стандартни"/>
+<menuitem id="33104" text="&amp;Справка"/>
+<menuitem id="33065" text="&amp;Преглед на текст"/>
+<menuitem id="33048" text="&amp;Отделяне на панели\tAlt+F8"/>
+<menuitem id="33049" text="&amp;Закрепване на всички панели\tCtrl+F8"/>
+<menuitem id="33053" text="Скриване на панели\tF8"/>
+</popup>
+<menuitem id="32898" text="&amp;Меню бар"/>
+<menuitem id="59393" text="&amp;Бар състояние"/>
+</popup>
+<popup id="|4" text="&amp;Език">
+<menuitem id="40801" text="&amp;По подразбиране"/>
+</popup>
+<popup id="|5" text="&amp;Документ">
+<menuitem id="32777" text="&amp;Първа страница\tHome"/>
+<menuitem id="32778" text="&amp;Предишна страница\tLeft Arrow"/>
+<menuitem id="32779" text="&amp;Следваща страница\tRight Arrow"/>
+<menuitem id="32780" text="&amp;Последна страница\tEnd"/>
+<menuitem id="33097" text="&amp;Предишен изглед\tAlt+Left Arrow "/>
+<menuitem id="33098" text="&amp;Следващ изглед\tAlt+Right Arrow"/>
+<menuitem id="32781" text="&amp;Премини на странца...\tShift+Ctrl+N"/>
+</popup>
+<popup id="|6" text="&amp;Инструменти">
+<menuitem id="32784" text="&amp;Прелистване\tAlt+3"/>
+<menuitem id="32785" text="&amp;Намаляване на мащаба\tAlt+4"/>
+<menuitem id="32786" text="&amp;Увеличаване на мащаба\tAlt+5"/>
+<menuitem id="32977" text="&amp;Маркиране на текст\tAlt+6"/>
+<menuitem id="32987" text="&amp;Снимка\tAlt+7"/>
+<menuitem id="32793" text="&amp;Преглед на текст\tAlt+9"/>
+</popup>
+<popup id="|7" text="&amp;Advanced">
+<popup id="|7|0" text="&amp;Comments Utilities">
+<popup id="|7|0|0" text="&amp;Export comments data">
+<menuitem id="33137" text="To &amp;form data file (FDF) ..."/>
+<menuitem id="33138" text="To &amp;E-mail address ..."/>
+</popup>
+<menuitem id="33139" text="&amp;Import comments data ..."/>
+</popup>
+<menuitem id="33118" text="JavaScript &amp;Console..."/>
+<menuitem id="33117" text="Document Javascript..."/>
+<popup id="|7|5" text="&amp;Form Utilities">
+<popup id="|7|5|0" text="&amp;Export form data">
+<menuitem id="33132" text="To &amp;form data file (FDF) ..."/>
+<menuitem id="33133" text="To &amp;E-mail address ..."/>
+</popup>
+<menuitem id="33120" text="&amp;Import form data from ..."/>
+<menuitem id="33121" text="&amp;Reset form ..."/>
+<menuitem id="33122" text="Set calculation order ..."/>
+<menuitem id="33135" text="Always &amp;Hide Document Message Bar"/>
+</popup>
+</popup>
+<popup id="|8" text="&amp;Прозорец">
+<menuitem id="57648" text="&amp;Нов прозорец"/>
+<menuitem id="57650" text="&amp;Каскaдно"/>
+<menuitem id="57651" text="&amp;Отзад"/>
+<menuitem id="57649" text="&amp;Ръчно подреждане"/>
+<menuitem id="57602" text="&amp;Затвори"/>
+<menuitem id="32795" text="&amp;Затвори всички\tCtrl+Shift+W"/>
+</popup>
+<popup id="|9" text="&amp;Помощ">
+<menuitem id="32969" text="&amp;PDF-едитор по подразбиране"/>
+<menuitem id="33116" text="Check for Updates Now..."/>
+<menuitem id="33136" text="Install Update..."/>
+<menuitem id="32774" text="&amp;Web-страница на Foxit Software"/>
+<menuitem id="57664" text="&amp;За програма Foxit Reader..."/>
+</popup>
+</menu>
+<menu id="209">
+<popup id="|0" text="&amp;Файл">
+<menuitem id="57601" text="&amp;Отвори...\tCtrl+O"/>
+<menuitem id="57602" text="&amp;Затвори\tCtrl+W"/>
+<menuitem id="57603" text="Съхрани\tCtrl+S"/>
+<menuitem id="32932" text="&amp;Съхрани като...\tCtrl+Shift+S"/>
+<menuitem id="57607" text="&amp;Печат...\tCtrl+P"/>
+<menuitem id="57606" text="&amp;Настройка за печат..."/>
+<menuitem id="57616" text="Последни файлове"/>
+<menuitem id="32776" text="&amp;Свойства..."/>
+<menuitem id="57665" text="&amp;Изход\tCtrl+Q"/>
+</popup>
+<popup id="|1" text="&amp;Редактиране">
+<menuitem id="57634" text="&amp;Копиране\tCtrl+C"/>
+<menuitem id="57636" text="&amp;Търсене текст...\tCtrl+F"/>
+<menuitem id="32903" text="&amp;Търсене следващ\tF3"/>
+<menuitem id="32985" text="&amp;Настройки...\tCtrl+K"/>
+</popup>
+<popup id="|2" text="&amp;Изглед">
+<menuitem id="32782" text="&amp;Съдържание\tAlt+1"/>
+<menuitem id="32783" text="&amp;На цял екран\tAlt+2"/>
+<menuitem id="32787" text="&amp;Увеличи\tCtrl+Num +"/>
+<menuitem id="32788" text="&amp;Намали\tCtrl+Num -"/>
+<menuitem id="32789" text="&amp;По избор...\tCtrl+M"/>
+<menuitem id="32790" text="&amp;Оригинален размер\tCtrl+1"/>
+<menuitem id="32791" text="&amp;Цялата страница\tCtrl+2"/>
+<menuitem id="32792" text="&amp;По широчината на страницата\tCtrl+3"/>
+<popup id="|2|12" text="&amp;Изглед на страница">
+<menuitem id="32925" text="&amp;Една страница"/>
+<menuitem id="32926" text="&amp;Непрекъсната"/>
+<menuitem id="32938" text="&amp;Като книга"/>
+<menuitem id="32939" text="&amp;Като книга, непрекъсната"/>
+</popup>
+<popup id="|2|14" text="&amp;Завъртане">
+<menuitem id="32935" text="&amp;По часовниковата стрелка\tShift+Ctrl+Plus"/>
+<menuitem id="32941" text="&amp;Срещу часовниковата стрелка\tShift+Ctrl+Minus"/>
+</popup>
+<menuitem id="32942" text="&amp;Промяна на местата"/>
+<menuitem id="32930" text="&amp;Рекламa"/>
+<popup id="|2|20" text="&amp;Панели с инструменти">
+<menuitem id="33043" text="&amp;Файл"/>
+<menuitem id="33044" text="&amp;Навигация"/>
+<menuitem id="33045" text="&amp;Завъртане"/>
+<menuitem id="33046" text="&amp;Мащаб"/>
+<menuitem id="33042" text="&amp;Стандартни"/>
+<menuitem id="33104" text="&amp;Справка"/>
+<menuitem id="33065" text="&amp;Преглед на текст"/>
+<menuitem id="33048" text="&amp;Отделяне на панели\tAlt+F8"/>
+<menuitem id="33049" text="&amp;Закрепване на всички панели\tCtrl+F8"/>
+<menuitem id="33053" text="Скриване на панели\tF8"/>
+</popup>
+<menuitem id="32898" text="&amp;Меню бар"/>
+<menuitem id="59393" text="&amp;Бар състояние"/>
+</popup>
+<popup id="|3" text="&amp;Документ">
+<menuitem id="32777" text="&amp;Първа страница\tHome"/>
+<menuitem id="32778" text="&amp;Предишна страница\tLeft Arrow"/>
+<menuitem id="32779" text="&amp;Следваща страница\tRight Arrow"/>
+<menuitem id="32780" text="&amp;Последна страница\tEnd"/>
+<menuitem id="33097" text="&amp;Предишен изглед\tAlt+Left Arrow "/>
+<menuitem id="33098" text="&amp;Следващ изглед\tAlt+Right Arrow"/>
+<menuitem id="32781" text="&amp;Премини на странца...\tShift+Ctrl+N"/>
+</popup>
+<popup id="|4" text="&amp;Инструменти">
+<menuitem id="32784" text="&amp;Прелистване\tAlt+3"/>
+<menuitem id="32785" text="&amp;Намаляване на мащаба\tAlt+4"/>
+<menuitem id="32786" text="&amp;Увеличаване на мащаба\tAlt+5"/>
+<menuitem id="32977" text="&amp;Маркиране на текст\tAlt+6"/>
+<menuitem id="32987" text="&amp;Снимка\tAlt+7"/>
+<menuitem id="32793" text="&amp;Преглед на текст\tAlt+9"/>
+</popup>
+<popup id="|5" text="&amp;Прозорец">
+<menuitem id="57648" text="&amp;Нов прозорец"/>
+<menuitem id="57650" text="&amp;Каскaдно"/>
+<menuitem id="57651" text="&amp;Отзад"/>
+<menuitem id="57649" text="&amp;Ръчно подреждане"/>
+<menuitem id="57602" text="&amp;Затвори"/>
+<menuitem id="32795" text="&amp;Затвори всички\tCtrl+Shift+W"/>
+</popup>
+<popup id="|6" text="&amp;Помощ">
+<menuitem id="32969" text="&amp;PDF-едитор по подразбиране"/>
+<menuitem id="32774" text="&amp;Web-страница на Foxit Software"/>
+<menuitem id="57664" text="&amp;За програма Foxit Reader..."/>
+</popup>
+</menu>
+<menu id="205">
+<popup id="|0" text="&amp;Файл">
+<menuitem id="57601" text="&amp;Отвори...\tCtrl+O"/>
+<menuitem id="57602" text="&amp;Затвори\tCtrl+W"/>
+<menuitem id="57603" text="Съхрани\tCtrl+S"/>
+<menuitem id="32932" text="&amp;Съхрани като...\tCtrl+Shift+S"/>
+<menuitem id="57607" text="&amp;Печат...\tCtrl+P"/>
+<menuitem id="57606" text="&amp;Настройка за печат..."/>
+<menuitem id="57616" text="Последни файлове"/>
+<menuitem id="32776" text="&amp;Свойства..."/>
+<menuitem id="57665" text="&amp;Изход\tCtrl+Q"/>
+</popup>
+<popup id="|1" text="&amp;Редактиране">
+<menuitem id="57634" text="&amp;Копиране\tCtrl+C"/>
+<menuitem id="57636" text="&amp;Търсене текст...\tCtrl+F"/>
+<menuitem id="32903" text="&amp;Търсене следващ\tF3"/>
+<menuitem id="32985" text="&amp;Настройки...\tCtrl+K"/>
+</popup>
+<popup id="|2" text="&amp;Изглед">
+<menuitem id="32782" text="&amp;Съдържание\tAlt+1"/>
+<menuitem id="32783" text="&amp;На цял екран\tAlt+2"/>
+<menuitem id="32787" text="&amp;Увеличи\tCtrl+Num +"/>
+<menuitem id="32788" text="&amp;Намали\tCtrl+Num -"/>
+<menuitem id="32789" text="&amp;По избор...\tCtrl+M"/>
+<menuitem id="32790" text="&amp;Оригинален размер\tCtrl+1"/>
+<menuitem id="32791" text="&amp;Цялата страница\tCtrl+2"/>
+<menuitem id="32792" text="&amp;По широчината на страницата\tCtrl+3"/>
+<popup id="|2|12" text="&amp;Изглед на страница">
+<menuitem id="32925" text="&amp;Една страница"/>
+<menuitem id="32926" text="&amp;Непрекъсната"/>
+<menuitem id="32938" text="&amp;Като книга"/>
+<menuitem id="32939" text="&amp;Като книга, непрекъсната"/>
+</popup>
+<popup id="|2|14" text="&amp;Завъртане">
+<menuitem id="32935" text="&amp;По часовниковата стрелка\tShift+Ctrl+Plus"/>
+<menuitem id="32941" text="&amp;Срещу часовниковата стрелка\tShift+Ctrl+Minus"/>
+</popup>
+<menuitem id="32942" text="&amp;Промяна на местата"/>
+<menuitem id="32930" text="&amp;Рекламa"/>
+<popup id="|2|20" text="&amp;Панели с инструменти">
+<menuitem id="33043" text="&amp;Файл"/>
+<menuitem id="33044" text="&amp;Навигация"/>
+<menuitem id="33045" text="&amp;Завъртане"/>
+<menuitem id="33046" text="&amp;Мащаб"/>
+<menuitem id="33042" text="&amp;Стандартни"/>
+<menuitem id="33104" text="&amp;Справка"/>
+<menuitem id="33065" text="&amp;Преглед на текст"/>
+<menuitem id="33048" text="&amp;Отделяне на панели\tAlt+F8"/>
+<menuitem id="33049" text="&amp;Закрепване на всички панели\tCtrl+F8"/>
+<menuitem id="33053" text="Скриване на панели\tF8"/>
+</popup>
+<menuitem id="32898" text="&amp;Меню бар"/>
+<menuitem id="59393" text="&amp;Бар състояние"/>
+</popup>
+<popup id="|3" text="&amp;Документ">
+<menuitem id="32777" text="&amp;Първа страница\tHome"/>
+<menuitem id="32778" text="&amp;Предишна страница\tLeft Arrow"/>
+<menuitem id="32779" text="&amp;Следваща страница\tRight Arrow"/>
+<menuitem id="32780" text="&amp;Последна страница\tEnd"/>
+<menuitem id="33097" text="&amp;Предишен изглед\tAlt+Left Arrow "/>
+<menuitem id="33098" text="&amp;Следващ изглед\tAlt+Right Arrow"/>
+<menuitem id="32781" text="&amp;Премини на странца...\tShift+Ctrl+N"/>
+</popup>
+<popup id="|4" text="&amp;Инструменти">
+<menuitem id="32784" text="&amp;Прелистване\tAlt+3"/>
+<menuitem id="32785" text="&amp;Намаляване на мащаба\tAlt+4"/>
+<menuitem id="32786" text="&amp;Увеличаване на мащаба\tAlt+5"/>
+<menuitem id="32977" text="&amp;Маркиране на текст\tAlt+6"/>
+<menuitem id="32987" text="&amp;Снимка\tAlt+7"/>
+<menuitem id="32793" text="&amp;Преглед на текст\tAlt+9"/>
+</popup>
+<popup id="|5" text="&amp;Прозорец">
+<menuitem id="57648" text="&amp;Нов прозорец"/>
+<menuitem id="57650" text="&amp;Каскaдно"/>
+<menuitem id="57651" text="&amp;Отзад"/>
+<menuitem id="57649" text="&amp;Ръчно подреждане"/>
+<menuitem id="57602" text="&amp;Затвори"/>
+<menuitem id="32795" text="&amp;Затвори всички\tCtrl+Shift+W"/>
+</popup>
+<popup id="|6" text="&amp;Помощ">
+<menuitem id="32969" text="&amp;PDF-едитор по подразбиране"/>
+<menuitem id="32774" text="&amp;Web-страница на Foxit Software"/>
+<menuitem id="57664" text="&amp;За програма Foxit Reader..."/>
+</popup>
+</menu>
+<menu id="9032">
+<popup id="|0" text="Хориз. мащаб">
+<menuitem id="9061" text="%200"/>
+<menuitem id="9067" text="%150"/>
+<menuitem id="9066" text="%125"/>
+<menuitem id="9062" text="%100"/>
+<menuitem id="9063" text="%75"/>
+<menuitem id="9064" text="%50"/>
+<menuitem id="9065" text="Още..."/>
+</popup>
+</menu>
+<menu id="828">
+<popup id="|0" text="highlight">
+<menuitem id="33131" text="&amp;All Fields"/>
+<menuitem id="33129" text="&amp;Combo Box"/>
+<menuitem id="33125" text="C&amp;heck Box"/>
+<menuitem id="33130" text="&amp;List Box"/>
+<menuitem id="33126" text="P&amp;ush Button"/>
+<menuitem id="33127" text="&amp;Radio Button"/>
+<menuitem id="33128" text="&amp;Text Field"/>
+<menuitem id="33134" text="Hide Document &amp;Message Bar"/>
+</popup>
+</menu>
+<menu id="10002">
+<popup id="|0" text="Annot">
+<popup id="|0|0" text="&amp;Set Status">
+<popup id="|0|0|0" text="&amp;Review">
+<menuitem id="10032" text="&amp;None"/>
+<menuitem id="10033" text="&amp;Accepted"/>
+<menuitem id="10034" text="&amp;Rejected"/>
+<menuitem id="10035" text="&amp;Cancelled"/>
+<menuitem id="10036" text="C&amp;ompleted"/>
+</popup>
+<popup id="|0|0|1" text="&amp;Migration">
+<menuitem id="10037" text="&amp;None"/>
+<menuitem id="10038" text="N&amp;ot Confirmed"/>
+<menuitem id="10039" text="&amp;Confirmed"/>
+</popup>
+</popup>
+<menuitem id="10101" text="&amp;Mark with Checkmark"/>
+<menuitem id="10115" text="Remo&amp;ve Checkmark"/>
+<menuitem id="10109" text="&amp;Open Popup Note"/>
+<menuitem id="10113" text="&amp;Close Popup Note"/>
+<menuitem id="10040" text="&amp;Reset Popup Note"/>
+<menuitem id="10041" text="&amp;Delete"/>
+<menuitem id="10110" text="Repl&amp;y"/>
+<menuitem id="10099" text="M&amp;erge"/>
+<menuitem id="10112" text="&amp;Flip"/>
+<menuitem id="10100" text="&amp;Group"/>
+<menuitem id="10108" text="&amp;Ungroup"/>
+<menuitem id="10111" text="Se&amp;t Current Properties as Default"/>
+<menuitem id="10042" text="O&amp;pen Properties ..."/>
+<menuitem id="10114" text="C&amp;lose Properties"/>
+</popup>
+</menu>
+<menu id="5000">
+<popup id="|0" text="_ITEMTITLE">
+<menuitem id="5006" text="&amp;Reply this topic"/>
+<menuitem id="5007" text="&amp;Delete this topic"/>
+</popup>
+</menu>
+</Menus>
+<Dialogs>
+<Dialog id="147">
+<dlgitem id="1002" text="Съхрани целия документ"/>
+<dlgitem id="1003" text="Съхрани текущата страница"/>
+<dlgitem id="1004" text="Съхрани страници от:"/>
+<dlgitem id="1191" text="до"/>
+<dlgitem id="1190" text="Съхрани:"/>
+</Dialog>
+<Dialog id="727" text="Състояние">
+<dlgitem id="2" text="Отмяна"/>
+<dlgitem id="1256" text="Действие1"/>
+<dlgitem id="1255" text="Търсене..."/>
+</Dialog>
+<Dialog id="274" text="Търсене текст">
+<dlgitem id="1192" text="&amp;Какво търси:"/>
+<dlgitem id="1067" text="&amp;Само цели думи"/>
+<dlgitem id="1068" text="&amp;Записване търсенията"/>
+<dlgitem id="1193" text="Направление"/>
+<dlgitem id="1069" text="&amp;Нагоре"/>
+<dlgitem id="1070" text="&amp;Надолу"/>
+<dlgitem id="1153" text="&amp;Търсене следващ"/>
+<dlgitem id="2" text="&amp;Отмяна"/>
+</Dialog>
+<Dialog id="157" text="Преход на страницу">
+<dlgitem id="1194" text="&amp;Страница:"/>
+<dlgitem id="1195" text="от"/>
+<dlgitem id="1" text="ОК"/>
+<dlgitem id="2" text="Отмяна"/>
+</Dialog>
+<Dialog id="130" text="Парола:">
+<dlgitem id="1196" text="Въведете парола:"/>
+<dlgitem id="1" text="ОК"/>
+<dlgitem id="2" text="Отмяна"/>
+<dlgitem id="1121" text="Този файл е защищен. За отваряне на документа е необходимо да се въведе парола."/>
+</Dialog>
+<Dialog id="276">
+<dlgitem id="1197" text="Цветови настройки на документа"/>
+<dlgitem id="1074" text="&amp;Промяна цвета на документа"/>
+<dlgitem id="1075" text="&amp;Исползване цветовата схема на Windows"/>
+<dlgitem id="1076" text="&amp;Избор на цвят:"/>
+<dlgitem id="1102" text="&amp;Фон на страница:"/>
+<dlgitem id="1103" text="&amp;Текст в документа:"/>
+<dlgitem id="1078" text="&amp;Промяна цвета само на черно-бели документи"/>
+</Dialog>
+<Dialog id="300">
+<dlgitem id="1198" text="Маркиране"/>
+<dlgitem id="1108" text="&amp;Създаване на снимки само с указаната резолюция"/>
+<dlgitem id="1200" text="&amp;Резолюция:"/>
+<dlgitem id="1199" text="Принтер"/>
+<dlgitem id="1253" text="&amp;Отпечатване на текста като изображение (без промяна на шрифта)"/>
+</Dialog>
+<Dialog id="278">
+<dlgitem id="1201" text="Показване на страница"/>
+<dlgitem id="1202" text="&amp;Режим страница:"/>
+<dlgitem id="1101" text="&amp;Показване с прозрачност"/>
+<dlgitem id="1105" text="&amp;Брой страници за режим 'Като книга'"/>
+<dlgitem id="1204" text="Страници"/>
+<dlgitem id="1252" text="&amp;Размер на отстъпа"/>
+<dlgitem id="1205" text="Пиксели"/>
+<dlgitem id="1111" text="Показване на текста в режим за LCD-монитори"/>
+<dlgitem id="1203" text="Мащаб"/>
+<dlgitem id="1206" text="&amp;Оригинален мащаб:"/>
+<dlgitem id="1207" text="&amp;Максимално увеличение:"/>
+</Dialog>
+<Dialog id="275" text="Параметри">
+<dlgitem id="1" text="ОК"/>
+<dlgitem id="2" text="Отмяна"/>
+<dlgitem id="1104" text="Обект:"/>
+</Dialog>
+<Dialog id="778" text="Състояние">
+<dlgitem id="1152" text="Действие1"/>
+<dlgitem id="1255" text="Печат..."/>
+<dlgitem id="2" text="Отмяна"/>
+</Dialog>
+<Dialog id="530" text="Принтер">
+<dlgitem id="1199" text="Принтер"/>
+<dlgitem id="1208" text="&amp;Име:"/>
+<dlgitem id="1120" text="&amp;Свойства"/>
+<dlgitem id="1209" text="Статус:"/>
+<dlgitem id="1141" text="Готов"/>
+<dlgitem id="1122" text="&amp;Печат във файл"/>
+<dlgitem id="1210" text="Тип:"/>
+<dlgitem id="1142" text="Принтер Foxit PDF"/>
+<dlgitem id="1139" text="&amp;Съвети"/>
+<dlgitem id="1140" text="&amp;Допълнително"/>
+<dlgitem id="1211" text="Диапазон на печата"/>
+<dlgitem id="1123" text="&amp;Всички"/>
+<dlgitem id="1127" text="&amp;Текущо представяне"/>
+<dlgitem id="1130" text="&amp;Текуща страница"/>
+<dlgitem id="1216" text="&amp;Стр. от:"/>
+<dlgitem id="1191" text="&amp;до:"/>
+<dlgitem id="1212" text="&amp;Избор:"/>
+<dlgitem id="1226" text="&amp;В обратен ред"/>
+<dlgitem id="1213" text="Параметри на печата"/>
+<dlgitem id="1214" text="&amp;Копия:"/>
+<dlgitem id="1163" text="&amp;Поле:"/>
+<dlgitem id="1228" text="инч"/>
+<dlgitem id="1229" text="&amp;По ред"/>
+<dlgitem id="1215" text="&amp;Мащаб:"/>
+<dlgitem id="1217" text="&amp;Подравняване:"/>
+<dlgitem id="1219" text="&amp;Завъртане:"/>
+<dlgitem id="1164" text="&amp;Ред страници:"/>
+<dlgitem id="1165" text="&amp;Стр. на листa:"/>
+<dlgitem id="1166" text="&amp;на"/>
+<dlgitem id="1133" text="&amp;Авто-завъртане "/>
+<dlgitem id="1151" text="&amp;Авто-център"/>
+<dlgitem id="1156" text="&amp;Отпечатване граница на страницата"/>
+<dlgitem id="1221" text="&amp;Отпечатване на:"/>
+<dlgitem id="1135" text="&amp;Избор хартия по размера на страницата"/>
+<dlgitem id="1154" text="Предварителен преглед"/>
+<dlgitem id="1222" text="Документ:"/>
+<dlgitem id="1223" text="Хартия:"/>
+<dlgitem id="1225" text="Единици:"/>
+<dlgitem id="1144" text="Статика"/>
+<dlgitem id="1" text="ОК"/>
+<dlgitem id="2" text="Отмяна"/>
+<dlgitem id="1143" text="Показване на страница"/>
+</Dialog>
+<Dialog id="791" text="Foxit Reader">
+<dlgitem id="1" text="ОК"/>
+<dlgitem id="1227" text="Вашия PDF-документ съдържа източни символи (Китайские/Японские/Корейские).
+за тяхното точно показване е необходимо да се инсталира файл FPDFCJK.BIN (поставете го в папката с Foxit Reader)."/>
+<dlgitem id="1148" text="http://www.foxitsoftware.com/pdf/rd_intro.php"/>
+<dlgitem id="1228" text="Можете да изтеглите този файл от страница "/>
+</Dialog>
+<Dialog id="723" text="Foxit Reader">
+<dlgitem id="1" text="ОК"/>
+<dlgitem id="1227" text="Благодарим Ви за използването на Foxit Reader! Това е тестова версия на програмата със следните ограничения:"/>
+<dlgitem id="1231" text="За придобиване на лиценз на Foxit Reader посетете нашия сайт "/>
+<dlgitem id="1232" text="или напишете на адрес sales@foxitsoftware.com."/>
+<dlgitem id="1148" text="http://www.foxitsoftware.com"/>
+<dlgitem id="1106" text="Не показвай повече това съобщение"/>
+</Dialog>
+<Dialog id="252" text="Foxit Reader">
+<dlgitem id="1064" text="Винаги изпълнявай тази проверка при старт на Foxit Reader."/>
+<dlgitem id="1" text="&amp;Да"/>
+<dlgitem id="2" text="&amp;Не"/>
+<dlgitem id="1065" text="В настоящия момент Foxit Reader не е записан в системата в качеството на средство за преглед на PDF файлове. Желаете ли Foxit Reader да бъде  стандартното средство за преглед на PDF файловe."/>
+<dlgitem id="1228" text="След това Вие ще можете да отваряте PDF файлове с двойно щракане на ляв бутон на мишката в прозорец, а също и в Internet Explorer."/>
+<dlgitem id="1229" text="за да отмените обвързването на Foxit Reader с PDF-файлове стартирайте друга програма за преглед."/>
+</Dialog>
+<Dialog id="285" text="Foxit Reader">
+<dlgitem id="1" text="ОК"/>
+<dlgitem id="1065" text="Изтритата област е копирана в буфера."/>
+<dlgitem id="1106" text="Не показвай повече това съобщение"/>
+</Dialog>
+<Dialog id="150" text="Свойства">
+<dlgitem id="1244" text="Общи"/>
+<dlgitem id="1032" text="Статика"/>
+<dlgitem id="1201" text="Статика"/>
+<dlgitem id="1241" text="Допълнителни"/>
+<dlgitem id="1243" text="Брой страници:"/>
+<dlgitem id="1057" text="Версия PDF:"/>
+<dlgitem id="1208" text="Още..."/>
+<dlgitem id="1" text="ОК"/>
+<dlgitem id="2" text="Отмяна"/>
+<dlgitem id="1242" text="Размер на страница:"/>
+<dlgitem id="1233" text="Име:"/>
+<dlgitem id="1234" text="Тема:"/>
+<dlgitem id="1235" text="Автор:"/>
+<dlgitem id="1238" text="Ключови думи:"/>
+<dlgitem id="1236" text="Редактор:"/>
+<dlgitem id="1237" text="Издател:"/>
+<dlgitem id="1239" text="Създаден:"/>
+<dlgitem id="1240" text="Изменен:"/>
+<dlgitem id="1205" text="Статика"/>
+<dlgitem id="1207" text="Статика"/>
+<dlgitem id="1203" text="Статика"/>
+</Dialog>
+<Dialog id="788" text="Foxit Reader">
+<dlgitem id="1" text="ОК"/>
+<dlgitem id="1245" text="Благодарим ви че използвате Foxit Reader  "/>
+<dlgitem id="1246" text="Това действие се изпълнява в Професионалната версия на Foxit Reader. Вие можете да го изпълните, само че, след съхранение на PDF файла, редактираните страници ще съдържат рекламна информация."/>
+<dlgitem id="1106" text="Не показвай повече това сообщение"/>
+<dlgitem id="1228" text="След придобиване на Професионална версия на Foxit Reader тази рекламна информация повече няма да се добавя. "/>
+<dlgitem id="1270" text="Моля, посетете сайта на Foxit Software (www.foxitsoftware.com) за повече информация за приодобиване на лиценз на Професионална версия на Foxit Reader."/>
+</Dialog>
+<Dialog id="786" text="Foxit Reader">
+<dlgitem id="1" text="ОК"/>
+<dlgitem id="1245" text="Благодарим ви че използвате Foxit Reader  "/>
+<dlgitem id="1228" text="Това действие се изпълнява в Професионалната версия на Foxit Reader и е недостъпно за Стандартната версия.  "/>
+<dlgitem id="1106" text="Не показвай повече това сообщение"/>
+<dlgitem id="1270" text="Моля, посетете сайта на Foxit Software (www.foxitsoftware.com) за повече информация за приодобиване на лиценз на Професионална версия на Foxit Reader."/>
+</Dialog>
+<Dialog id="787" text="Foxit Reader">
+<dlgitem id="1" text="ОК"/>
+<dlgitem id="1245" text="Благодарим ви че използвате Foxit Reader  "/>
+<dlgitem id="1246" text="Направихте изменения в документа и можете да го съхраните, само че, редактираните страници ще съдържат рекламна информация."/>
+<dlgitem id="1106" text="Не показвай повече това сообщение"/>
+<dlgitem id="1057" text="(Стандартна версия)."/>
+<dlgitem id="1228" text="След придобиване на Професионална версия на Foxit Reader тази рекламна информация повече няма да се добавя. "/>
+<dlgitem id="1270" text="Моля, посетете сайта на Foxit Software (www.foxitsoftware.com) за повече информация за приодобиване на лиценз на Професионална версия на Foxit Reader."/>
+</Dialog>
+<Dialog id="165" text="Цвят на текста в прегледа">
+<dlgitem id="1254" text="Текст"/>
+<dlgitem id="1251" text="Цвят:"/>
+<dlgitem id="1202" text="Движок1"/>
+<dlgitem id="1252" text="Зел:"/>
+<dlgitem id="1206" text="Движок1"/>
+<dlgitem id="1253" text="Син:"/>
+<dlgitem id="1204" text="Движок1"/>
+<dlgitem id="1084" text="Фон"/>
+<dlgitem id="1255" text="Цвят:"/>
+<dlgitem id="1210" text="Движок1"/>
+<dlgitem id="1256" text="Зел:"/>
+<dlgitem id="1212" text="Движок1"/>
+<dlgitem id="1257" text="Син:"/>
+<dlgitem id="1214" text="Движок1"/>
+<dlgitem id="1" text="ОК"/>
+<dlgitem id="2" text="Отмяна"/>
+</Dialog>
+<Dialog id="708"/>
+<Dialog id="673" text="Шрифт PDF...">
+<dlgitem id="1048" text="Списък1"/>
+<dlgitem id="1258" text="Цел:"/>
+<dlgitem id="1051" text="Предварителен преглед"/>
+<dlgitem id="1" text="ОК"/>
+<dlgitem id="2" text="Отмяна"/>
+</Dialog>
+<Dialog id="672" text="Настройки за преглед на текст">
+<dlgitem id="1259" text="Ширина на текущата страница"/>
+<dlgitem id="1264" text="Минимална:"/>
+<dlgitem id="1043" text="Автоматчна"/>
+<dlgitem id="1045" text="Автозавъртане"/>
+<dlgitem id="1242" text="Запази"/>
+<dlgitem id="1260" text="Ширина на текущия документ"/>
+<dlgitem id="1263" text="Минимална:"/>
+<dlgitem id="1058" text="Автоматчна"/>
+<dlgitem id="1061" text="Автозавъртане"/>
+<dlgitem id="1060" text="Запази"/>
+<dlgitem id="1261" text="Ширина по подразбиране"/>
+<dlgitem id="1262" text="Минимална:"/>
+<dlgitem id="1240" text="Автоматчна"/>
+<dlgitem id="1062" text="Автозавъртане"/>
+<dlgitem id="1056" text="Запази"/>
+<dlgitem id="1" text="ОК"/>
+<dlgitem id="2" text="Отмяна"/>
+</Dialog>
+<Dialog id="158" text="Увеличение">
+<dlgitem id="1203" text="&amp;Увеличение:"/>
+<dlgitem id="1" text="ОК"/>
+<dlgitem id="2" text="Отмяна"/>
+</Dialog>
+<Dialog id="9026" text="Междузнаков интервал">
+<dlgitem id="1" text="ОК"/>
+<dlgitem id="2" text="Отмяна"/>
+<dlgitem id="9018" text="Разтеглен"/>
+<dlgitem id="9011" text="Уплътнен"/>
+<dlgitem id="9027" text="На:"/>
+<dlgitem id="9029" text="На:"/>
+<dlgitem id="9014" text="Предварителен преглед"/>
+<dlgitem id="9021" text="Можете да свивате или разширявате текстовия размер с промяна на междузнаковите интервали:"/>
+<dlgitem id="9023" text="Точка"/>
+<dlgitem id="9025" text="Точка"/>
+</Dialog>
+<Dialog id="9024" text="Хоризонтален мащаб">
+<dlgitem id="1" text="ОК"/>
+<dlgitem id="2" text="Отмяна"/>
+<dlgitem id="9008" text="Предварителен преглед"/>
+<dlgitem id="9031" text="&amp;Мащаб:"/>
+<dlgitem id="9033" text="%"/>
+</Dialog>
+<Dialog id="9054" text="Символ">
+<dlgitem id="1" text="&amp;Вмъкни"/>
+<dlgitem id="2" text="&amp;Отмяна"/>
+</Dialog>
+<Dialog id="9020" text="Настройки на външния вид">
+<dlgitem id="1" text="&amp;ОК"/>
+<dlgitem id="2" text="&amp;Отмяна"/>
+<dlgitem id="9035" text="&amp;Име на шрифт"/>
+<dlgitem id="9039" text="&amp;Размер на шрифт"/>
+<dlgitem id="9047" text="&amp;Цвят на фона"/>
+<dlgitem id="9010" text="&amp;Промени"/>
+<dlgitem id="9041" text="&amp;Хориз. мащаб"/>
+<dlgitem id="65535" text="%"/>
+<dlgitem id="9043" text="&amp;Интервал:"/>
+<dlgitem id="9045" text="&amp;Цвят на шрифт"/>
+<dlgitem id="9017" text="&amp;Промени"/>
+<dlgitem id="9037" text="Стил:"/>
+<dlgitem id="9005" text="&amp;Получер"/>
+<dlgitem id="9019" text="&amp;Курсив"/>
+</Dialog>
+<Dialog id="9022">
+<dlgitem id="9049" text="Шрифт:"/>
+</Dialog>
+<Dialog id="793" text="Обновяване на Foxit Reader">
+<dlgitem id="1185" text="&amp;Изтегли"/>
+<dlgitem id="2" text="&amp;Отмяна"/>
+<dlgitem id="1178" text="Действие1"/>
+<dlgitem id="1187" text="Име на файл:"/>
+<dlgitem id="1188" text="Съхрани в:"/>
+<dlgitem id="1189" text="Оставащо време:"/>
+<dlgitem id="1186" text="Описание:"/>
+</Dialog>
+<Dialog id="792" text="Липсва необходимия компонент">
+<dlgitem id="1" text="&amp;Да"/>
+<dlgitem id="2" text="&amp;Не"/>
+<dlgitem id="1186" text="За точното показване на този PDF файл е необходим специален компонент. Можете да изтеглите този компонент от нашия сайт."/>
+<dlgitem id="1226" text="Желаете ли да посетите нашия сайт за получаване на допълнителна информация?"/>
+<dlgitem id="1273" text="NOTE: this will require Internet access to Foxit server."/>
+</Dialog>
+<Dialog id="796" text="Foxit Reader ">
+<dlgitem id="1" text="Изтегляне"/>
+<dlgitem id="2" text="Отмяна"/>
+<dlgitem id="1265" text="Текущо обновяване:"/>
+<dlgitem id="1266" text="Избрано обновяване"/>
+<dlgitem id="1269" text="(0.0 Кб)"/>
+<dlgitem id="1169" text="&amp;Добави"/>
+<dlgitem id="1170" text="&amp;Изтрий"/>
+<dlgitem id="1186" text="Описание:"/>
+<dlgitem id="1209" text="Състояние:"/>
+<dlgitem id="1267" text="Размер:"/>
+<dlgitem id="1274" text="Static"/>
+</Dialog>
+<Dialog id="815" text="Calculation Order">
+<dlgitem id="1312" text="Form fields:"/>
+<dlgitem id="1287" text="&amp;Up"/>
+<dlgitem id="1288" text="&amp;Down"/>
+<dlgitem id="1" text="OK"/>
+<dlgitem id="2" text="Cancel"/>
+</Dialog>
+<Dialog id="810" text="Progress">
+<dlgitem id="1271" text="Progress1"/>
+</Dialog>
+<Dialog id="812" text="Foxit Reader">
+<dlgitem id="2" text="Cancel"/>
+<dlgitem id="1313" text="Checking for updates..."/>
+</Dialog>
+<Dialog id="816">
+<dlgitem id="1290" text="Highlight fields"/>
+<dlgitem id="1312" text="This document contains interactive form fields."/>
+</Dialog>
+<Dialog id="814" text="JavaScript Editor">
+<dlgitem id="1317" text="Create and Edit JavaScripts:"/>
+<dlgitem id="1286" text="&amp;Font ..."/>
+<dlgitem id="1285" text="&amp;Reload"/>
+<dlgitem id="1284" text="&amp;Save"/>
+<dlgitem id="1283" text="&amp;Close"/>
+</Dialog>
+<Dialog id="813" text="Java Script Functions">
+<dlgitem id="2" text="&amp;Close"/>
+<dlgitem id="1275" text="Script &amp;Name:"/>
+<dlgitem id="1279" text="&amp;Add"/>
+<dlgitem id="1280" text="&amp;Edit"/>
+<dlgitem id="1281" text="&amp;Delete"/>
+</Dialog>
+<Dialog id="819">
+<dlgitem id="1314" text="Highlight Color"/>
+<dlgitem id="1301" text="&amp;Highlight all fields"/>
+<dlgitem id="1303" text="C&amp;heck Box"/>
+<dlgitem id="1302" text="&amp;Combo Box"/>
+<dlgitem id="14009" text="&amp;Radio Button"/>
+<dlgitem id="14010" text="&amp;List Box"/>
+<dlgitem id="14011" text="&amp;Text Field"/>
+<dlgitem id="14012" text="P&amp;ush Button"/>
+<dlgitem id="1316" text="Classified fields highlight :"/>
+<dlgitem id="1315" text="O&amp;pacity:"/>
+<dlgitem id="1304" text="Slider1"/>
+<dlgitem id="1319" text="Set highlight la&amp;yer:"/>
+</Dialog>
+<Dialog id="10061" text="Please wait ...">
+<dlgitem id="10118" text="Here is the information message."/>
+</Dialog>
+<Dialog id="10055" text="Create Link">
+<dlgitem id="10086" text="Appearance"/>
+<dlgitem id="10095" text="Th&amp;ickness:"/>
+<dlgitem id="10097" text="Spin1"/>
+<dlgitem id="10089" text="Border &amp;Style:"/>
+<dlgitem id="10091" text="&amp;Highlight:"/>
+<dlgitem id="10093" text="C&amp;olor:"/>
+<dlgitem id="10098" text="Destination"/>
+<dlgitem id="10104" text="Go to a page &amp;view"/>
+<dlgitem id="10105" text="Go to a named &amp;position"/>
+<dlgitem id="10102" text="Open / &amp;execute a file"/>
+<dlgitem id="10103" text="Open a &amp;web page"/>
+<dlgitem id="10106" text="Others (use action property page)"/>
+<dlgitem id="10100" text="Ne&amp;xt ..."/>
+<dlgitem id="10108" text="&amp;Cancel"/>
+</Dialog>
+<Dialog id="10058" text="Go to a page view">
+<dlgitem id="10110" text="&amp;Set this position"/>
+<dlgitem id="10111" text="&amp;Cancel"/>
+<dlgitem id="10109" text="Move the document to the new position you want to set. You may scroll the page or  change the current zoom setting. 
+
+You may also open or activate another PDF document to apply."/>
+</Dialog>
+<Dialog id="10057" text="Go to a named position">
+<dlgitem id="10112" text="Select a named position from the below list:"/>
+<dlgitem id="1" text="&amp;OK"/>
+<dlgitem id="2" text="&amp;Cancel"/>
+</Dialog>
+<Dialog id="10059" text="URL Edition">
+<dlgitem id="10114" text="Enter a web site or other URL address:"/>
+<dlgitem id="1" text="&amp;OK"/>
+<dlgitem id="2" text="&amp;Cancel"/>
+</Dialog>
+<Dialog id="10000" text="Appearance">
+<dlgitem id="10000" text="&amp;Thickness:"/>
+<dlgitem id="10018" text="Spin1"/>
+<dlgitem id="10009" text="Border st&amp;yle:"/>
+<dlgitem id="10030" text="&amp;pattern:"/>
+<dlgitem id="10001" text="Colo&amp;r:"/>
+<dlgitem id="10003" text="&amp;Fill color:"/>
+<dlgitem id="10005" text="Line &amp;starting:"/>
+<dlgitem id="10007" text="Line &amp;ending:"/>
+<dlgitem id="10019" text="&amp;Opacity:"/>
+<dlgitem id="10027" text="%"/>
+<dlgitem id="10017" text="Slider1"/>
+<dlgitem id="10011" text="Sho&amp;w text in line"/>
+</Dialog>
+<Dialog id="10028" text="Dash Pattern">
+<dlgitem id="10030" text="&amp;Dash pattern:"/>
+<dlgitem id="10029" text="List2"/>
+<dlgitem id="10119" text="Edit Pattern"/>
+<dlgitem id="10120" text="&amp;Length:"/>
+<dlgitem id="10037" text="Spin1"/>
+<dlgitem id="10121" text="&amp;Gap:"/>
+<dlgitem id="10039" text="Spin1"/>
+<dlgitem id="4294967295" text="&amp;Phase:"/>
+<dlgitem id="10041" text="Spin1"/>
+<dlgitem id="1" text="&amp;OK"/>
+<dlgitem id="2" text="&amp;Cancel"/>
+</Dialog>
+<Dialog id="10001" text="General">
+<dlgitem id="10020" text="&amp;Author:"/>
+<dlgitem id="10021" text="S&amp;ubject:"/>
+<dlgitem id="10025" text="&amp;Description:"/>
+<dlgitem id="10027" text="Name:"/>
+<dlgitem id="10022" text="Created:"/>
+<dlgitem id="10024" text="Modified:"/>
+</Dialog>
+<Dialog id="10047" text="Info">
+<dlgitem id="10085" text="Property Controller
+
+All rights reserved
+Copyright(C) by Foxit Software Inc. 2005-2006"/>
+</Dialog>
+<Dialog id="10002" text="Review History">
+<dlgitem id="10025" text="Tree1"/>
+<dlgitem id="10039" text="Any change of the status will be record in the above list for this markup. Status can be changed from popup menu."/>
+</Dialog>
+<Dialog id="4006" text="Note Type">
+<dlgitem id="4007" text="Note type:"/>
+</Dialog>
+</Dialogs>
+<Strings>
+<string id="100" text="Неуспешно зареждане на OLE. Проверете правилна ли е версията на библиотеки OLE."/>
+<string id="128" text="Foxit Reader 1.3"/>
+<string id="129" text="\nFoxit Reader\nPDF\n PDF Файлове (*.pdf)\n.pdf\nFoxitReader.Document\nPDF документ"/>
+<string id="1022" text="                                                  "/>
+<string id="2015" text="2005-2006 Foxit Software"/>
+<string id="2016" text="1.3 Build 1625"/>
+<string id="2017" text="за да отмените обвързването на Foxit Reader с PDF-файлове стартирайте друга програма за преглед."/>
+<string id="2020" text="защищен. За отваряне на документа е необходимо да се въведе парола."/>
+<string id="2021" text="Щракнете, за да разберете за дополнителните възможности на Foxit Reader!"/>
+<string id="2022" text="Щракнете, за да разберете как може БЕЗПЛАТНО да въвеждате текст в PDF-документи!"/>
+<string id="2023" text="Щракнете, за да разберете как да редактирате PDF-файлове!"/>
+<string id="2024" text="Вече Вие можете БЕЗПЛАТНО да въвеждате текст в който и да е документ PDF.\n\nЗа това натиснете бутон &quot;Въвеждане на текст&quot; на Панели с инструменти или изберете команда &quot;Въвеждане на текст&quot;\nв меню &quot;Инструменти&quot;, след което щракнете на необходимото място в документа и въведете текст!\n\nМожете, също така и да разпечатате редактирания документ."/>
+<string id="2026" text="При отваряне на документа възникна грешка. Файлът е повреден и не может да бъде възстановен.  "/>
+<string id="2027" text="Не може да намери страница:"/>
+<string id="2028" text="Невъзможно да стартира приложение."/>
+<string id="2029" text="В документа не съществува страница с номер '%s'."/>
+<string id="2031" text="Copyright (C)"/>
+<string id="2032" text="Интернет: www.FoxitSoftware.com"/>
+<string id="2033" text="Всички права защищени"/>
+<string id="2034" text="Версия"/>
+<string id="2035" text="Не може да намери линия "/>
+<string id="2036" text="Завършено е търсенето в документа."/>
+<string id="2037" text="Отпечатването на този документ е забранено.\n\nПричина: автора на документа е изключил тази възможност."/>
+<string id="2038" text="Копиране на текст от този документ е забранено.\n\nПричина: възможноста за копиране на текст е изключена от автора на документа."/>
+<string id="2039" text="Съхраняване на този документ е забранено.\n\nПричина: автора на документа е изключил тази възможност."/>
+<string id="2040" text="Документа не може да бъде съхранен. Този фаил се използва в момента."/>
+<string id="2041" text="Преди да зададете операция печат (настройка на печат и печатане)\n\nе необходимо да посочите принтер."/>
+<string id="2042" text="Документа не може да бъде съхранен. Този файл може да съдържа атрибут &quot;само за четене&quot;, или да се използова от други приложения. Освен това не можете да го съхраните с друго име или в друга папка."/>
+<string id="2043" text="Документ"/>
+<string id="2044" text="Документ и Анотации"/>
+<string id="2045" text="Документ и Анотации"/>
+<string id="2046" text="Документ"/>
+<string id="2047" text="Желаете ли да съхраните нанесените промени в '%s' преди затваряне?"/>
+<string id="2050" text="Една страница"/>
+<string id="2051" text="Непрекъсната"/>
+<string id="2052" text="Като книга"/>
+<string id="2053" text="Като книга, непрекъсната"/>
+<string id="2054" text="Оригинален размер"/>
+<string id="2055" text="По размера на страницата"/>
+<string id="2056" text="По широчина"/>
+<string id="2057" text="Панел Файл"/>
+<string id="2058" text="Панел Навигация"/>
+<string id="2059" text="Панел Мащаб"/>
+<string id="2060" text="Панел Завъртане"/>
+<string id="2061" text="Панел Стандартен"/>
+<string id="2062" text="Преглед на текст"/>
+<string id="2063" text="На цял екран"/>
+<string id="2064" text="Помощ"/>
+<string id="2070" text="Липсва необходим компонент (%s) на Foxit Reader. Можете да изтеглите този компонент от нашия сайт."/>
+<string id="2071" text="Fail to download..."/>
+<string id="2072" text="Проверка за обновлений..."/>
+<string id="2073" text="сваляне на обновления"/>
+<string id="2074" text="Инсталиране на обновления"/>
+<string id="2075" text="&amp;Пауза"/>
+<string id="2076" text="&amp;Продължаване"/>
+<string id="2077" text="&amp;Готово"/>
+<string id="2078" text="часове"/>
+<string id="2079" text="минути"/>
+<string id="2080" text="секунди"/>
+<string id="2081" text="Професионална версия"/>
+<string id="2082" text="заето"/>
+<string id="2083" text="отворени врати"/>
+<string id="2084" text="в състояние"/>
+<string id="2085" text="стартиране"/>
+<string id="2086" text="в състояние вход/изход"/>
+<string id="2087" text="в състояние ручно подаване"/>
+<string id="2088" text="празен тонер"/>
+<string id="2089" text="недостъпен за печат"/>
+<string id="2090" text="изключен"/>
+<string id="2091" text="недостаъчна памет"/>
+<string id="2092" text="буфера е препълнен"/>
+<string id="2093" text="печат на текущата страница е невозможен"/>
+<string id="2094" text="изтрита хартия"/>
+<string id="2095" text="няма хартия"/>
+<string id="2096" text="проблем с хартията"/>
+<string id="2097" text="прекратен"/>
+<string id="2098" text="изтриване на задача"/>
+<string id="2099" text="в режим енергоспестяване"/>
+<string id="2100" text="печатане"/>
+<string id="2101" text="обработва се задача"/>
+<string id="2102" text="състояние неизвестно"/>
+<string id="2103" text="празен тонер"/>
+<string id="2104" text="грешка, чакане за действие на потребителя"/>
+<string id="2105" text="изчакване"/>
+<string id="2106" text="прогрес"/>
+<string id="2107" text="готов"/>
+<string id="2108" text="Съдържание"/>
+<string id="2109" text="Страница"/>
+<string id="2110" text="Скриване на панели с инструменти"/>
+<string id="2111" text="Панели с инструменти"/>
+<string id="2112" text="Файл PDF"/>
+<string id="2113" text="Всички файловеы"/>
+<string id="2114" text="Стандартни средства"/>
+<string id="2115" text="Средства за анотиране"/>
+<string id="2116" text="Средства на формите"/>
+<string id="2117" text="Средства за маркиране"/>
+<string id="2118" text="Средства за въвеждане на текст"/>
+<string id="2119" text="Общи"/>
+<string id="2120" text="Цвят на документа"/>
+<string id="2121" text="Показване на страница"/>
+<string id="2122" text="Разтягане до формата на листа"/>
+<string id="2123" text="Оригинален размер"/>
+<string id="2124" text="Не"/>
+<string id="2125" text="Няколко страници на лист"/>
+<string id="2126" text="Нормално"/>
+<string id="2127" text="По часовниковата стрелка"/>
+<string id="2128" text="Срещу часовниковата стрелка"/>
+<string id="2129" text="инч"/>
+<string id="2130" text="Всички страници"/>
+<string id="2131" text="Само нечетни"/>
+<string id="2132" text="Само четни"/>
+<string id="2133" text="Избрани..."/>
+<string id="2134" text="Стойноста на увеличение може да бъде 'Оригинален размер', 'Цялата страница', 'По широчината на страницата', или между %s и %s."/>
+<string id="2135" text="Въведете стойност от %s до %s."/>
+<string id="2137" text="&amp;About Foxit Reader..."/>
+<string id="2138" text="&amp;About Foxit Reader Pro..."/>
+<string id="2139" text="Horizontal"/>
+<string id="2140" text="Horizontal Reversed"/>
+<string id="2141" text="Vertical"/>
+<string id="2142" text="Vertical Reversed"/>
+<string id="2143" text="Searching %d of %d "/>
+<string id="2144" text="Printing %d of %d : %d "/>
+<string id="2145" text="Converting files"/>
+<string id="2136" text="Файл"/>
+<string id="2146" text="The document is trying to connect to the site:\n\n%s\n\nIf you trust the site, click &quot;Yes&quot;, otherwise click &quot;No&quot;\n"/>
+<string id="2147" text="Security Warning"/>
+<string id="2148" text="Please press &apos;Download&apos; button to start."/>
+<string id="2149" text="Update installing process finished,please press &apos;Done&apos; button to close the window."/>
+<string id="2150" text="Fail to install."/>
+<string id="2151" text="file error: not found or could not be opened."/>
+<string id="2152" text="format error: not a PDF or corrupted."/>
+<string id="2153" text="Invalid password. Please input again."/>
+<string id="2154" text="This document is encrypted by some unsupported security handler. "/>
+<string id="2155" text="Cannot open the file or file is not found!"/>
+<string id="2156" text="Error"/>
+<string id="2157" text="Cannot open the form data file or file is not found!"/>
+<string id="2158" text="Export the form data to the following file:\n\n%s\n\nsuccessfully!"/>
+<string id="2159" text="Information"/>
+<string id="2160" text="Cannot export or access the form data!"/>
+<string id="2161" text="Import the form data from the following file:\n\n%s\n\nsuccessfully!"/>
+<string id="2162" text="Cannot import or access the form data!"/>
+<string id="2163" text="Confirmation"/>
+<string id="2164" text="This option will reset all the form fields to the default values.\nYou may lose some data. Are you sure?\n\nPress &quot;Yes&quot; button to accept, or &quot;No&quot; button to deny."/>
+<string id="2165" text="Cannot reset or access the form data!"/>
+<string id="2166" text="Forms"/>
+<string id="2167" text="*Critical Update"/>
+<string id="2168" text="At default position"/>
+<string id="2169" text="Below field"/>
+<string id="2170" text="Above field"/>
+<string id="4000" text="Text Annotation"/>
+<string id="4001" text="Text"/>
+<string id="4002" text="&amp;Set CheckMark"/>
+<string id="4003" text="&amp;Remove CheckMark"/>
+<string id="4004" text="Note Tool"/>
+<string id="4005" text="Note Type"/>
+<string id="4006" text="Note Tool"/>
+<string id="4007" text="Create note markup"/>
+<string id="4008" text="Unknown"/>
+<string id="4009" text="Comment"/>
+<string id="4010" text="Key"/>
+<string id="4011" text="Note"/>
+<string id="4012" text="Help"/>
+<string id="4013" text="New Paragraph"/>
+<string id="4014" text="Paragraph"/>
+<string id="4015" text="Insert"/>
+<string id="6000" text="Pencil Tool"/>
+<string id="6001" text="Rubber Tool"/>
+<string id="6002" text="Arrow Tool"/>
+<string id="6003" text="Line Tool"/>
+<string id="6004" text="Square Tool"/>
+<string id="6005" text="Circle Tool"/>
+<string id="6006" text="Polygon Tool"/>
+<string id="6007" text="Polygon Line Tool"/>
+<string id="6008" text="Cloudy Tool"/>
+<string id="6009" text="Dimension Tool"/>
+<string id="6010" text="Rectangle Tool"/>
+<string id="6011" text="Ellipse Tool"/>
+<string id="6012" text="Arrow Tool"/>
+<string id="6013" text="Create arrow line markup"/>
+<string id="6014" text="Line Tool"/>
+<string id="6015" text="Create line markup"/>
+<string id="6016" text="Dimension Tool"/>
+<string id="6017" text="Create dimensional line markup"/>
+<string id="6018" text="Square Tool"/>
+<string id="6019" text="Create square markup"/>
+<string id="6020" text="Rectangle Tool"/>
+<string id="6021" text="Create rectangle markup"/>
+<string id="6022" text="Circle Tool"/>
+<string id="6023" text="Create circle markup"/>
+<string id="6024" text="Ellipse Tool"/>
+<string id="6025" text="Create ellipse markup"/>
+<string id="6026" text="Polygon Tool"/>
+<string id="6027" text="Create polygon markup"/>
+<string id="6028" text="Cloudy Tool"/>
+<string id="6029" text="Create cloudy polygon markup"/>
+<string id="6030" text="Polygon line Tool"/>
+<string id="6031" text="Create polygon line markup"/>
+<string id="6032" text="Pencil Tool"/>
+<string id="6033" text="Scribble in freehand in current page"/>
+<string id="6034" text="Pencil rubber Tool"/>
+<string id="6035" text="Erase the path drawed by pencil tool"/>
+<string id="8576" text="Highlight"/>
+<string id="8577" text="Highlight Annotation"/>
+<string id="8578" text="Highlight Annotation"/>
+<string id="8579" text="Highlight Annotation Tool"/>
+<string id="8580" text="Highlight Annotation Tool"/>
+<string id="8581" text="Underline"/>
+<string id="8582" text="Underline Annotation"/>
+<string id="8583" text="Underline Annotation"/>
+<string id="8584" text="Underline Annotation Tool"/>
+<string id="8585" text="Underline Annotation Tool"/>
+<string id="8586" text="Strikeout"/>
+<string id="8587" text="Strikeout Annotation"/>
+<string id="8588" text="Strikeout Annotation"/>
+<string id="8589" text="Strikeout Annotation Tool"/>
+<string id="8590" text="Strikeout Annotation Tool"/>
+<string id="8600" text="Squiggly Annotation"/>
+<string id="8601" text="Squiggly Annotation"/>
+<string id="8602" text="Squiggly Annotation"/>
+<string id="8603" text="Squiggly Annotation Tool"/>
+<string id="8604" text="Squiggly Annotation Tool"/>
+<string id="8605" text="Caret Annotation Tool"/>
+<string id="8606" text="Caret Annotation Tool"/>
+<string id="8607" text="Highlight Tool"/>
+<string id="8608" text="Create highlight markup"/>
+<string id="8609" text="Underline Tool"/>
+<string id="8610" text="Create underline markup"/>
+<string id="8611" text="Strikeout Tool"/>
+<string id="8612" text="Create strikeout markup"/>
+<string id="8613" text="Squiggly Tool"/>
+<string id="8614" text="Create squiggly markup"/>
+<string id="8615" text="Caret Tool"/>
+<string id="8616" text="Create caret markup"/>
+<string id="9000" text="Typewriter"/>
+<string id="9001" text="Sorry, enter value nust between 0-32."/>
+<string id="9002" text="Sorry, enter value nust between %.2f-%.2f."/>
+<string id="10002" text="Length cannot be empty, please enter valid value!"/>
+<string id="10003" text="Gap cannot be empty, please enter valid value!"/>
+<string id="10004" text="There is no item selected!"/>
+<string id="10005" text="Are you sure to delete this dash pattern item?"/>
+<string id="10006" text="Error"/>
+<string id="10007" text="Confirmation"/>
+<string id="10008" text="Length"/>
+<string id="10009" text="Gap"/>
+<string id="10010" text="Annotation"/>
+<string id="10011" text="Markup"/>
+<string id="10012" text=" Properties"/>
+<string id="10013" text="Text"/>
+<string id="10014" text="Link"/>
+<string id="10015" text="Free Text"/>
+<string id="10016" text="Line"/>
+<string id="10017" text="Square"/>
+<string id="10018" text="Circle"/>
+<string id="10019" text="Polygon"/>
+<string id="10020" text="Polygon Line"/>
+<string id="10021" text="Highlight"/>
+<string id="10022" text="Underline"/>
+<string id="10023" text="Squiggly"/>
+<string id="10024" text="Strikeout"/>
+<string id="10025" text="Stamp"/>
+<string id="10026" text="Caret"/>
+<string id="10027" text="Ink"/>
+<string id="10028" text="Popup"/>
+<string id="10029" text="File Attachment"/>
+<string id="10030" text="Sound"/>
+<string id="10031" text="Movie"/>
+<string id="10032" text="Widget"/>
+<string id="10033" text="Screen"/>
+<string id="10034" text="Printer Mark"/>
+<string id="10035" text="Trap Network"/>
+<string id="10036" text="Watermark"/>
+<string id="10037" text="3D"/>
+<string id="10038" text="Note"/>
+<string id="10039" text="Link"/>
+<string id="10040" text="Text Box"/>
+<string id="10041" text="Line"/>
+<string id="10042" text="Rectangle"/>
+<string id="10043" text="Oval"/>
+<string id="10044" text="Polygon"/>
+<string id="10045" text="Polygon Line"/>
+<string id="10046" text="Highlight"/>
+<string id="10047" text="Underline"/>
+<string id="10048" text="Underline"/>
+<string id="10049" text="Cross-out"/>
+<string id="10050" text="Stamp"/>
+<string id="10051" text="Insertion Caret"/>
+<string id="10052" text="Pencil"/>
+<string id="10053" text="Popup"/>
+<string id="10054" text="File Attachment"/>
+<string id="10055" text="Sound"/>
+<string id="10056" text="Movie"/>
+<string id="10057" text="Push Button"/>
+<string id="10058" text="Check Box"/>
+<string id="10059" text="Radio Button"/>
+<string id="10060" text="Combo Box"/>
+<string id="10061" text="List Box"/>
+<string id="10062" text="Text Field"/>
+<string id="10063" text="Widget"/>
+<string id="10064" text="Multimedia"/>
+<string id="10065" text="Printer Mark"/>
+<string id="10066" text="Trap Network"/>
+<string id="10067" text="Watermark"/>
+<string id="10068" text="3D"/>
+<string id="10069" text="Signature"/>
+<string id="10070" text="Solid"/>
+<string id="10071" text="Dashed"/>
+<string id="10072" text="Beveled"/>
+<string id="10073" text="Inset"/>
+<string id="10074" text="Underline"/>
+<string id="10075" text="Cloudy"/>
+<string id="10076" text="Dashed 1\nDashed 2\nDashed 3\nDashed 4\nDashed 5\nDashed 6\nCustomized ..."/>
+<string id="10077" text="Cloudy 1\nCloudy 2"/>
+<string id="10078" text="Dashed &amp;pattern:"/>
+<string id="10079" text="Cloudy &amp;pattern:"/>
+<string id="10080" text="&amp;Lock the annotation"/>
+<string id="10081" text="&amp;Close"/>
+<string id="10082" text="Review history"/>
+<string id="10083" text="Migration history"/>
+<string id="10084" text="None\nOpen\nClosed\nOpen (Reverse)\nClosed (Reverse)\nButt\nDiamond\nRound\nSquare\nSlash"/>
+<string id="10085" text="(not identical)"/>
+<string id="10095" text="Note"/>
+<string id="10096" text="Typewriter"/>
+<string id="10097" text="Line"/>
+<string id="10098" text="Rectangle"/>
+<string id="10099" text="Ellipse"/>
+<string id="10100" text="Polygon"/>
+<string id="10101" text="Polygon Line"/>
+<string id="10102" text="Highlight"/>
+<string id="10103" text="Underline"/>
+<string id="10104" text="Underline"/>
+<string id="10105" text="Cross-out"/>
+<string id="10106" text="Stamp"/>
+<string id="10107" text="Inserted Text"/>
+<string id="10108" text="Pencil"/>
+<string id="10109" text="File Attachment"/>
+<string id="10110" text="Sound Attachment"/>
+<string id="10111" text="Markup"/>
+<string id="10112" text="No Color"/>
+<string id="10113" text="Other Color ..."/>
+<string id="10114" text="Annotation Selection Tool"/>
+<string id="10115" text="Annotation Selection Tool"/>
+<string id="10116" text="Select any annotation"/>
+<string id="10117" text="Rectangle Link Tool"/>
+<string id="10118" text="Quadrilateral Link Tool"/>
+<string id="10119" text="Rectangle Link Tool"/>
+<string id="10120" text="Create rectangle link annotation"/>
+<string id="10121" text="Quadrilateral Link Tool"/>
+<string id="10122" text="Create quadrilateral link annotation"/>
+<string id="10123" text="None"/>
+<string id="10124" text="Invert"/>
+<string id="10125" text="Outline"/>
+<string id="10126" text="Inset"/>
+<string id="10127" text="Enumerate all named positions in the current PDF document.\nThis may take your several minutes, please wait ..."/>
+<string id="10128" text="Info"/>
+<string id="10129" text="Appearance"/>
+<string id="10130" text="General"/>
+<string id="10131" text="Review History"/>
+<string id="16640" text="Натиснете за да узнаете повече!\nНатиснете тук"/>
+<string id="32773" text="Благодарим за интереса към продуктите на Foxit Software!\nЗаявка"/>
+<string id="32774" text="Посетете web-страницата на Foxit Software."/>
+<string id="32775" text="Обърнете се към служба поддръжка на Foxit Software."/>
+<string id="32776" text="Показване свойства на PDF файла\nСвойства"/>
+<string id="32777" text="Първа страница\nПърва страница"/>
+<string id="32778" text="Предишна страница\nПредишна страница"/>
+<string id="32779" text="Следваща страница\nСледваща страница"/>
+<string id="32780" text="Последна страница\nПоследна страница"/>
+<string id="32782" text="Показване/Скриване на съдържанието\nСъдържание"/>
+<string id="32783" text="На цял екран\nНа цял екран"/>
+<string id="32784" text="Инструмент за Прелистване на страници\nПрелистване"/>
+<string id="32785" text="Намаляване на мащаба\nНамали"/>
+<string id="32786" text="Увеличaване на мащаба\nУвеличи"/>
+<string id="32787" text="Увеличение\nУвеличи"/>
+<string id="32788" text="Намаление\nНамали"/>
+<string id="32789" text="Избор на мащаб\nМащаб..."/>
+<string id="32790" text="Оригинален размер\nОригинален размер"/>
+<string id="32791" text="Цялата страница\nЦялата страница  "/>
+<string id="32792" text="По широчината на страницата\nПо широчината на страницата "/>
+<string id="32793" text="Преглед на текст\nПреглед на текст"/>
+<string id="32795" text="Затвори всички документи\nЗатвори всички"/>
+<string id="32796" text="Преглед на текст\nПреглед на текст"/>
+<string id="32802" text="Избор на нов шрифт за документа\nШрифт"/>
+<string id="32862" text="Запазване текущия документ с друго име\nСъхрани като"/>
+<string id="32898" text="Показване на меню бар\nМеню бар"/>
+<string id="32925" text="Показване страниците една по една\nЕдна страница"/>
+<string id="32926" text="Показване като цял документ\nНепркъсната"/>
+<string id="32932" text="Запазване текущия документ с друго име\nСъхрани като"/>
+<string id="32935" text="Завъртане по часовниковата стрелка\nПо часовниковата стрелка "/>
+<string id="32938" text="Показване като страници на книга\nКато книга"/>
+<string id="32939" text="Показване като страници на книга, но всички\nКато книга, непрекъсната"/>
+<string id="32941" text="Завъртане срещу часовниковата стрелка\nСрещу часовниковата стрелка  "/>
+<string id="32942" text="Промяна\nПромяна"/>
+<string id="32977" text="Средство за маркиране на текст\nМаркиране на текст"/>
+<string id="32985" text="Настройки\nНастройки"/>
+<string id="32987" text="Средство за снимка на документа\nСнимка"/>
+<string id="33060" text="Получер\nПолучер"/>
+<string id="33061" text="Курсив\nКурсив"/>
+<string id="33064" text="Настройки за преглед на текст\nНастройки"/>
+<string id="33066" text="Шрифт на текста\nШрифт"/>
+<string id="33069" text="Цвят\nЦвят"/>
+<string id="33071" text="Шрифт PDF\nШрифт PDF"/>
+<string id="33097" text="Предишен изглед\nПредишен изглед"/>
+<string id="33098" text="Следващ изглед\nСледващ изглед"/>
+<string id="33124" text="Highlight\nHighlight"/>
+<string id="57344" text="Foxit Reader"/>
+<string id="57345" text="Готов"/>
+<string id="57600" text="Създаване на нов документ\nСъздаване"/>
+<string id="57601" text="Отваряне на съществуващ документ\nОтвори"/>
+<string id="57602" text="Затвори текущия документ\nЗатвори"/>
+<string id="57603" text="Запазване текущия документ\nСъхрани"/>
+<string id="57604" text="Запазване текущия документ с друго име\nСъхрани като"/>
+<string id="57605" text="Промяна настройките за печат\nНастройка за печат"/>
+<string id="57606" text="Промяна на настройките на принтера и печат\nНастройка на страница"/>
+<string id="57607" text="Отпечатване на текущия документ\nПечат"/>
+<string id="57609" text="Предварителен преглед преди печат на документа\nПредварителен преглед"/>
+<string id="57616" text="Отваряне на документ"/>
+<string id="57617" text="Отваряне на документ"/>
+<string id="57618" text="Отваряне на документ"/>
+<string id="57619" text="Отваряне на документ"/>
+<string id="57620" text="Отваряне на документ"/>
+<string id="57621" text="Отваряне на документ"/>
+<string id="57622" text="Отваряне на документ"/>
+<string id="57623" text="Отваряне на документ"/>
+<string id="57624" text="Отваряне на документ"/>
+<string id="57625" text="Отваряне на документ"/>
+<string id="57626" text="Отваряне на документ"/>
+<string id="57627" text="Отваряне на документ"/>
+<string id="57628" text="Отваряне на документ"/>
+<string id="57629" text="Отваряне на документ"/>
+<string id="57630" text="Отваряне на документ"/>
+<string id="57631" text="Отваряне на документ"/>
+<string id="57632" text="Изчистване на избраната област\nИзчистване"/>
+<string id="57633" text="Изчистване на всичко\nИзчистване всичко"/>
+<string id="57634" text="Копиране на избраното в буфера\nКопиране"/>
+<string id="57635" text="Изчистване на съдържанието на буфера\nИзтриване"/>
+<string id="57636" text="Търсене на зададения текст\nТърсене"/>
+<string id="57637" text="Вмъкване на съдържанието на буфера\nВмъкване"/>
+<string id="57640" text="Повторение на последното действие\nПовтори"/>
+<string id="57641" text="Замяна на дадения текст с друг\nЗамяна"/>
+<string id="57642" text="Маркиране на целия документ\nМаркиране на всичко"/>
+<string id="57643" text="Отмяна на последното действие\nОтмяна"/>
+<string id="57644" text="Връщане на порано отменено действие\nВръщане"/>
+<string id="57648" text="Отваряне на нов прозорец с текущия документ\nНов прозорец"/>
+<string id="57649" text="Нареждане на прозорците по желание\nРъчно подреждане"/>
+<string id="57650" text="Нареждане на прозорците със застъпване\nКаскадно"/>
+<string id="57651" text="Нареждане на прозорците без застъпване\nОтзад"/>
+<string id="57652" text="Нареждане на прозорците без застъпване\nОтзад"/>
+<string id="57653" text="Разделяне активния прозорец на области\nРазделяне"/>
+<string id="57664" text="Показва сведения за програмата, номер на версия и авторски права\nЗа програма Foxit Reader... "/>
+<string id="57665" text="Затваряне на програмата с питане за съхранение на документите\nИзход  "/>
+<string id="57680" text="Преход в следващата област на прозореца\nСледваща област"/>
+<string id="57681" text="Преход в Предишната област на прозореца\nПредишна област"/>
+<string id="59136" text="РАСШ"/>
+<string id="59137" text="CAP"/>
+<string id="59138" text="NUM"/>
+<string id="59139" text="SCRL"/>
+<string id="59140" text="ЗАМ"/>
+<string id="59141" text="ЗАП"/>
+<string id="59392" text="Показване на панели с инструменти\nПанели с инструменти"/>
+<string id="59393" text="Показване на лента на състоянието\nЛента на състоянието"/>
+<string id="61184" text="Изменение размера на прозореца"/>
+<string id="61185" text="Изменение положението на прозореца"/>
+<string id="61186" text="Свертывание окна в значок"/>
+<string id="61187" text="Разтягане на прозореца до максимален размер"/>
+<string id="61188" text="Преход в прозореца на следващия документ"/>
+<string id="61189" text="Преход в прозореца на предишния документ"/>
+<string id="61190" text="Затваряне на активния прозорец с питане за съхранение на документите"/>
+<string id="61202" text="Възстановяване нормален размер на прозорец"/>
+<string id="61203" text="Активизация на списък задачи"/>
+<string id="61215" text="Активизация на прозорец"/>
+<string id="61445" text="Затваряне предварителния преглед\nОтмяна на преглед"/>
+</Strings>
+</Reader>

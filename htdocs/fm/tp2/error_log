@@ -1,0 +1,51 @@
+[18-Jun-2018 13:08:06 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/xianzhuc/public_html/fm/conectar.php on line 14
+[18-Jun-2018 13:08:06 UTC] PHP Notice:  Undefined index: ncopias in /home/xianzhuc/public_html/fm/tp2/imprime_ticket_html.php on line 14
+[18-Jun-2018 13:08:06 UTC] PHP Warning:  date(): It is not safe to rely on the system's timezone settings. You are *required* to use the date.timezone setting or the date_default_timezone_set() function. In case you used any of those methods and you are still getting this warning, you most likely misspelled the timezone identifier. We selected the timezone 'UTC' for now, but please set date.timezone to select your timezone. in /home/xianzhuc/public_html/fm/tp2/imprime_ticket_html.php on line 72
+[18-Jun-2018 13:08:06 UTC] PHP Warning:  date(): It is not safe to rely on the system's timezone settings. You are *required* to use the date.timezone setting or the date_default_timezone_set() function. In case you used any of those methods and you are still getting this warning, you most likely misspelled the timezone identifier. We selected the timezone 'UTC' for now, but please set date.timezone to select your timezone. in /home/xianzhuc/public_html/fm/tp2/imprime_ticket_html.php on line 80
+[31-Jan-2025 23:29:32 America/Santiago] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/facture1/public_html/fm/conectar.php:14
+Stack trace:
+#0 /home/facture1/public_html/fm/tp2/index.php(7): include()
+#1 {main}
+  thrown in /home/facture1/public_html/fm/conectar.php on line 14
+[31-Jan-2025 23:29:46 America/Santiago] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/facture1/public_html/fm/conectar.php:14
+Stack trace:
+#0 /home/facture1/public_html/fm/tp2/tamanos.php(3): include()
+#1 /home/facture1/public_html/fm/tp2/login.php(3): include('/home/facture1/...')
+#2 {main}
+  thrown in /home/facture1/public_html/fm/conectar.php on line 14
+[31-Jan-2025 23:37:25 America/Santiago] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/facture1/public_html/fm/conectar.php:14
+Stack trace:
+#0 /home/facture1/public_html/fm/tp2/tamanos.php(3): include()
+#1 /home/facture1/public_html/fm/tp2/login.php(3): include('/home/facture1/...')
+#2 {main}
+  thrown in /home/facture1/public_html/fm/conectar.php on line 14
+[31-Jan-2025 23:39:11 America/Santiago] PHP Parse error:  syntax error, unexpected ';' in /home/facture1/public_html/fm/tp2/login.php on line 10
+[31-Jan-2025 23:42:52 America/Santiago] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/facture1/public_html/fm/conectar.php:14
+Stack trace:
+#0 /home/facture1/public_html/fm/tp2/tamanos.php(3): include()
+#1 /home/facture1/public_html/fm/tp2/login.php(3): include('/home/facture1/...')
+#2 {main}
+  thrown in /home/facture1/public_html/fm/conectar.php on line 14
+[31-Jan-2025 23:44:22 America/Santiago] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/facture1/public_html/fm/conectar.php:14
+Stack trace:
+#0 /home/facture1/public_html/fm/tp2/tamanos.php(3): include()
+#1 /home/facture1/public_html/fm/tp2/login.php(3): include('/home/facture1/...')
+#2 {main}
+  thrown in /home/facture1/public_html/fm/conectar.php on line 14
+[31-Jan-2025 23:44:23 America/Santiago] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/facture1/public_html/fm/conectar.php:14
+Stack trace:
+#0 /home/facture1/public_html/fm/tp2/tamanos.php(3): include()
+#1 /home/facture1/public_html/fm/tp2/login.php(3): include('/home/facture1/...')
+#2 {main}
+  thrown in /home/facture1/public_html/fm/conectar.php on line 14
+[31-Jan-2025 23:47:20 America/Santiago] PHP Warning:  mysqli::__construct(): (HY000/1130): Host '105213new.dedicados.cl' is not allowed to connect to this MySQL server in /home/facture1/public_html/fm/funciones/trae_parametros.php on line 8
+[31-Jan-2025 23:47:20 America/Santiago] PHP Warning:  mysqli::query(): Couldn't fetch mysqli in /home/facture1/public_html/fm/funciones/trae_parametros.php on line 11
+[31-Jan-2025 23:47:20 America/Santiago] PHP Fatal error:  Uncaught Error: Call to a member function fetch_assoc() on bool in /home/facture1/public_html/fm/funciones/trae_parametros.php:13
+Stack trace:
+#0 /home/facture1/public_html/fm/tp2/login.php(20): param('loginventas', 'estado')
+#1 {main}
+  thrown in /home/facture1/public_html/fm/funciones/trae_parametros.php on line 13
+[31-Jan-2025 23:50:09 America/Santiago] PHP Fatal error:  Uncaught Error: Call to a member function bind_param() on bool in /home/facture1/public_html/fm/tp2/login.php:42
+Stack trace:
+#0 {main}
+  thrown in /home/facture1/public_html/fm/tp2/login.php on line 42

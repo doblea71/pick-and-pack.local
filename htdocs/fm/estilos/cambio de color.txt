@@ -1,0 +1,20 @@
+#7BA566 Color verde de plantilla puriti
+#1374A5 Color azul de FactureMas
+
+estilosventamostrador.css
+.headermostrador {
+	background-color:#1374A5; 
+
+estilos.css
+.header {
+	background-color:#1374A5;	
+
+tomapedido.css
+.headermostrador {
+	background-color:#1374A5;
+	
+estilosfm.css
+.header {
+	background-color:#1374A5;
+	
+	

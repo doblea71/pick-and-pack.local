@@ -1,0 +1,2 @@
+[29-Jun-2009 19:52:17] PHP Warning:  require_once(../funciones/PHPPaging.lib.php) [<a href='function.require-once'>function.require-once</a>]: failed to open stream: No such file or directory in /home/puertasd/public_html/fm/paises/index.php on line 3
+[29-Jun-2009 19:52:17] PHP Fatal error:  require_once() [<a href='function.require'>function.require</a>]: Failed opening required '../funciones/PHPPaging.lib.php' (include_path='.:/usr/lib/php:/usr/local/lib/php') in /home/puertasd/public_html/fm/paises/index.php on line 3

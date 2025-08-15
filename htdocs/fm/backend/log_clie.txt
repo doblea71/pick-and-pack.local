@@ -1,0 +1,50 @@
+INSERT INTO clientes 
+        (   nombre, 
+            girocliente, 
+            nif,
+            email,
+            movil,
+            telefono
+             ) 
+        VALUES 
+        (   'IMPORTADORA Y EXPORTADORA XIANZHU LIMITADA', 
+            'IMPORTADORA', 
+            '76211097-0' 
+            'oscarpizarrocruz@gmail.com', 
+            '+56993590764', 
+            '+56993590764' 
+        )
+    INSERT INTO clientes 
+        (   nombre, 
+            girocliente, 
+            nif,
+            email,
+            movil,
+            telefono
+             ) 
+        VALUES 
+        (   'IMPORTADORA Y EXPORTADORA XIANZHU LIMITADA', 
+            'IMPORTADORA', 
+            '76211097-0', 
+            'oscarpizarrocruz@gmail.com', 
+            '+56993590764', 
+            '+56993590764' 
+        )
+    INSERT INTO direcciones 
+            (   codcliente, 
+                direccion, 
+                dircodprovincia, 
+                dirlocalidad, 
+                diremail, 
+                dirmovil, 
+                rut ) 
+            VALUES 
+            (   '18709', 
+                'GAY 2970', 
+                'SANTIAGO', 
+                'SANTIAGO', 
+                'oscarpizarrocruz@gmail.com', 
+                '+56993590764', 
+                '76211097-0'
+            )
+        

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SII:RESPUESTA xmlns:SII="http://www.sii.cl/XMLSchema">
+    <SII:RESP_BODY>
+        <TIPO_DOCTO>61</TIPO_DOCTO>
+        <INFORMADOS>1</INFORMADOS>
+        <ACEPTADOS>0</ACEPTADOS>
+        <RECHAZADOS>0</RECHAZADOS>
+        <REPAROS>1</REPAROS>
+    </SII:RESP_BODY>
+    <SII:RESP_HDR>
+        <TRACKID>0181685208</TRACKID>
+        <ESTADO>EPR</ESTADO>
+        <GLOSA>Envio Procesado</GLOSA>
+        <NUM_ATENCION>610335   ( 2023/02/10 20:39:50)</NUM_ATENCION>
+    </SII:RESP_HDR>
+</SII:RESPUESTA>

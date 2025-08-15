@@ -1,0 +1,45 @@
+<chart>
+<series>
+<value xid="9">SEP</value>
+</series>
+
+<graphs>
+<graph gid="1">
+Clientes OK;120397
+Clientes con problemas en validacion;0
+<value xid="9">0</value>
+</graph>
+
+<graph gid="2">
+Clientes OK;120397
+Clientes con problemas en validacion;0
+<value xid="9">0</value>
+</graph>
+
+<graph gid="3">
+Clientes OK;120397
+Clientes con problemas en validacion;0
+<value xid="9">0</value>
+</graph>
+
+<graph gid="4">
+Clientes OK;120397
+Clientes con problemas en validacion;0
+<value xid="9">0</value>
+</graph>
+
+<graph gid="5">
+Clientes OK;120397
+Clientes con problemas en validacion;0
+<value xid="9">0</value>
+</graph>
+
+<graph gid="6">
+Clientes OK;120397
+Clientes con problemas en validacion;0
+<value xid="9">0</value>
+</graph>
+
+</graphs>
+</chart>
+

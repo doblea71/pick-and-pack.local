@@ -1,0 +1,6 @@
+Clientes;3
+Vendedores;2
+Proveedores;3
+Articulos;1
+Facturas Ventas;5
+Facturas Compras;0

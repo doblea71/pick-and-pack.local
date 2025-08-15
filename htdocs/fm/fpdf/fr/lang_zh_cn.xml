@@ -1,0 +1,1547 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<Reader>
+<Menus>
+<menu id="128">
+<popup id="|0" text="文件(&amp;F)">
+<menuitem id="57601" text="打开(&amp;O)...\tCtrl+O"/>  
+<menuitem id="33111" text="&amp;转化为 PDF..."/>
+<menuitem id="57602" text="关闭(&amp;C)	\tCtrl+W"/>
+<menuitem id="57603" text="保存\tCtrl+S"/>
+<menuitem id="32932" text="另存为(&amp;A)...\tCtrl+Shift+S"/>
+<menuitem id="57607" text="打印(&amp;P)...\tCtrl+P"/>
+<menuitem id="57606" text="打印设置(&amp;R)..."/>
+<menuitem id="57616" text="最近打开的文件"/>
+<menuitem id="32776" text="属性(&amp;T)..."/>
+<menuitem id="57665" text="退出(&amp;X)	\tCtrl+Q"/>
+</popup>
+<popup id="|1" text="编辑(&amp;E)">
+<menuitem id="33112" text="修改内容(&amp;M)..."/>
+<menuitem id="57634" text="复制(&amp;C)	\tCtrl+C"/>
+<menuitem id="57636" text="查找(&amp;F)...\tCtrl+F"/>
+<menuitem id="32903" text="查找下一个(&amp;N)\tF3"/>
+<menuitem id="32985" text="选项(&amp;P)...\tCtrl+K"/>
+</popup>
+<popup id="|2" text="视图(&amp;V)">
+<menuitem id="32782" text="书签(&amp;B)	\tAlt+1"/>
+<menuitem id="32783" text="全屏显示(&amp;F)\tAlt+2"/>
+<menuitem id="32787" text="放大(&amp;I)	\tCtrl+Num +"/>
+<menuitem id="32788" text="缩小(&amp;O) 	\tCtrl+Num -"/>
+<menuitem id="32789" text="缩放到(&amp;T)...\tCtrl+M"/>
+<menuitem id="32790" text="实际大小(&amp;A)\tCtrl+1"/>
+<menuitem id="32791" text="适合页面(&amp;P)\tCtrl+2"/>
+<menuitem id="32792" text="适合宽度(&amp;W)\tCtrl+3"/>
+<popup id="|2|12" text="页面布局(&amp;Y)">
+<menuitem id="32925" text="单页(&amp;G)"/>
+<menuitem id="32926" text="连续(&amp;C)"/>
+<menuitem id="32938" text="对开(&amp;F)"/>
+<menuitem id="32939" text="连续对开(&amp;T)"/>
+</popup>
+<popup id="|2|14" text="旋转视图(&amp;V)">
+<menuitem id="32935" text="顺时针(&amp;C)\tShift+Ctrl+Plus"/>
+<menuitem id="32941" text="逆时针(amp;W)	\tShift+Ctrl+Minus"/>
+</popup>
+<menuitem id="32942" text="页面对调(&amp;R)"/>
+<menuitem id="32930" text="广告(&amp;A)"/>
+<menuitem id="33134" text="隐藏文档信息栏(&amp;M)"/>
+<popup id="|2|22" text="工具栏(&amp;T)">
+<menuitem id="33043" text="文件(&amp;F)"/>
+<menuitem id="33044" text="导航(&amp;V)"/>
+<menuitem id="33045" text="旋转视图(&amp;W)"/>
+<menuitem id="33046" text="缩放(&amp;Z)"/>
+<menuitem id="33042" text="基本工具(&amp;s)"/>
+<menuitem id="33104" text="帮助(&amp;H)"/>
+<menuitem id="33065" text="文本查看器(&amp;X)"/>
+<menuitem id="33048" text="重置工具栏(&amp;R)	\tAlt+F8"/>
+<menuitem id="33049" text="锁定所有工具栏(&amp;D)\tCtrl+F8"/>
+<menuitem id="33053" text="隐藏工具栏	F8"/>
+</popup>
+<menuitem id="32898" text="菜单栏(&amp;M)"/>
+<menuitem id="59393" text="状态栏(&amp;S)"/>
+</popup>
+<popup id="|3" text="语言(&amp;L)">
+<menuitem id="40801" text="默认(&amp;D)"/>
+</popup>
+<popup id="|4" text="文档(&amp;D)">
+<menuitem id="32777" text="第一页(&amp;F)\tHome"/>
+<menuitem id="32778" text="上一页(&amp;P)\tLeft Arrow"/>
+<menuitem id="32779" text="下一页(&amp;N)\tRight Arrow"/>
+<menuitem id="32780" text="最后一页(&amp;L)\tEnd"/>
+<menuitem id="33097" text="前一视图(&amp;V)\tAlt+Left Arrow "/>
+<menuitem id="33098" text="后一视图(&amp;V)\tAlt+Right Arrow"/>
+<menuitem id="32781" text="跳至(&amp;G)...\tShift+Ctrl+N"/>
+</popup>
+<popup id="|5" text="工具(&amp;T)">
+<menuitem id="32784" text="手形工具(&amp;H)\tAlt+3"/>
+<menuitem id="32785" text="缩小工具(Zoom &amp;O)\tAlt+4"/>
+<menuitem id="32786" text="放大工具(Zoom &amp;I)\tAlt+5"/>
+<menuitem id="32977" text="选择工具(&amp;A)	\tAlt+6"/>
+<menuitem id="32987" text="快照工具(&amp;S)\tAlt+7"/>
+<menuitem id="32793" text="文本查看器(&amp;V)\tAlt+9"/>
+</popup>
+<popup id="|6" text="高级(&amp;A)">
+<popup id="|6|0" text="注释实用工具(&amp;C)">
+<popup id="|6|0|0" text="导出注释(&amp;E)">
+<menuitem id="33137" text="到数据文件(FDF)(&amp;f) ..."/>
+<menuitem id="33138" text="到邮件地址(&amp;E) ..."/>
+</popup>
+<menuitem id="33139" text="导入注释(&amp;I) ..."/>
+</popup>
+<menuitem id="33118" text="JavaScript 控制台(&amp;C)..."/>
+<menuitem id="33117" text="评注 Javascript(&amp;D)..."/>
+<popup id="|6|5" text="表单实用工具(&amp;F)">
+<popup id="|6|5|0" text="导出表单数据(&amp;E)">
+<menuitem id="33132" text="到表单数据文件(FDF)(&amp;F)..."/>
+<menuitem id="33133" text="到e-mail地址(&amp;E)..."/>
+</popup>
+<menuitem id="33120" text="导入表单数据(&amp;I)..."/>
+<menuitem id="33121" text="重置表单(&amp;R)..."/>
+<menuitem id="33122" text="设置计算次序 ..."/>
+<menuitem id="33135" text="总是隐藏文档信息栏(&amp;H)"/>
+</popup>
+</popup>
+<popup id="|7" text="窗口(&amp;W)">
+<menuitem id="57648" text="新建(&amp;N)"/>
+<menuitem id="57650" text="层叠(&amp;C)"/>
+<menuitem id="57651" text="平铺(&amp;T)"/>
+<menuitem id="57649" text="排列图标(&amp;A)"/>
+<menuitem id="57602" text="关闭(&amp;O)"/>
+<menuitem id="32795" text="关闭全部(&amp;L)\tCtrl+Shift+W"/>
+</popup>
+<popup id="|8" text="帮助(&amp;H)">
+<menuitem id="32969" text="设为默认的 PDF 阅读器(&amp;S)"/>
+<menuitem id="33116" text="检查更新..."/>
+<menuitem id="33136" text="安装更新..."/>
+<menuitem id="32774" text="Foxit 软件的主页(&amp;H)"/>
+<menuitem id="57664" text="关于Foxit Reader(&amp;A)..."/>
+</popup>
+</menu>
+<menu id="159">
+<popup id="|0" text="Bars">
+<menuitem id="33043" text="文件(&amp;F)"/>
+<menuitem id="33044" text="导航(&amp;V)"/>
+<menuitem id="33045" text="旋转视图(&amp;W)"/>
+<menuitem id="33046" text="缩放(&amp;Z)"/>
+<menuitem id="33042" text="基本工具(&amp;S)"/>
+<menuitem id="33104" text="帮助(&amp;H)"/>
+<menuitem id="33065" text="文本查看器(&amp;X)"/>
+<menuitem id="33048" text="重置工具栏(&amp;R)\tAlt+F8"/>
+<menuitem id="33049" text="锁定所有工具栏(&amp;D)\tCtrl+F8"/>
+<menuitem id="33053" text="隐藏工具栏		F8"/>
+<menuitem id="32930" text="广告(&amp;A)"/>
+<menuitem id="33134" text="隐藏文档信息栏(&amp;M)"/>
+<menuitem id="32898" text="菜单栏(&amp;M)"/>
+<menuitem id="59393" text="状态栏(&amp;S)"/>
+</popup>
+</menu>
+<menu id="164">
+<popup id="|0" text="帮助">
+<menuitem id="32969" text="设置为默认的 PDF 阅读器(&amp;S)"/>
+<menuitem id="33116" text="检查更新..."/>
+<menuitem id="32774" text="Foxit 软件的主页(&amp;H)"/>
+<menuitem id="57664" text="关于Foxit Reader...(&amp;A)"/>
+</popup>
+</menu>
+<menu id="266">
+<popup id="|0" text="文本选择">
+<menuitem id="57634" text="复制(&amp;C)              \tCtrl+C"/>
+</popup>
+</menu>
+<menu id="245">
+<popup id="|0" text="视图(&amp;V)">
+<menuitem id="32782" text="书签(&amp;B)\tAlt+1"/>
+<popup id="|0|2" text="工具(&amp;T)">
+<menuitem id="32784" text="手形工具(&amp;H)\tAlt+3"/>
+<menuitem id="32785" text="缩小(&amp;O)	\tAlt+4"/>
+<menuitem id="32786" text="放大(&amp;I)	\tAlt+5"/>
+<menuitem id="32977" text="文本选择(&amp;S)\tAlt+6"/>
+<menuitem id="32987" text="快照(&amp;S)	\tAlt+7"/>
+</popup>
+<menuitem id="32930" text="广告(&amp;A)"/>
+<menuitem id="32787" text="放大(&amp;I)	\tCtrl+Num +"/>
+<menuitem id="32788" text="缩小(&amp;O)	\tCtrl+Num -"/>
+<menuitem id="32789" text="缩放到(&amp;T)\tCtrl+M"/>
+<menuitem id="32790" text="实际大小(&amp;A)\tCtrl+1"/>
+<menuitem id="32791" text="适合页面(&amp;P)\tCtrl+2"/>
+<menuitem id="32792" text="适合宽度(&amp;W)\tCtrl+3"/>
+<popup id="|0|14" text="页面布局(&amp;Y)">
+<menuitem id="32925" text="单页(&amp;G)"/>
+<menuitem id="32926" text="连续(&amp;C)"/>
+<menuitem id="32938" text="对开(&amp;F)"/>
+<menuitem id="32939" text="连续对开(&amp;T)"/>
+</popup>
+<popup id="|0|16" text="旋转视图(&amp;)">
+<menuitem id="32935" text="顺时针(&amp;C)	\tShift+Ctrl+Plus"/>
+<menuitem id="32941" text="逆时针(&amp;W)	\tShift+Ctrl+Minus"/>
+</popup>
+<menuitem id="32942" text="反转视图(&amp;R)"/>
+</popup>
+</menu>
+<menu id="623">
+<popup id="|0" text="文本视图">
+<menuitem id="57643" text="撤消(&amp;U)\tCtrl+Z"/>
+<menuitem id="57635" text="剪切(Cu&amp;t)\tCtrl+X"/>
+<menuitem id="57634" text="复制(&amp;C)\tCtrl+C"/>
+<menuitem id="57637" text="粘贴(&amp;P)\tCtrl+V"/>
+<menuitem id="32901" text="删除(&amp;D)\tDel"/>
+<menuitem id="57636" text="查找(&amp;F)...\tCtrl+F"/>
+<menuitem id="32903" text="查找下一个(Find &amp;N)...\tF3"/>
+<menuitem id="57641" text="替换(&amp;R)...\tCtrl+H"/>
+<menuitem id="57642" text="全选(&amp;A)	\tCtrl+A"/>
+</popup>
+</menu>
+<menu id="720">
+<popup id="|0" text="文本视图">
+<menuitem id="57634" text="复制(&amp;C)\tCtrl+C"/>
+<menuitem id="57636" text="查找(&amp;F)...\tCtrl+F"/>
+<menuitem id="32903" text="查找下一个(&amp;N)...\tF3"/>
+<menuitem id="57642" text="全选(&amp;A)\tCtrl+A"/>
+</popup>
+</menu>
+<menu id="653">
+<popup id="|0" text="工具栏">
+<popup id="|0|0" text="显示按钮标签">
+<menuitem id="33050" text="&amp;默认标签"/>
+<menuitem id="33051" text="&amp;所有标签"/>
+<menuitem id="33052" text="&amp;无标签"/>
+</popup>
+</popup>
+</menu>
+<menu id="163">
+<popup id="|0" text="视图(&amp;V)">
+<menuitem id="32782" text="书签(&amp;B)	\tAlt+1"/>
+<menuitem id="32783" text="全屏显示(&amp;F)\tAlt+2"/>
+<popup id="|0|2" text="工具(&amp;L)">
+<menuitem id="32784" text="手形工具(&amp;H)\tAlt+3"/>
+<menuitem id="32785" text="缩小(&amp;O)	\tAlt+4"/>
+<menuitem id="32786" text="放大(&amp;I)	\tAlt+5"/>
+<menuitem id="32977" text="文本选择(&amp;S)\tAlt+6"/>
+<menuitem id="32987" text="快照(&amp;S)	\tAlt+7"/>
+<menuitem id="32793" text="文本查看器（&amp;V）\tAlt+9"/>
+</popup>
+<menuitem id="32787" text="放大（&amp;I）\tCtrl+Num +"/>
+<menuitem id="32788" text="缩小（&amp;O）\tCtrl+Num -"/>
+<menuitem id="32789" text="缩放到（&amp;T）...\tCtrl+M"/>
+<menuitem id="32790" text="实际大小（&amp;A）\tCtrl+1"/>
+<menuitem id="32791" text="适合页面（&amp;P）\tCtrl+2"/>
+<menuitem id="32792" text="适合宽度（&amp;W）\tCtrl+3"/>
+<popup id="|0|12" text="页面布局(&amp;Y)">
+<menuitem id="32925" text="单页(&amp;G)"/>
+<menuitem id="32926" text="连续(&amp;C)"/>
+<menuitem id="32938" text="对开(&amp;F)"/>
+<menuitem id="32939" text="连续对开(&amp;T)"/>
+</popup>
+<popup id="|0|14" text="旋转视图(&amp;V)">
+<menuitem id="32935" text="顺时针(&amp;C)	\tShift+Ctrl+Plus"/>
+<menuitem id="32941" text="逆时针(&amp;W)	\tShift+Ctrl+Minus"/>
+</popup>
+<menuitem id="32942" text="反转视图(&amp;R)"/>
+<menuitem id="32930" text="广告(&amp;A)"/>
+<popup id="|0|20" text="工具栏(&amp;T)">
+<menuitem id="33043" text="文件(&amp;F)"/>
+<menuitem id="33044" text="导航(&amp;V)"/>
+<menuitem id="33045" text="旋转视图(&amp;W)"/>
+<menuitem id="33046" text="缩放(&amp;Z)"/>
+<menuitem id="33042" text="基本工具(&amp;S)"/>
+<menuitem id="33104" text="帮助(&amp;H)"/>
+<menuitem id="33065" text="文本查看器(&amp;X)"/>
+<menuitem id="33048" text="重置工具栏(&amp;R)	\tAlt+F8"/>
+<menuitem id="33049" text="锁定所有工具栏(&amp;D)\tCtrl+F8"/>
+<menuitem id="33053" text="隐藏工具栏		F8"/>
+</popup>
+<menuitem id="59393" text="状态栏(&amp;S)"/>
+<menuitem id="32898" text="菜单栏(&amp;M)"/>
+</popup>
+</menu>
+<menu id="160">
+<popup id="|0" text="放大">
+<menuitem id="32865" text="%1600"/>
+<menuitem id="32866" text="%800"/>
+<menuitem id="32867" text="%400"/>
+<menuitem id="32868" text="%200"/>
+<menuitem id="32869" text="%150"/>
+<menuitem id="32870" text="%125"/>
+<menuitem id="32871" text="%100"/>
+</popup>
+</menu>
+<menu id="161">
+<popup id="|0" text="缩小">
+<menuitem id="32871" text="%100"/>
+<menuitem id="32873" text="%50"/>
+<menuitem id="32874" text="%25"/>
+<menuitem id="32875" text="%12.5"/>
+<menuitem id="32876" text="%8.33"/>
+</popup>
+</menu>
+<menu id="129">
+<popup id="|1" text="文件(&amp;F)">
+<menuitem id="57601" text="打开(&amp;O)...\tCtrl+O"/>
+<menuitem id="57602" text="关闭(&amp;C)	\tCtrl+W"/>
+<menuitem id="33111" text="&amp;转化为 PDF..."/>
+<menuitem id="57603" text="保存		\tCtrl+S"/>
+<menuitem id="32932" text="另存为(&amp;A)...\tCtrl+Shift+S"/>
+<menuitem id="57607" text="打印(&amp;P)...\tCtrl+P"/>
+<menuitem id="57606" text="打印设置(&amp;R)..."/>
+<menuitem id="57616" text="最近打开的文件"/>
+<menuitem id="32776" text="属性(&amp;T)..."/>
+<menuitem id="57665" text="退出(&amp;X)\tCtrl+Q"/>
+</popup>
+<popup id="|2" text="编辑(&amp;E)">
+<menuitem id="33112" text="修改内容(&amp;M)..."/>
+<menuitem id="57634" text="复制(&amp;C)	\tCtrl+C"/>
+<menuitem id="57636" text="查找(&amp;F)...\tCtrl+F"/>
+<menuitem id="32903" text="查找下一个(&amp;N)\tF3"/>
+<menuitem id="32985" text="选项(&amp;P)...\tCtrl+K"/>
+</popup>
+<popup id="|3" text="视图(&amp;V)">
+<menuitem id="32782" text="书签(&amp;B)	\tAlt+1"/>
+<menuitem id="32783" text="全屏显示(&amp;F)\tAlt+2"/>
+<menuitem id="32787" text="放大(&amp;I)	\tCtrl+Num +"/>
+<menuitem id="32788" text="缩小(&amp;O)	\tCtrl+Num -"/>
+<menuitem id="32789" text="缩放到(&amp;T)...\tCtrl+M"/>
+<menuitem id="32790" text="实际大小(&amp;A)\tCtrl+1"/>
+<menuitem id="32791" text="适合页面(&amp;P)\tCtrl+2"/>
+<menuitem id="32792" text="适合宽度(&amp;W)\tCtrl+3"/>
+<popup id="|3|12" text="页面布局(&amp;Y)">
+<menuitem id="32925" text="单页(&amp;G)"/>
+<menuitem id="32926" text="连续(&amp;C)"/>
+<menuitem id="32938" text="对开(&amp;F)"/>
+<menuitem id="32939" text="连续对开(&amp;T)"/>
+</popup>
+<popup id="|3|14" text="旋转视图(&amp;V)">
+<menuitem id="32935" text="顺时针(&amp;C)\tShift+Ctrl+Plus"/>
+<menuitem id="32941" text="逆时针(&amp;W)\tShift+Ctrl+Minus"/>
+</popup>
+<menuitem id="32942" text="反转视图(&amp;R)"/>
+<menuitem id="32930" text="广告(&amp;A)"/>
+<menuitem id="33134" text="隐藏文档信息栏(&amp;M)"/>
+<popup id="|3|22" text="工具栏(&amp;T)">
+<menuitem id="33043" text="文件(&amp;F)"/>
+<menuitem id="33044" text="导航(&amp;v)"/>
+<menuitem id="33045" text="旋转视图(&amp;w)"/>
+<menuitem id="33046" text="缩放(&amp;Z)"/>
+<menuitem id="33042" text="基本工具(&amp;s)"/>
+<menuitem id="33104" text="帮助(&amp;H)"/>
+<menuitem id="33065" text="文本查看器(&amp;x)"/>
+<menuitem id="33048" text="重置工具栏(&amp;R)	\tAlt+F8"/>
+<menuitem id="33049" text="锁定所有工具栏(&amp;D)\tCtrl+F8"/>
+<menuitem id="33053" text="隐藏工具栏			F8"/>
+</popup>
+<menuitem id="32898" text="菜单栏(&amp;M)"/>
+<menuitem id="59393" text="状态栏(&amp;S)"/>
+</popup>
+<popup id="|4" text="语言(&amp;L)">
+<menuitem id="40801" text="默认(&amp;D)"/>
+</popup>
+<popup id="|5" text="文档(&amp;D)">
+<menuitem id="32777" text="第一页(&amp;F)\tHome"/>
+<menuitem id="32778" text="上一页(&amp;P)\tLeft Arrow"/>
+<menuitem id="32779" text="下一页(&amp;N)\tRight Arrow"/>
+<menuitem id="32780" text="最后一页(&amp;L)\tEnd"/>
+<menuitem id="33097" text="前一视图(&amp;V)\tAlt+Left Arrow "/>
+<menuitem id="33098" text="后一视图(&amp;w)\tAlt+Right Arrow"/>
+<menuitem id="32781" text="跳至(&amp;G)...\tShift+Ctrl+N"/>
+</popup>
+<popup id="|6" text="工具(&amp;T)">
+<menuitem id="32784" text="手型工具(&amp;H)\tAlt+3"/>
+<menuitem id="32785" text="缩小(&amp;O)\tAlt+4"/>
+<menuitem id="32786" text="放大(&amp;I) \tAlt+5"/>
+<menuitem id="32977" text="文本选择(&amp;l)\tAlt+6"/>
+<menuitem id="32987" text="快照(&amp;S)	\tAlt+7"/>
+<menuitem id="32793" text="文本查看器(&amp;V)\tAlt+9"/>
+</popup>
+<popup id="|7" text="高级(&amp;A)">
+<popup id="|7|0" text="注释实用工具(&amp;C)">
+<popup id="|7|0|0" text="导出注释(&amp;E)">
+<menuitem id="33137" text="到数据文件(FDF)(&amp;f) ..."/>
+<menuitem id="33138" text="到邮件地址(&amp;E) ..."/>
+</popup>
+<menuitem id="33139" text="导入注释(&amp;I) ..."/>
+</popup>
+<menuitem id="33118" text="JavaScript 控制台(&amp;C)..."/>
+<menuitem id="33117" text="评注 Javascript(&amp;D)..."/>
+<popup id="|7|5" text="表单实用工具(&amp;F)">
+<popup id="|7|5|0" text="导出表单数据(&amp;E)">
+<menuitem id="33132" text="到表单数据文件(FDF)(&amp;F)..."/>
+<menuitem id="33133" text="到e-mail地址(&amp;E)..."/>
+</popup>
+<menuitem id="33120" text="导入表单数据(&amp;I)..."/>
+<menuitem id="33121" text="重置表单(&amp;R)..."/>
+<menuitem id="33122" text="设置计算次序 ..."/>
+<menuitem id="33135" text="总是隐藏文档信息栏(&amp;H)"/>
+</popup>
+</popup>
+<popup id="|8" text="窗口(&amp;W)">
+<menuitem id="57648" text="新建窗口(&amp;N)"/>
+<menuitem id="57650" text="层叠(&amp;C)"/>
+<menuitem id="57651" text="平铺(&amp;T)"/>
+<menuitem id="57649" text="排列图标(&amp;A)"/>
+<menuitem id="57602" text="关闭(&amp;O)"/>
+<menuitem id="32795" text="关闭全部(&amp;l)\tCtrl+Shift+W"/>
+</popup>
+<popup id="|9" text="帮助(&amp;H)">
+<menuitem id="32969" text="设置为默认的 PDF 阅读器(&amp;S)"/>
+<menuitem id="33116" text="检查更新..."/>
+<menuitem id="33136" text="安装更新..."/>
+<menuitem id="32774" text="Foxit 软件主页(&amp;H)"/>
+<menuitem id="57664" text="关于Foxit Reader(&amp;A)..."/>
+</popup>
+</menu>
+<menu id="209">
+<popup id="|0" text="文件(&amp;F)">
+<menuitem id="57601" text="打开(&amp;O)...\tCtrl+O"/>
+<menuitem id="57602" text="关闭(&amp;C)	\tCtrl+W"/>
+<menuitem id="57603" text="保存\tCtrl+S"/>
+<menuitem id="32932" text="另存为(&amp;A)...\tCtrl+Shift+S"/>
+<menuitem id="57607" text="打印(&amp;P)...\tCtrl+P"/>
+<menuitem id="57606" text="打印设置(&amp;r)..."/>
+<menuitem id="57616" text="最近打开的文件"/>
+<menuitem id="32776" text="属性(&amp;t)..."/>
+<menuitem id="57665" text="退出(&amp;x)	\tCtrl+Q"/>
+</popup>
+<popup id="|1" text="编辑(&amp;E)">
+<menuitem id="57634" text="复制(&amp;C)	\tCtrl+C"/>
+<menuitem id="57636" text="查找(&amp;F)...\tCtrl+F"/>
+<menuitem id="32903" text="查找下一个(&amp;N)\tF3"/>
+<menuitem id="32985" text="选项(&amp;P)...\tCtrl+K"/>
+</popup>
+<popup id="|2" text="视图(&amp;V)">
+<menuitem id="32782" text="书签(&amp;B)	\tAlt+1"/>
+<menuitem id="32783" text="全屏显示(&amp;F)\tAlt+2"/>
+<menuitem id="32787" text="放大(&amp;I)	\tCtrl+Num +"/>
+<menuitem id="32788" text="缩小(&amp;O)	\tCtrl+Num -"/>
+<menuitem id="32789" text="缩放到(&amp;T)...\tCtrl+M"/>
+<menuitem id="32790" text="实际大小(&amp;A)\tCtrl+1"/>
+<menuitem id="32791" text="适合页面(&amp;P)\tCtrl+2"/>
+<menuitem id="32792" text="适合宽度(&amp;W)\tCtrl+3"/>
+<popup id="|2|12" text="页面布局(&amp;Y)">
+<menuitem id="32925" text="单页(&amp;G)"/>
+<menuitem id="32926" text="连续(&amp;C)"/>
+<menuitem id="32938" text="对开(&amp;F)"/>
+<menuitem id="32939" text="连续对开(&amp;T)"/>
+</popup>
+<popup id="|2|14" text="旋转视图(&amp;V)">
+<menuitem id="32935" text="顺时针(&amp;C)	\tShift+Ctrl+Plus"/>
+<menuitem id="32941" text="逆时针(&amp;W)\tShift+Ctrl+Minus"/>
+</popup>
+<menuitem id="32942" text="反转视图(&amp;R)"/>
+<menuitem id="32930" text="广告(&amp;A)"/>
+<popup id="|2|20" text="工具栏(&amp;T)">
+<menuitem id="33043" text="文件(&amp;F)"/>
+<menuitem id="33044" text="导航(&amp;v)"/>
+<menuitem id="33045" text="旋转视图(&amp;w)"/>
+<menuitem id="33046" text="缩放(&amp;Z)"/>
+<menuitem id="33042" text="基本工具(&amp;s)"/>
+<menuitem id="33104" text="帮助(&amp;H)"/>
+<menuitem id="33065" text="文本查看器(&amp;x)"/>
+<menuitem id="33048" text="重置工具栏(&amp;R)	\tAlt+F8"/>
+<menuitem id="33049" text="锁定所有工具栏(&amp;D)\tCtrl+F8"/>
+<menuitem id="33053" text="隐藏工具栏			F8"/>
+</popup>
+<menuitem id="32898" text="菜单栏(&amp;M)"/>
+<menuitem id="59393" text="状态栏(&amp;S)"/>
+</popup>
+<popup id="|3" text="语言(&amp;L)">
+<menuitem id="40801" text="默认(&amp;D)"/>
+</popup>
+<popup id="|4" text="文档(&amp;D)">
+<menuitem id="32777" text="第一页(&amp;F)\tHome"/>
+<menuitem id="32778" text="上一页(&amp;P)\tLeft Arrow"/>
+<menuitem id="32779" text="下一页(&amp;N)\tRight Arrow"/>
+<menuitem id="32780" text="最后一页(&amp;L)\tEnd"/>
+<menuitem id="33097" text="前一视图(&amp;V)\tAlt+Left Arrow "/>
+<menuitem id="33098" text="后一视图(&amp;w)\tAlt+Right Arrow"/>
+<menuitem id="32781" text="跳至(&amp;G)...\tShift+Ctrl+N"/>
+</popup>
+<popup id="|5" text="工具(&amp;T)">
+<menuitem id="32784" text="手型工具(&amp;H)\tAlt+3"/>
+<menuitem id="32785" text="缩小(&amp;O)\tAlt+4"/>
+<menuitem id="32786" text="放大(&amp;I) \tAlt+5"/>
+<menuitem id="32977" text="文本选择(&amp;l)\tAlt+6"/>
+<menuitem id="32987" text="快照(&amp;S)	\tAlt+7"/>
+<menuitem id="32793" text="文本查看器(&amp;V)\tAlt+9"/>
+</popup>
+<popup id="|6" text="窗口(&amp;W)">
+<menuitem id="57648" text="新建窗口(&amp;N)"/>
+<menuitem id="57650" text="层叠(&amp;C)"/>
+<menuitem id="57651" text="平铺(&amp;T)"/>
+<menuitem id="57649" text="排列图标(&amp;A)"/>
+<menuitem id="57602" text="关闭(&amp;o)"/>
+<menuitem id="32795" text="关闭全部(&amp;l)\tCtrl+Shift+W"/>
+</popup>
+<popup id="|7" text="帮助(&amp;H)">
+<menuitem id="32969" text="设为默认的PDF阅读器(&amp;S)"/>
+<menuitem id="32774" text="Foxit 软件的主页(&amp;H)"/>
+<menuitem id="57664" text="关于Foxit Reader(&amp;A)..."/>
+</popup>
+</menu>
+<menu id="205">
+<popup id="|0" text="文件(&amp;F)">
+<menuitem id="57601" text="打开(&amp;O)...\tCtrl+O"/>
+<menuitem id="57602" text="关闭(&amp;C)	\tCtrl+W"/>
+<menuitem id="33111" text="转化为 PDF...(&amp;C)"/>
+<menuitem id="57603" text="保存\tCtrl+S"/>
+<menuitem id="32932" text="另存为(&amp;A)...\tCtrl+Shift+S"/>
+<menuitem id="57607" text="打印(&amp;P)...\tCtrl+P"/>
+<menuitem id="57606" text="打印设置(&amp;R)..."/>
+<menuitem id="57616" text="最近打开的文件"/>
+<menuitem id="32776" text="属性(&amp;T)..."/>
+<menuitem id="57665" text="退出(&amp;X)	\tCtrl+Q"/>
+</popup>
+<popup id="|1" text="编辑(&amp;E)">
+<menuitem id="57634" text="复制(&amp;C)	\tCtrl+C"/>
+<menuitem id="57636" text="查找(&amp;F)...\tCtrl+F"/>
+<menuitem id="32903" text="查找下一个(&amp;N)\tF3"/>
+<menuitem id="32985" text="选项(&amp;P)...\tCtrl+K"/>
+</popup>
+<popup id="|2" text="视图(&amp;V)">
+<menuitem id="32782" text="书签(&amp;B)	\tAlt+1"/>
+<menuitem id="32783" text="全屏显示(&amp;F)\tAlt+2"/>
+<menuitem id="32787" text="放大(&amp;I)	\tCtrl+Num +"/>
+<menuitem id="32788" text="缩小(&amp;O) 	\tCtrl+Num -"/>
+<menuitem id="32789" text="缩放到(&amp;T)...\tCtrl+M"/>
+<menuitem id="32790" text="实际大小(&amp;A)\tCtrl+1"/>
+<menuitem id="32791" text="适合页面(&amp;P)\tCtrl+2"/>
+<menuitem id="32792" text="适合宽度(&amp;W)\tCtrl+3"/>
+<popup id="|2|12" text="页面布局(&amp;Y)">
+<menuitem id="32925" text="单页(&amp;G)"/>
+<menuitem id="32926" text="连续(&amp;C)"/>
+<menuitem id="32938" text="对开(&amp;F)"/>
+<menuitem id="32939" text="连续对开(&amp;T)"/>
+</popup>
+<popup id="|2|14" text="旋转视图(&amp;V)">
+<menuitem id="32935" text="顺时针(&amp;C)\tShift+Ctrl+Plus"/>
+<menuitem id="32941" text="逆时针(amp;W)	\tShift+Ctrl+Minus"/>
+</popup>
+<menuitem id="32942" text="页面对调(&amp;R)"/>
+<menuitem id="32930" text="广告(&amp;A)"/>
+<popup id="|2|20" text="工具栏(&amp;T)">
+<menuitem id="33043" text="文件(&amp;F)"/>
+<menuitem id="33044" text="导航(&amp;V)"/>
+<menuitem id="33045" text="旋转视图(&amp;W)"/>
+<menuitem id="33046" text="缩放(&amp;Z)"/>
+<menuitem id="33042" text="基本工具(&amp;s)"/>
+<menuitem id="33104" text="帮助(&amp;H)"/>
+<menuitem id="33065" text="文本查看器(&amp;X)"/>
+<menuitem id="33048" text="重置工具栏(&amp;R)	\tAlt+F8"/>
+<menuitem id="33049" text="锁定所有工具栏(&amp;D)\tCtrl+F8"/>
+<menuitem id="33053" text="隐藏工具栏	F8"/>
+</popup>
+<menuitem id="32898" text="菜单栏(&amp;M)"/>
+<menuitem id="59393" text="状态栏(&amp;S)"/>
+</popup>
+<popup id="|3" text="语言(&amp;L)">
+<menuitem id="40801" text="默认(&amp;D)"/>
+</popup>
+<popup id="|4" text="文档(&amp;D)">
+<menuitem id="32777" text="第一页(&amp;F)\tHome"/>
+<menuitem id="32778" text="上一页(&amp;P)\tLeft Arrow"/>
+<menuitem id="32779" text="下一页(&amp;N)\tRight Arrow"/>
+<menuitem id="32780" text="最后一页(&amp;L)\tEnd"/>
+<menuitem id="33097" text="前一视图(&amp;V)\tAlt+Left Arrow "/>
+<menuitem id="33098" text="后一视图(&amp;V)\tAlt+Right Arrow"/>
+<menuitem id="32781" text="跳至(&amp;G)...\tShift+Ctrl+N"/>
+</popup>
+<popup id="|5" text="工具(&amp;T)">
+<menuitem id="32784" text="手形工具(&amp;H)\tAlt+3"/>
+<menuitem id="32785" text="缩小工具(Zoom &amp;O)\tAlt+4"/>
+<menuitem id="32786" text="放大工具(Zoom &amp;I)\tAlt+5"/>
+<menuitem id="32977" text="选择工具(&amp;A)	\tAlt+6"/>
+<menuitem id="32987" text="快照工具(&amp;S)\tAlt+7"/>
+<menuitem id="32793" text="文本查看器(&amp;V)\tAlt+9"/>
+</popup>
+<popup id="|6" text="窗口(&amp;W)">
+<menuitem id="57648" text="新建(&amp;N)"/>
+<menuitem id="57650" text="层叠(&amp;C)"/>
+<menuitem id="57651" text="平铺(&amp;T)"/>
+<menuitem id="57649" text="排列图标(&amp;A)"/>
+<menuitem id="57602" text="关闭(&amp;O)"/>
+<menuitem id="32795" text="关闭全部(&amp;L)\tCtrl+Shift+W"/>
+</popup>
+<popup id="|7" text="帮助(&amp;H)">
+<menuitem id="32969" text="设为默认的 PDF 阅读器(&amp;S)"/>
+<menuitem id="32774" text="Foxit 软件的主页(&amp;H)"/>
+<menuitem id="57664" text="关于Foxit Reader(&amp;A)..."/>
+</popup>
+</menu>
+<menu id="9032">
+<popup id="|0" text="缩放比例">
+<menuitem id="32990" text="%200"/>
+<menuitem id="32991" text="%150"/>
+<menuitem id="32996" text="%125"/>
+<menuitem id="32992" text="%100"/>
+<menuitem id="32993" text="%75"/>
+<menuitem id="32994" text="%50"/>
+<menuitem id="32995" text="更多..."/>
+</popup>
+</menu>
+<menu id="828">
+<popup id="|0" text="加亮">
+<menuitem id="33131" text="所有区域(&amp;A)"/>
+<menuitem id="33129" text="组合框(&amp;C)"/>
+<menuitem id="33125" text="复选框(&amp;H)"/>
+<menuitem id="33130" text="列表框(&amp;L)"/>
+<menuitem id="33126" text="按键按钮(&amp;u)"/>
+<menuitem id="33127" text="单选按钮(&amp;R)"/>
+<menuitem id="33128" text="文本区域(&amp;T)"/>
+<menuitem id="33134" text="隐藏文档信息栏(&amp;M)"/>
+</popup>
+</menu>
+<menu id="5000">
+<menuitem id="5006" text="回复这个主题(&amp;R)"/>
+<menuitem id="5007" text="删除这个主题(&amp;D)"/>
+</menu>
+<menu id="10002">
+<popup id="|0" text="注释">
+<popup id="|0|0" text="设置状态(&amp;S)">
+<popup id="|0|0|0" text="查看(&amp;R)">
+<menuitem id="10032" text="无(&amp;N)"/>
+<menuitem id="10033" text="接受(&amp;A)"/>
+<menuitem id="10034" text="拒绝(&amp;R)"/>
+<menuitem id="10035" text="取消(&amp;C)"/>
+<menuitem id="10036" text="完成(&amp;o)"/>
+</popup>
+<popup id="|0|0|1" text="移动(&amp;M)">
+<menuitem id="10037" text="无(&amp;N)"/>
+<menuitem id="10038" text="待确认(&amp;o)"/>
+<menuitem id="10039" text="确认(&amp;C)"/>
+</popup>
+</popup>
+<menuitem id="10101" text="设置标签(&amp;M)"/>
+<menuitem id="10115" text="移除标签(&amp;v)"/>
+<menuitem id="10109" text="打开弹出注释(&amp;O)"/>
+<menuitem id="10113" text="关闭弹出注释(&amp;C)"/>
+<menuitem id="10040" text="重置弹出注释(&amp;R)"/>
+<menuitem id="10041" text="删除(&amp;D)"/>
+<menuitem id="10110" text="回复(&amp;y)"/>
+<menuitem id="10099" text="合并(&amp;e)"/>
+<menuitem id="10112" text="调转(&amp;F)"/>
+<menuitem id="10100" text="组(&amp;G)"/>
+<menuitem id="10108" text="取消组(&amp;U)"/>
+<menuitem id="10111" text="设置当前属性为默认(&amp;t)"/>
+<menuitem id="10042" text="打开属性(&amp;O) ..."/>
+<menuitem id="10114" text="关闭属性(&amp;l)"/>
+</popup>
+</menu>
+</Menus>
+<Dialogs>
+<Dialog id="147">
+<dlgitem id="1002" text="保存所有文档"/>
+<dlgitem id="1003" text="保存当前页"/>
+<dlgitem id="1004" text="保存页面 从:"/>
+<dlgitem id="1191" text="到"/>
+<dlgitem id="1190" text="保存内容:"/>
+</Dialog>
+<Dialog id="727" text="进度">
+<dlgitem id="2" text="取消"/>
+<dlgitem id="1256" text="进度1"/>
+<dlgitem id="1255" text="搜索..."/>
+</Dialog>
+<Dialog id="274" text="查找文本">
+<dlgitem id="1192" text="查找内容（&amp;n）:"/>
+<dlgitem id="1067" text="全字匹配(&amp;w)"/>
+<dlgitem id="1068" text="区分大小写(&amp;c)"/>
+<dlgitem id="1193" text="方向"/>
+<dlgitem id="1069" text="向上(&amp;U)"/>
+<dlgitem id="1070" text="向下(&amp;D)"/>
+<dlgitem id="1153" text="查找下一个(&amp;F)"/>
+<dlgitem id="2" text="取消(&amp;C)"/>
+</Dialog>
+<Dialog id="157" text="跳至页面">
+<dlgitem id="1194" text="页面(&amp;P):"/>
+<dlgitem id="1195" text="/"/>
+<dlgitem id="1" text="确定"/>
+<dlgitem id="2" text="取消"/>
+</Dialog>
+<Dialog id="130" text="密码">
+<dlgitem id="1196" text="请输入Æ码"/>
+<dlgitem id="1" text="确定"/>
+<dlgitem id="2" text="取消"/>
+<dlgitem id="1121" text="这是一个加密文档.请输入打开文档的密码."/>
+</Dialog>
+<Dialog id="276">
+<dlgitem id="1197" text="文档颜色选项"/>
+<dlgitem id="1074" text="改变文档颜色(&amp;R)"/>
+<dlgitem id="1075" text="使用Windows颜色方案(&amp;W)"/>
+<dlgitem id="1076" text="自定义颜色(&amp;C):"/>
+<dlgitem id="1102" text="页面背景色(&amp;B):"/>
+<dlgitem id="1103" text="文档文本(&amp;T):"/>
+<dlgitem id="1078" text="仅更改颜色为黑色或白色的内容(&amp;O)"/>
+</Dialog>
+<Dialog id="300">
+<dlgitem id="1198" text="选择"/>
+<dlgitem id="1108" text="对快照使用固定分辨率(&amp;N)"/>
+<dlgitem id="1200" text="分辨率(&amp;U):"/>
+<dlgitem id="1199" text="打印机"/>
+<dlgitem id="1253" text="将文档作为图像打印(&amp;G)(忽略字体置换)"/>
+</Dialog>
+<Dialog id="278">
+<dlgitem id="1201" text="页面显示"/>
+<dlgitem id="1202" text="默认页面布局(&amp;A):"/>
+<dlgitem id="1101" text="显示透明网格(&amp;T)"/>
+<dlgitem id="1105" text="自定义对开(&amp;C)"/>
+<dlgitem id="1204" text="页面"/>
+<dlgitem id="1252" text="自定义页边距(&amp;M)"/>
+<dlgitem id="1205" text="象素"/>
+<dlgitem id="1111" text="优化显示文本(适合 LCD 屏幕)"/>
+<dlgitem id="1203" text="缩放比例"/>
+<dlgitem id="1206" text="默认缩放(&amp;Z):"/>
+<dlgitem id="1207" text="最大适合可见缩放(&amp;V):"/>
+</Dialog>
+<Dialog id="275" text="选项">
+<dlgitem id="1" text="确定"/>
+<dlgitem id="2" text="取消"/>
+<dlgitem id="1104" text="内容:"/>
+</Dialog>
+<Dialog id="778" text="进度">
+<dlgitem id="1152" text="进度1"/>
+<dlgitem id="1255" text="打印中..."/>
+<dlgitem id="2" text="取消"/>
+</Dialog>
+<Dialog id="530" text="打印机">
+<dlgitem id="1199" text="打印机"/>
+<dlgitem id="1208" text="名称(&amp;N):"/>
+<dlgitem id="1120" text="属性(&amp;P)"/>
+<dlgitem id="1209" text="状态:"/>
+<dlgitem id="1141" text="就绪"/>
+<dlgitem id="1122" text="打印到文件(&amp;F)"/>
+<dlgitem id="1210" text="类型:"/>
+<dlgitem id="1142" text="Foxit PDF 打印机"/>
+<dlgitem id="1139" text="打印处理(&amp;T)"/>
+<dlgitem id="1140" text="高级(&amp;D)"/>
+<dlgitem id="1211" text="打印范围"/>
+<dlgitem id="1123" text="全部(&amp;A)"/>
+<dlgitem id="1127" text="当前视图(&amp;V)"/>
+<dlgitem id="1130" text="当前页面(&amp;U)"/>
+<dlgitem id="1216" text="页面(&amp;G):从"/>
+<dlgitem id="1191" text="到(&amp;T):"/>
+<dlgitem id="1212" text="子集(&amp;B):"/>
+<dlgitem id="1226" text="逆序打印(&amp;E)"/>
+<dlgitem id="1213" text="打印处理"/>
+<dlgitem id="1214" text="份数(&amp;C):"/>
+<dlgitem id="1163" text="页边距(&amp;M):"/>
+<dlgitem id="1228" text="英寸"/>
+<dlgitem id="1229" text="自动分页(&amp;O)"/>
+<dlgitem id="1215" text="页面缩放比例(&amp;S):"/>
+<dlgitem id="1217" text="页面排列(&amp;R):"/>
+<dlgitem id="1219" text="页面旋转(&amp;R):"/>
+<dlgitem id="1164" text="打印顺序(&amp;D):"/>
+<dlgitem id="1165" text="每页版数(&amp;S):"/>
+<dlgitem id="1166" text="b&amp;y"/>
+<dlgitem id="1133" text="自动旋转(&amp;R)"/>
+<dlgitem id="1151" text="自动居中(&amp;T)"/>
+<dlgitem id="1156" text="打印边框(&amp;B)"/>
+<dlgitem id="1221" text="打印内容(&amp;W):"/>
+<dlgitem id="1135" text="根据 PDF页面选择纸张(&amp;Z)"/>
+<dlgitem id="1154" text="预览"/>
+<dlgitem id="1222" text="文档:"/>
+<dlgitem id="1223" text="纸张:"/>
+<dlgitem id="1225" text="单位:"/>
+<dlgitem id="1144" text="Static"/>
+<dlgitem id="1" text="确定"/>
+<dlgitem id="2" text="取消"/>
+<dlgitem id="1143" text="显示页面show page"/>
+</Dialog>
+<Dialog id="791" text="Foxit Reader">
+<dlgitem id="1" text="确定"/>
+<dlgitem id="1227" text="当前的PDF文档含有 CJK（中文/日文/韩文）字符，您需要安装 FPDFCJK.BIN 到您的 Foxit 安装目录，否则这些 CJK 字符无法正确显示!"/>
+<dlgitem id="1148" text="http://www.foxitsoftware.com/pdf/rd_intro.php"/>
+<dlgitem id="1228" text="您可以从这个链接下载文件"/>
+</Dialog>
+<Dialog id="723" text="Foxit Reader">
+<dlgitem id="1" text="确定"/>
+<dlgitem id="1227" text="谢谢您使用 Foxit Reader ! 这只是一个有下列限制的评估版本:"/>
+<dlgitem id="1231" text="如果您想购买 Foxit Reader 的正式版请访问以下链接:"/>
+<dlgitem id="1232" text="或者发邮件到 sales@foxitsoftware.com."/>
+<dlgitem id="1148" text="http://www.foxitsoftware.com"/>
+<dlgitem id="1106" text="不再显示此对话框"/>
+</Dialog>
+<Dialog id="252" text="Foxit Reader">
+<dlgitem id="1064" text="每次打开 Foxit Reader 都进行此项检查."/>
+<dlgitem id="1" text="&amp;是"/>
+<dlgitem id="2" text="&amp;否"/>
+<dlgitem id="1065" text="Foxit Reader 不是系统当前的 PDF 默认阅读器.您想把 Foxit Reader 设为您的默认阅读器吗?"/>
+<dlgitem id="1228" text="当您把 Foxit Reader 设为默认的 PDF 阅读器,您只要双击 PDF 文件就可以运行自动 Foxit Reader,也可以不用 Internet Explore 就能在网络上直接阅读PDF文件."/>
+<dlgitem id="1229" text="想设置其他 PDF 阅读器为默认的阅读器，您需要运行其他阅读器，并把它设置为默认。"/>
+</Dialog>
+<Dialog id="285" text="Foxit Reader">
+<dlgitem id="1" text="确定"/>
+<dlgitem id="1065" text="您所选择的内容已在剪贴板上."/>
+<dlgitem id="1106" text="不再显示此对话框"/>
+</Dialog>
+<Dialog id="150" text="属性">
+<dlgitem id="1244" text="常规"/>
+<dlgitem id="1032" text="Static"/>
+<dlgitem id="1201" text="Static"/>
+<dlgitem id="1241" text="高级"/>
+<dlgitem id="1243" text="页数:"/>
+<dlgitem id="1057" text="PDF版本:"/>
+<dlgitem id="1208" text="更多..."/>
+<dlgitem id="1" text="确定"/>
+<dlgitem id="2" text="取消"/>
+<dlgitem id="1242" text="页面大小:"/>
+<dlgitem id="1233" text="标题:"/>
+<dlgitem id="1234" text="主题:"/>
+<dlgitem id="1235" text="作者:"/>
+<dlgitem id="1238" text="关键词:"/>
+<dlgitem id="1236" text="创建者:"/>
+<dlgitem id="1237" text="制作者:"/>
+<dlgitem id="1239" text="创建日期:"/>
+<dlgitem id="1240" text="修改日期:"/>
+<dlgitem id="1205" text="Static"/>
+<dlgitem id="1207" text="Static"/>
+<dlgitem id="1203" text="Static"/>
+</Dialog>
+<Dialog id="788" text="Foxit Reader">
+<dlgitem id="1" text="确定"/>
+<dlgitem id="1245" text="感谢您使用 Foxit  Reader  "/>
+<dlgitem id="1246" text="您现在使用的是 Foxit  Reader Pro Pack 的功能,您仍然可以 使用这个功能,但是如果您想保存 PDF 文件,这些被修改过的页面会包含有一些评估版本的标记. "/>
+<dlgitem id="1228" text="购买 Foxit  Reader Pro Pack 后，您就可以很容易地将这些评估版本的标记去掉."/>
+<dlgitem id="1106" text="不再显示此对话框"/>
+<dlgitem id="1270" text="请访问 www.foxitsoftware.com 获取 Foxit  Reader Pro Pack 的注册信息."/>
+<dlgitem id="1057" text="(标准版)."/>
+</Dialog>
+<Dialog id="786" text="Foxit Reader">
+<dlgitem id="1" text="确定"/>
+<dlgitem id="1245" text="感谢您使用 Foxit  Reader  "/>
+<dlgitem id="1228" text="您刚才要使用的是 Foxit  Reader Pro Pack 的功能，您的 Foxit Reader 的副本没有这个功能。当您购买了 Foxit Reader Pro Pack 您才可以用这个功能. "/>
+<dlgitem id="1106" text="不再显示此对话框"/>                                                                             
+<dlgitem id="1270" text="请访问 www.foxitsoftware.com 获取 Foxit  Reader Pro Pack 的注册信息."/>
+</Dialog>
+<Dialog id="787" text="Foxit Reader">
+<dlgitem id="1" text="确定"/>
+<dlgitem id="1245" text="感谢您使用 Foxit  Reader  "/>
+<dlgitem id="1246" text="您已经对文档做了修改, 您可以保存它, 因为您没有一个独立的注册信息，所以您所修改的页面会包含有一些评估版的信息."/>
+<dlgitem id="1106" text="不再显示此对话框"/>
+<dlgitem id="1228" text="购买 Foxit  Reader Pro Pack 后，您就可以很容易地将这些评估版本的标记去掉. "/>                                           
+<dlgitem id="1270" text="请访问 www.foxitsoftware.com 获取 Foxit  Reader  Pro Pack 的注册信息."/>
+</Dialog>
+<Dialog id="165" text="文本查看器颜色">
+<dlgitem id="1254" text="前景色"/>
+<dlgitem id="1251" text="红:"/>
+<dlgitem id="1202" text="Slider1"/>
+<dlgitem id="1252" text="绿:"/>
+<dlgitem id="1206" text="Slider1"/>
+<dlgitem id="1253" text="蓝:"/>
+<dlgitem id="1204" text="Slider1"/>
+<dlgitem id="1084" text="背景"/>
+<dlgitem id="1255" text="红:"/>
+<dlgitem id="1210" text="Slider1"/>
+<dlgitem id="1256" text="绿:"/>
+<dlgitem id="1212" text="Slider1"/>
+<dlgitem id="1257" text="蓝:"/>
+<dlgitem id="1214" text="Slider1"/>
+<dlgitem id="1" text="确定"/>
+<dlgitem id="2" text="取消"/>
+</Dialog>
+<Dialog id="708"/>
+<Dialog id="673" text="PDF 字体...">
+<dlgitem id="1048" text="List1"/>
+<dlgitem id="1258" text="目标:"/>
+<dlgitem id="1051" text="预览"/>
+<dlgitem id="1" text="确定"/>
+<dlgitem id="2" text="取消"/>
+</Dialog>
+<Dialog id="672" text="文本查看器设置">
+<dlgitem id="1259" text="当前页面宽度"/>
+<dlgitem id="1264" text="最小宽度:"/>
+<dlgitem id="1043" text="自动宽度"/>
+<dlgitem id="1045" text="自动旋转"/>
+<dlgitem id="1242" text="保持列"/>
+<dlgitem id="1260" text="当前文档宽度"/>
+<dlgitem id="1263" text="最小宽度:"/>
+<dlgitem id="1058" text="自动宽度"/>
+<dlgitem id="1061" text="自动旋转"/>
+<dlgitem id="1060" text="保持列"/>
+<dlgitem id="1261" text="系统默认宽度"/>
+<dlgitem id="1262" text="最小宽度:"/>
+<dlgitem id="1240" text="自动宽度"/>
+<dlgitem id="1062" text="自动旋转"/>
+<dlgitem id="1056" text="保持列"/>
+<dlgitem id="1" text="确定"/>
+<dlgitem id="2" text="取消"/>
+</Dialog>
+<Dialog id="158" text="缩放到">
+<dlgitem id="1203" text="缩放比例(&amp;M):"/>
+<dlgitem id="1" text="确定"/>
+<dlgitem id="2" text="取消"/>
+</Dialog>
+<Dialog id="9026" text="字符间距">
+<dlgitem id="1" text="确定"/>
+<dlgitem id="2" text="取消"/>
+<dlgitem id="9018" text="加宽"/>
+<dlgitem id="9011" text="紧缩"/>
+<dlgitem id="9027" text="到:"/>
+<dlgitem id="9029" text="到:"/>
+<dlgitem id="9014" text="预览"/>
+<dlgitem id="9021" text="通过使用不同的字间距您可以加宽或者紧缩文本行:"/>
+<dlgitem id="9023" text="磅"/>
+<dlgitem id="9025" text="磅"/>
+</Dialog>
+<Dialog id="9024" text="横向缩放比例">
+<dlgitem id="1" text="确定"/>
+<dlgitem id="2" text="取消"/>
+<dlgitem id="9008" text="预览"/>
+<dlgitem id="9031" text="横向缩放比例(&amp;H):"/>
+<dlgitem id="9033" text="%"/>
+</Dialog>
+<Dialog id="9054" text="符号">
+<dlgitem id="1" text="插入(&amp;I)"/>
+<dlgitem id="2" text="取消(&amp;C)"/>
+</Dialog>
+<Dialog id="9020" text="首选项设置">
+<dlgitem id="1" text="确定(&amp;O)"/>
+<dlgitem id="2" text="取消(&amp;N)"/>
+<dlgitem id="9035" text="默认字体名称(&amp;N):"/>
+<dlgitem id="9039" text="默认字体大小(&amp;S):"/>
+<dlgitem id="9047" text="背景颜色(&amp;K):"/>
+<dlgitem id="9010" text="更改(&amp;G)"/>
+<dlgitem id="9041" text="默认缩放比例(&amp;H):"/>
+<dlgitem id="65535" text="%"/>
+<dlgitem id="9043" text="默认字符间距(&amp;C):"/>
+<dlgitem id="9045" text="默认字符颜色(&amp;O):"/>
+<dlgitem id="9017" text="更改(&amp;A)"/>
+<dlgitem id="9037" text="默认字体样式:"/>
+<dlgitem id="9005" text="加粗(&amp;B)"/>
+<dlgitem id="9019" text="斜体(&amp;I)"/>
+</Dialog>
+<Dialog id="9022">
+<dlgitem id="9049" text="字体:"/>
+</Dialog>
+<Dialog id="793" text="Foxit Reader 升级管理器">
+<dlgitem id="1185" text="&amp;下载"/>
+<dlgitem id="2" text="&amp;取消"/>
+<dlgitem id="1178" text="Progress1"/>
+<dlgitem id="1187" text="文件名:"/>
+<dlgitem id="1188" text="位置:"/>
+<dlgitem id="1189" text="剩余时间:"/>
+<dlgitem id="1186" text="描述:"/>
+</Dialog>
+<Dialog id="792" text="缺少组件">
+<dlgitem id="1" text="&amp;是"/>
+<dlgitem id="2" text="&amp;否"/>
+<dlgitem id="1186" text="提示："/>
+<dlgitem id="1226" text="您想获得更多的信息和显示下载管理器吗?"/>
+<dlgitem id="1273" text="注意: 这需要访问因特网"/>
+</Dialog>
+<Dialog id="796" text="更新">
+<dlgitem id="1" text="更新"/>
+<dlgitem id="2" text="取消"/>
+<dlgitem id="1265" text="可得到的更新:"/>
+<dlgitem id="1266" text="选择的更新:"/>
+<dlgitem id="1269" text="(0.0 KB)"/>
+<dlgitem id="1169" text="添加(&amp;A)"/>
+<dlgitem id="1170" text="删除(&amp;R)"/>
+<dlgitem id="1186" text="说明:"/>
+<dlgitem id="1209" text="状态:"/>
+<dlgitem id="1267" text="大小:"/>
+<dlgitem id="1274" text="Static"/>
+</Dialog>
+<Dialog id="815" text="计算次序">
+<dlgitem id="1312" text="表单区域:"/>
+<dlgitem id="1287" text="向上(&amp;U)"/>
+<dlgitem id="1288" text="向下(&amp;D)"/>
+<dlgitem id="1" text="确定"/>
+<dlgitem id="2" text="取消"/>
+</Dialog>
+<Dialog id="810" text="进度">
+<dlgitem id="1271" text="Progress1"/>
+</Dialog>
+<Dialog id="812">
+<dlgitem id="2" text="取消"/>
+<dlgitem id="1313" text="验证更新..."/>
+</Dialog>
+<Dialog id="816">
+<dlgitem id="1290" text="加亮区域"/>
+<dlgitem id="1312" text="该文档包含交互式表单区域."/>
+</Dialog>
+<Dialog id="814" text="JavaScript 编辑器">
+<dlgitem id="1317" text="创建和编辑 JavaScripts:"/>
+<dlgitem id="1286" text="字体(&amp;F) ..."/>
+<dlgitem id="1285" text="重新载入(&amp;R)"/>
+<dlgitem id="1284" text="保存(&amp;S)"/>
+<dlgitem id="1283" text="关闭(&amp;C)"/>
+</Dialog>
+<Dialog id="813" text="Java 脚本函数">
+<dlgitem id="2" text="关闭(&amp;C)"/>
+<dlgitem id="1275" text="Script 名字(&amp;N):"/>
+<dlgitem id="1279" text="增加(&amp;A)"/>
+<dlgitem id="1280" text="编辑(&amp;E)"/>
+<dlgitem id="1281" text="删除(&amp;D)"/>
+</Dialog>
+<Dialog id="819">
+<dlgitem id="1314" text="加亮颜色"/>
+<dlgitem id="1301" text="加亮所有区域(&amp;H)"/>
+<dlgitem id="1303" text="复选框(&amp;H)"/>
+<dlgitem id="1302" text="组合框(&amp;C)"/>
+<dlgitem id="14009" text="单选按钮(&amp;R)"/>
+<dlgitem id="14010" text="列表框(&amp;L)"/>
+<dlgitem id="14011" text="文字区域(&amp;T)"/>
+<dlgitem id="14012" text="单击按钮(&amp;U)"/>
+<dlgitem id="1316" text="分类区域加亮:"/>
+<dlgitem id="1315" text="不透明性(&amp;P):"/>
+<dlgitem id="1304" text="Slider1"/>
+<dlgitem id="1319" text="设置加亮层(&amp;Y):"/>
+</Dialog>
+<Dialog id="10061" text="等待 ...">
+<dlgitem id="10118" text="信息"/>
+</Dialog>
+<Dialog id="10055" text="创建链接">
+<dlgitem id="10086" text="外观"/>
+<dlgitem id="10095" text="宽度(&amp;i):"/>
+<dlgitem id="10097" text="Spin1"/>
+<dlgitem id="10089" text="边框类型(&amp;S):"/>
+<dlgitem id="10091" text="高亮(&amp;H):"/>
+<dlgitem id="10093" text="颜色(&amp;o):"/>
+<dlgitem id="10098" text="目的"/>
+<dlgitem id="10104" text="转到指定页(&amp;v)"/>
+<dlgitem id="10105" text="转到指定位置(&amp;p)"/>
+<dlgitem id="10102" text="打开/执行文件(&amp;e)"/>
+<dlgitem id="10103" text="打开web页(&amp;w)"/>
+<dlgitem id="10106" text="其它 (属性页)"/>
+<dlgitem id="10100" text="下一个(&amp;x) ..."/>
+<dlgitem id="10108" text="取消(&amp;C)"/>
+</Dialog>
+<Dialog id="10058" text="转到指定页">
+<dlgitem id="10110" text="设置(&amp;S)"/>
+<dlgitem id="10111" text="取消(&amp;C)"/>
+<dlgitem id="10109" text="将文档移动到你想设置的位置.你可以滚动当前页或改变缩放设置.
+
+同样也可以打开或激活另外一个PDF文档来实现."/>
+</Dialog>
+<Dialog id="10057" text="转到指定位置">
+<dlgitem id="10112" text="选择一个指定位置:"/>
+<dlgitem id="1" text="确定(&amp;O)"/>
+<dlgitem id="2" text="取消(&amp;C)"/>
+</Dialog>
+<Dialog id="10059" text="URL 版本">
+<dlgitem id="10114" text="输入web站点或者其它URL地址:"/>
+<dlgitem id="1" text="确定(&amp;O)"/>
+<dlgitem id="2" text="取消(&amp;C)"/>
+</Dialog>
+<Dialog id="10000" text="外观">
+<dlgitem id="10000" text="宽度(&amp;T):"/>
+<dlgitem id="10018" text="Spin1"/>
+<dlgitem id="10009" text="边框类型(&amp;y):"/>
+<dlgitem id="10030" text="样式(&amp;p):"/>
+<dlgitem id="10001" text="颜色(&amp;r):"/>
+<dlgitem id="10003" text="填充颜色(&amp;F):"/>
+<dlgitem id="10005" text="线条起点形状(&amp;s):"/>
+<dlgitem id="10007" text="线条尾点形状(&amp;e):"/>
+<dlgitem id="10019" text="透明度(&amp;O):"/>
+<dlgitem id="10027" text="%"/>
+<dlgitem id="10017" text="Slider1"/>
+<dlgitem id="10011" text="线条上显示文本(&amp;w)"/>
+</Dialog>
+<Dialog id="10028" text="样式">
+<dlgitem id="10030" text="样式(&amp;D):"/>
+<dlgitem id="10029" text="List2"/>
+<dlgitem id="10119" text="编辑"/>
+<dlgitem id="10120" text="长度(&amp;L):"/>
+<dlgitem id="10037" text="Spin1"/>
+<dlgitem id="10121" text="间隔(&amp;G):"/>
+<dlgitem id="10039" text="Spin1"/>
+<dlgitem id="4294967295" text="角度(&amp;P):"/>
+<dlgitem id="10041" text="Spin1"/>
+<dlgitem id="1" text="确定(&amp;O)"/>
+<dlgitem id="2" text="取消(&amp;C)"/>
+</Dialog>
+<Dialog id="10001" text="常规">
+<dlgitem id="10020" text="作者(&amp;A):"/>
+<dlgitem id="10021" text="主题(&amp;u):"/>
+<dlgitem id="10025" text="描述(&amp;D):"/>
+<dlgitem id="10027" text="名字:"/>
+<dlgitem id="10022" text="创建时间:"/>
+<dlgitem id="10024" text="修改时间:"/>
+</Dialog>
+<Dialog id="10047" text="信息">
+<dlgitem id="10085" text="属性控制器
+
+版本所有
+Copyright(C) by Foxit Software Inc. 2005-2006"/>
+</Dialog>
+<Dialog id="10002" text="审阅历史">
+<dlgitem id="10025" text="Tree1"/>
+<dlgitem id="10039" text="任何状态的改变都会记录并显示在上面的列表中.可以通过弹出菜单改变状态."/>
+</Dialog>
+<Dialog id="4006" text="注释类型">
+<dlgitem id="4007" text="注释类型"/>
+</Dialog>
+</Dialogs>
+<Strings>
+<string id="1" text="文本查看器"/>
+<string id="100" text="OLE 初始化失败. 请确定 OLE 库为当前版本."/>
+<string id="128" text="Foxit Reader 2.0"/>
+<string id="129" text="\nFoxit Reader\nPDF\nPDF Files(*.pdf)\n.pdf\nFoxitReader.Document\nPDF Document"/>
+<string id="1022" text="                                                  "/>
+<string id="2015" text="2005-2006 Foxit Reader"/>
+<string id="2016" text="2.0 Build 0912"/>
+<string id="2017" text="想设置其他PDF阅读器为默认的阅读器，您需要运行其他阅读器，并把它设置为默认。"/>
+<string id="2020" text=" is protected.请输入文档密码."/>
+<string id="2021" text="点击此处您将获得如何使用 Foxit Reader 提供的高级功能!"/>
+<string id="2022" text="点击此处您将获得如何使用我们的文本输入功能在任何 PDF 文档上输入文本!"/>
+<string id="2023" text="点击此处您将获得如何修改任何一个已经存在的 PDF 文件!"/>
+<string id="2024" text="您现在可以使用我们的文本输入功能在任何 PDF 文档上输入文本\n\n只要按下工具栏上的&quot;文本输入&quot; 按钮,或选择菜单栏&quot;编辑t&quot;下的 &quot;文本输入&quot;,然后在文本的任何地方点击文档,就可以开始输入了!\n\n您也可以自己输入您要输入的文档内容并用打印机打印出来."/>
+<string id="2026" text="打开文档错误.文档已损坏并且无法修复."/>
+<string id="2027" text="没有找到指定页:"/>
+<string id="2028" text="无法打开应用程序."/>
+<string id="2029" text="在这个文档里没有页码为&apos;%s&apos;的页面."/>
+<string id="2031" text="版权所有 (C)"/>
+<string id="2032" text="网址:http://www.foxitsoftware.com"/>
+<string id="2033" text="保留所有权利"/>
+<string id="2034" text="版本"/>
+<string id="2035" text="没有找到该字符串"/>
+<string id="2036" text="Foxit Reader 已经完成文档搜索."/>
+<string id="2037" text="对不起, 禁止打印文档.\n\n原因: 文档受保护禁止打印."/>
+<string id="2038" text="对不起, 禁止复制本文档文本.\n\n原因: 文档受保护禁止复制文本."/>
+<string id="2039" text="对不起, 禁止保存文档.\n\n原因: 文档受保护,禁止保存文档."/>
+<string id="2040" text="无法保存文档.文件已打开."/>
+<string id="2041" text="在您执行打印任务(如页面设置,打印文档...)前必须先安装打印机., 您必须安装打印机.\n"/>
+<string id="2042" text="无法保存文档,本文件为只读或其他用户已经打开文件,请用其他文件名保存或更改保存路径."/>
+<string id="2043" text="文档"/>
+<string id="2044" text="文档和注释"/>
+<string id="2045" text="文档和注释"/>
+<string id="2046" text="文档"/>
+<string id="2047" text="退出前是否保存对 &apos;%s&apos; 的修改?"/>
+<string id="2050" text="单页"/>
+<string id="2051" text="连续"/>
+<string id="2052" text="对开"/>
+<string id="2053" text="连续-对开"/>
+<string id="2054" text="实际大小"/>
+<string id="2055" text="适合页面"/>
+<string id="2056" text="适合宽度"/>
+<string id="2057" text="文件工具"/>
+<string id="2058" text="导航"/>
+<string id="2059" text="缩放工具"/>
+<string id="2060" text="旋转视图工具"/>
+<string id="2061" text="基本工具栏"/>
+<string id="2062" text="文本查看器"/>
+<string id="2063" text="全屏显示"/>
+<string id="2064" text="帮助"/>
+<string id="2070" text="Foxit Reader 的某些组件(%s)丢失.想要正确显示您的文件请到我们的网站上下载更新."/>
+<string id="2071" text="下載失敗..."/>
+<string id="2072" text="检查更新..."/>
+<string id="2073" text="下载更新"/>
+<string id="2074" text="安装更新"/>
+<string id="2075" text="暂停(&amp;P)"/>
+<string id="2076" text="继续(&amp;C)"/>
+<string id="2077" text="执行(&amp;D)"/>
+<string id="2078" text="小时"/>
+<string id="2079" text="分"/>
+<string id="2080" text="秒"/>
+<string id="2081" text="专业版"/>
+<string id="2082" text="忙"/>
+<string id="2083" text="打印舱未关"/>
+<string id="2084" text="错误状态"/>
+<string id="2085" text="正在初始化"/>
+<string id="2086" text="在活动的输入/输出状态"/>
+<string id="2087" text="手动送纸"/>
+<string id="2088" text="墨盒用尽"/>
+<string id="2089" text="无法打印"/>
+<string id="2090" text="脱机状态"/>
+<string id="2091" text="内存溢出"/>
+<string id="2092" text="输出池已满"/>
+<string id="2093" text="无法打印当前页"/>
+<string id="2094" text="打印机卡纸"/>
+<string id="2095" text="缺纸"/>
+<string id="2096" text="纸张问题"/>
+<string id="2097" text="暂停"/>
+<string id="2098" text="删除打印作业"/>
+<string id="2099" text="处于省电模式"/>
+<string id="2100" text="打印中"/>
+<string id="2101" text="正在执行打印作业"/>
+<string id="2102" text="未知状态"/>
+<string id="2103" text="墨快用完了"/>
+<string id="2104" text="需要人工操作"/>
+<string id="2105" text="等待"/>
+<string id="2106" text="准备中"/>
+<string id="2107" text="就绪"/>
+<string id="2108" text="书签"/>
+<string id="2109" text="页面"/>
+<string id="2110" text="隐藏工具栏"/>
+<string id="2111" text="显示工具栏"/>
+<string id="2112" text="PDF 文件"/>
+<string id="2113" text="所有文件"/>
+<string id="2114" text="基本工具"/>
+<string id="2115" text="注释工具"/>
+<string id="2116" text="形状工具"/>
+<string id="2117" text="标识工具"/>
+<string id="2118" text="文本工具"/>
+<string id="2119" text="常规"/>
+<string id="2120" text="文档颜色"/>
+<string id="2121" text="页面显示"/>
+<string id="2122" text="适合纸张"/>
+<string id="2123" text="实际大小"/>
+<string id="2124" text="无"/>
+<string id="2125" text="每张纸上放置多页"/>
+<string id="2126" text="正常"/>
+<string id="2127" text="顺时针"/>
+<string id="2128" text="逆时针"/>
+<string id="2129" text="英寸"/>
+<string id="2130" text="范围中的所有页"/>
+<string id="2131" text="仅奇数页面"/>
+<string id="2132" text="仅偶数页面"/>
+<string id="2133" text="自定义..."/>
+<string id="2134" text="缩放倍数必须是在&apos;实际大小&apos;&apos;适合页面&apos;,&apos;适合宽度&apos;或者是%s 和 %s之间的一个数值"/>
+<string id="2135" text="请输入一个在 %s 和 %s之间的数值."/>
+<string id="2136" text="文件"/>
+<string id="2137" text="关于Foxit Reader(&amp;A)..."/>
+<string id="2138" text="关于Foxit Reader专业版(&amp;A)..."/>
+<string id="2139" text="横向"/>
+<string id="2140" text="逆页序横向"/>
+<string id="2141" text="纵向"/>
+<string id="2142" text="逆页序纵向"/>
+<string id="2143" text="正在查找 %d / %d "/>
+<string id="2144" text="正在打印 %d / %d : %d "/>
+<string id="2145" text="转化文件"/>
+<string id="2146" text="这个文档试图连接:\n\n%s\n\n如果您信任这个网站, 单击 &quot;确定&quot;, 否则单击 &quot;取消&quot;\n"/>
+<string id="2147" text="安全警告"/>
+<string id="2148" text="请按 &apos;下载&apos; 按钮开始."/>
+<string id="2149" text="更新安装进程完成,请按 &apos;执行&apos; 按钮关闭窗口."/>
+<string id="2150" text="安装失败."/>
+<string id="2151" text="文件失败: 没有找到或打不开."/>
+<string id="2152" text="格式错误: 不是一个 PDF 文件或该文件损坏"/>
+<string id="2153" text="错误密码. 重新输入."/>
+<string id="2154" text="这个文档被一些不支持的机制所加密"/>
+<string id="2155" text="不能够打开文件或文件找不到!"/>
+<string id="2156" text="错误"/>
+<string id="2157" text="不能打开该表单数据文件或该文件找不到!"/>
+<string id="2158" text="导出表单数据到文件:\n\n%s\n\n成功!"/>
+<string id="2159" text="信息"/>
+<string id="2160" text="不能导出或访问该表单文件!"/>
+<string id="2161" text="导入表单数据从文件:\n\n%s\n\n成功!"/>
+<string id="2162" text="不能导入或访问该表单文件!"/>
+<string id="2163" text="确认"/>
+<string id="2164" text="这个选项将重置表单数据为默认的值.\n可能会丢失数据，您确定吗?\n\n按 &quot;确定&quot; 按钮确认, 或 &quot;取消&quot; 按钮拒绝."/>
+<string id="2165" text="不能重置或访问该表单文件!"/>
+<string id="2166" text="表单"/>
+<string id="2167" text="*重要的更新"/>
+<string id="2168" text="默认的位置"/>
+<string id="2169" text="区域下面"/>
+<string id="2170" text="区域上面"/>
+<string id="4000" text="文本注释"/>
+<string id="4001" text="文本"/>
+<string id="4002" text="设置标注(&amp;S)"/>
+<string id="4003" text="移除标注(&amp;R)"/>
+<string id="4004" text="注释工具"/>
+<string id="4005" text="注释类型"/>
+<string id="4006" text="注释工具"/>
+<string id="4007" text="创建注释标记"/>
+<string id="4008" text="未知"/>
+<string id="4009" text="评论"/>
+<string id="4010" text="钥匙"/>
+<string id="4011" text="注释"/>
+<string id="4012" text="帮助"/>
+<string id="4013" text="新段落"/>
+<string id="4014" text="段落"/>
+<string id="4015" text="插入"/>
+<string id="6000" text="铅笔"/>
+<string id="6001" text="橡皮"/>
+<string id="6002" text="箭头"/>
+<string id="6003" text="线条"/>
+<string id="6004" text="正方形"/>
+<string id="6005" text="圆"/>
+<string id="6006" text="多边形"/>
+<string id="6007" text="多线条"/>
+<string id="6008" text="云形"/>
+<string id="6009" text="标注形"/>
+<string id="6010" text="矩形"/>
+<string id="6011" text="椭圆"/>
+<string id="6012" text="箭头"/>
+<string id="6013" text="创建箭头标注"/>
+<string id="6014" text="线条"/>
+<string id="6015" text="创建线条标注"/>
+<string id="6016" text="标注形"/>
+<string id="6017" text="创建标注形标注"/>
+<string id="6018" text="正方形"/>
+<string id="6019" text="创建正方形标注"/>
+<string id="6020" text="矩形"/>
+<string id="6021" text="创建矩形标注"/>
+<string id="6022" text="圆"/>
+<string id="6023" text="创建圆标注"/>
+<string id="6024" text="椭圆"/>
+<string id="6025" text="创建椭圆标注"/>
+<string id="6026" text="多边形"/>
+<string id="6027" text="创建多边形标注"/>
+<string id="6028" text="云形"/>
+<string id="6029" text="创建云形标注"/>
+<string id="6030" text="多线条"/>
+<string id="6031" text="创建多线条标注"/>
+<string id="6032" text="铅笔"/>
+<string id="6033" text="在当前页画图"/>
+<string id="6034" text="擦铅笔"/>
+<string id="6035" text="去除铅笔画图路径"/>
+<string id="8576" text="高亮"/>
+<string id="8577" text="高亮注释"/>
+<string id="8578" text="高亮注释"/>
+<string id="8579" text="高亮注释"/>
+<string id="8580" text="高亮注释"/>
+<string id="8581" text="下划线"/>
+<string id="8582" text="下划线注释"/>
+<string id="8583" text="下划线注释"/>
+<string id="8584" text="下划线注释"/>
+<string id="8585" text="下划线注释"/>
+<string id="8586" text="删除线"/>
+<string id="8587" text="删除线注释"/>
+<string id="8588" text="删除线注释"/>
+<string id="8589" text="删除线注释"/>
+<string id="8590" text="删除线注释"/>
+<string id="8600" text="波浪线注释"/>
+<string id="8601" text="波浪线注释"/>
+<string id="8602" text="波浪线注释"/>
+<string id="8603" text="波浪线注释"/>
+<string id="8604" text="波浪线注释"/>
+<string id="8605" text="文本注释"/>
+<string id="8606" text="文本注释"/>
+<string id="8607" text="高亮"/>
+<string id="8608" text="创建高亮标注"/>
+<string id="8609" text="下划线"/>
+<string id="8610" text="创建下划线标注"/>
+<string id="8611" text="删除线"/>
+<string id="8612" text="创建删除线标注"/>
+<string id="8613" text="波浪线"/>
+<string id="8614" text="创建波浪线标注"/>
+<string id="8615" text="文本"/>
+<string id="8616" text="创建文本标注"/>
+<string id="9000" text="自由文本工具"/>
+<string id="9001" text="请在0-32之间输入."/>
+<string id="9002" text="请在%.2f-%.2f之间输入."/>
+<string id="10002" text="长度不能设为空!"/>
+<string id="10003" text="间隔不能设为空!"/>
+<string id="10004" text="请选择相应项!"/>
+<string id="10005" text="确认删除相应的样式?"/>
+<string id="10006" text="错误"/>
+<string id="10007" text="确认"/>
+<string id="10008" text="长度"/>
+<string id="10009" text="间隔"/>
+<string id="10010" text="注释"/>
+<string id="10011" text="标注"/>
+<string id="10012" text=" 属性"/>
+<string id="10013" text="文本"/>
+<string id="10014" text="线条"/>
+<string id="10015" text="空文本"/>
+<string id="10016" text="线条"/>
+<string id="10017" text="正方形"/>
+<string id="10018" text="圆"/>
+<string id="10019" text="多边形"/>
+<string id="10020" text="多线形"/>
+<string id="10021" text="高亮"/>
+<string id="10022" text="下划线"/>
+<string id="10023" text="波浪线"/>
+<string id="10024" text="删除线"/>
+<string id="10025" text="图章"/>
+<string id="10026" text="符号"/>
+<string id="10027" text="墨水"/>
+<string id="10028" text="弹出"/>
+<string id="10029" text="附件"/>
+<string id="10030" text="声音"/>
+<string id="10031" text="影片"/>
+<string id="10032" text="小部件"/>
+<string id="10033" text="屏幕"/>
+<string id="10034" text="打印标记"/>
+<string id="10035" text="网络陷阱"/>
+<string id="10036" text="水印"/>
+<string id="10037" text="3D"/>
+<string id="10038" text="注释"/>
+<string id="10039" text="链接"/>
+<string id="10040" text="文本盒"/>
+<string id="10041" text="线条"/>
+<string id="10042" text="矩形"/>
+<string id="10043" text="椭圆"/>
+<string id="10044" text="多边形"/>
+<string id="10045" text="多线形"/>
+<string id="10046" text="高亮"/>
+<string id="10047" text="下划线"/>
+<string id="10048" text="下划线"/>
+<string id="10049" text="删去"/>
+<string id="10050" text="图章"/>
+<string id="10051" text="内嵌文本"/>
+<string id="10052" text="铅笔"/>
+<string id="10053" text="弹出"/>
+<string id="10054" text="附件"/>
+<string id="10055" text="声音"/>
+<string id="10056" text="影片"/>
+<string id="10057" text="按钮"/>
+<string id="10058" text="复选框"/>
+<string id="10059" text="单选框"/>
+<string id="10060" text="组合框"/>
+<string id="10061" text="列表框"/>
+<string id="10062" text="文本"/>
+<string id="10063" text="小部件"/>
+<string id="10064" text="多媒体"/>
+<string id="10065" text="打印标记"/>
+<string id="10066" text="网络陷阱"/>
+<string id="10067" text="水印"/>
+<string id="10068" text="3D"/>
+<string id="10069" text="签名"/>
+<string id="10070" text="实线"/>
+<string id="10071" text="虚线"/>
+<string id="10072" text="斜面"/>
+<string id="10073" text="插入"/>
+<string id="10074" text="下划线"/>
+<string id="10075" text="云形"/>
+<string id="10076" text="虚线 1\n虚线 2\n虚线 3\n虚线 4\n虚线 5\n虚线 6\n自定义 ..."/>
+<string id="10077" text="云形 1\n云形 2"/>
+<string id="10078" text="虚线样式(&amp;p):"/>
+<string id="10079" text="云形样式(&amp;p):"/>
+<string id="10080" text="锁定注释(&amp;L)"/>
+<string id="10081" text="关闭(&amp;C)"/>
+<string id="10082" text="审阅历史"/>
+<string id="10083" text="迁移历史"/>
+<string id="10084" text="无\n打开\n关闭\n打开 (翻转)\n关闭 (翻转)\n按钮\n菱形\n圆\n正方形\n斜线"/>
+<string id="10085" text="(不一样)"/>
+<string id="10095" text="注释"/>
+<string id="10096" text="自由文本"/>
+<string id="10097" text="线条"/>
+<string id="10098" text="矩形"/>
+<string id="10099" text="椭圆"/>
+<string id="10100" text="多边形"/>
+<string id="10101" text="多线形"/>
+<string id="10102" text="高亮"/>
+<string id="10103" text="下划线"/>
+<string id="10104" text="下划线"/>
+<string id="10105" text="删去"/>
+<string id="10106" text="图章"/>
+<string id="10107" text="内嵌文本"/>
+<string id="10108" text="铅笔"/>
+<string id="10109" text="文件附件"/>
+<string id="10110" text="声音附件"/>
+<string id="10111" text="标注"/>
+<string id="10112" text="没有颜色"/>
+<string id="10113" text="其它颜色 ..."/>
+<string id="10114" text="注释选择工具"/>
+<string id="10115" text="注释选择工具"/>
+<string id="10116" text="选择任何注释"/>
+<string id="10117" text="矩形链接"/>
+<string id="10118" text="四边形链接"/>
+<string id="10119" text="矩形链接"/>
+<string id="10120" text="创建矩形链接注释"/>
+<string id="10121" text="四边形链接"/>
+<string id="10122" text="创建四边形链接注释"/>
+<string id="10123" text="无"/>
+<string id="10124" text="翻转"/>
+<string id="10125" text="轮廓"/>
+<string id="10126" text="插入"/>
+<string id="10127" text="在当前PDF文档列举所有指定位置.\n这将需要几分钟,请等待 ..."/>
+<string id="10128" text="信息"/>
+<string id="10129" text="外观"/>
+<string id="10130" text="常规"/>
+<string id="10131" text="审阅历史"/>
+<string id="16640" text="点击此处获得更多!\n点击这里"/>
+<string id="32773" text="感谢订购 Foxit 软件产品!\n定购"/>
+<string id="32774" text="访问 Foxit 软件主页."/>
+<string id="32775" text="从 Foxit 软件网站上获得支持."/>
+<string id="32776" text="显示 PDF 文档属性\n属性"/>
+<string id="32777" text="第一页\n第一页"/>
+<string id="32778" text="上一页\n上一页"/>
+<string id="32779" text="下一页\n下一页"/>
+<string id="32780" text="最后一页\n最后一页"/>
+<string id="32782" text="显示/隐藏书签\n书签"/>
+<string id="32783" text="全屏\n全屏"/>
+<string id="32784" text="手形工具\n手形"/>
+<string id="32785" text="缩小工具\n缩小"/>
+<string id="32786" text="放大工具\n放大"/>
+<string id="32787" text="放大\n 放大"/>
+<string id="32788" text="缩小\n缩小"/>
+<string id="32789" text="缩放到\n缩放到"/>
+<string id="32790" text="实际大小\n实际大小"/>
+<string id="32791" text="适合页面\n适合页面 "/>
+<string id="32792" text="适合宽度\n 适合宽度 "/>
+<string id="32793" text="文本查看器\n文本查看器"/>
+<string id="32795" text="关闭所有文档\n关闭所有"/>
+<string id="32796" text="文本查看器\n文本查看器"/>
+<string id="32802" text="改变文档字体\n字体"/>
+<string id="32862" text="用其它的文件名保存当前文档\n另存为"/>
+<string id="32898" text="显示或隐藏菜单栏\n停靠菜单栏"/>
+<string id="32925" text="单页\n单页"/>
+<string id="32926" text="连续\n连续"/>
+<string id="32932" text="用其他的文件名保存当前文档\n另存为"/>
+<string id="32935" text="顺时针旋转\n顺时针旋转"/>
+<string id="32938" text="对开\n对开"/>
+<string id="32939" text="连续-对开\n连续-对开"/>
+<string id="32941" text="逆时针旋转\n逆时针旋转"/>
+<string id="32942" text="反向\n反向"/>
+<string id="32977" text="文本选择工具\n文本选择"/>
+<string id="32985" text="选项\n选项"/>
+<string id="32987" text="快照工具\n快照"/>
+<string id="33060" text="粗体\n粗体"/>
+<string id="33061" text="斜体\n斜体"/>
+<string id="33064" text="文本查看器参数设置\n参数设置"/>
+<string id="33066" text="文本字体Text Font\n字体"/>
+<string id="33069" text="颜色\n颜色"/>
+<string id="33071" text="PDF 字体\nPDF字体"/>
+<string id="33097" text="上一视图\n上一视图"/>
+<string id="33098" text="下一视图\n下一视图"/>
+<string id="33124" text="Highlight\nHighlight"/>
+<string id="57344" text="Foxit Reader"/>
+<string id="57345" text="准备就绪"/>
+<string id="57600" text="新建文档\n新建"/>
+<string id="57601" text="打开已存在的文档\n打开"/>
+<string id="57602" text="关闭当前文档\n关闭"/>
+<string id="57603" text="保存文档\n保存"/>
+<string id="57604" text="用其它文件名保存当前文档\n另存为"/>
+<string id="57605" text="改变打印选项\n页面设置"/>
+<string id="57606" text="改变打印机和打印参数\n打印设置"/>
+<string id="57607" text="打印当前文档\n打印"/>
+<string id="57609" text="显示全部页\n打印预览"/>
+<string id="57616" text="打开此文档"/>
+<string id="57617" text="打开此文档"/>
+<string id="57618" text="打开此文c"/>
+<string id="57619" text="打开此文档"/>
+<string id="57620" text="打开此文档"/>
+<string id="57621" text="打开此文档"/>
+<string id="57622" text="打开此文档"/>
+<string id="57623" text="打开此文档"/>
+<string id="57624" text="打开此文档"/>
+<string id="57625" text="打开此文档"/>
+<string id="57626" text="打开此文档"/>
+<string id="57627" text="打开此文档"/>
+<string id="57628" text="打开此文档"/>
+<string id="57629" text="打开此文档"/>
+<string id="57630" text="打开此文档"/>
+<string id="57631" text="打开此文档"/>
+<string id="57632" text="删除所选\n删除"/>
+<string id="57633" text="删除所有\n删除所有"/>
+<string id="57634" text="复制所选内容并放入剪贴板\n复制"/>
+<string id="57635" text="剪切所选内容并放入剪贴板\n剪切"/>
+<string id="57636" text="查找指定文本\n查看"/>
+<string id="57637" text="插入剪切板内容\n粘贴"/>
+<string id="57640" text="重复最后操作\n重复"/>
+<string id="57641" text="文本替换\n替换"/>
+<string id="57642" text="选择整个文本\n全选"/>
+<string id="57643" text="撤消最后操作\n撤消"/>
+<string id="57644" text="重做被撤消的上一操作\n重做"/>
+<string id="57648" text="为另一窗口打开当前文档\n新窗口"/>
+<string id="57649" text="在窗口底部排列图标\n排列图标"/>
+<string id="57650" text="重排窗口使之层叠\n层叠窗口"/>
+<string id="57651" text="将窗口排为重叠的平铺形式\n平铺窗口"/>
+<string id="57652" text="将窗口排为不重叠的平铺形式\n平铺窗口"/>
+<string id="57653" text="拆分当前窗体\n拆分"/>
+<string id="57664" text="显示程序信息，版本号和版权信息\n 关于 "/>
+<string id="57665" text="退出程序并提示保存文档\n退出  "/>
+<string id="57680" text="切换到下一视窗框\n下一视窗框"/>
+<string id="57681" text="切换到前一视窗框\n前一视窗框"/>
+<string id="59136" text="EXT"/>
+<string id="59137" text="CAP"/>
+<string id="59138" text="NUM"/>
+<string id="59139" text="SCRL"/>
+<string id="59140" text="OVR"/>
+<string id="59141" text="REC"/>
+<string id="59392" text="显示或隐藏工具栏\n切换工具栏"/>
+<string id="59393" text="显示或隐藏状态栏\n切换状态栏"/>
+<string id="61184" text="改变窗口大小"/>
+<string id="61185" text="改变窗口位置"/>
+<string id="61186" text="最小化到图标"/>
+<string id="61187" text="扩大窗口到最大化"/>
+<string id="61188" text="切换到下一个文档窗口"/>
+<string id="61189" text="切换到上一个文档窗口"/>
+<string id="61190" text="关闭当前打开的窗口并提示保存文档"/>
+<string id="61202" text="还原窗口到标准大小"/>
+<string id="61203" text="激活任务列表"/>
+<string id="61215" text="激活该窗口"/>
+<string id="61440" text="打开"/>
+<string id="61441" text="另存为"/>
+<string id="61442" text="所有文件 (*.*)"/>
+<string id="61443" text="未命名"/>
+<string id="61445" text="关闭打印预览模式\n取消预览"/>
+</Strings>
+</Reader>

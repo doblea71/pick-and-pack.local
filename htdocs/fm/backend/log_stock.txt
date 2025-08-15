@@ -1,0 +1,515 @@
+adentro
+cantidad : 32
+operacion : RESTA
+SELECT cantidad FROM stock_productos_76411911 WHERE upper(referencia) = '263' AND codubicacion = '1'
+
+adentro
+cantidad : 32
+operacion : RESTA
+SELECT cantidad FROM stock_productos_76411911 WHERE upper(referencia) = '263' AND codubicacion = '1'
+
+adentro
+cantidad : 32
+operacion : RESTA
+SELECT cantidad FROM stock_productos_76411911 WHERE upper(referencia) = '263' AND codubicacion = '1'
+
+adentro
+cantidad : 32
+operacion : RESTA
+SELECT cantidad FROM stock_productos_76411911 WHERE upper(referencia) = '263' AND codubicacion = '1'
+
+adentro
+cantidad : 1
+operacion : RESTA
+SELECT cantidad FROM stock_productos_76411911 WHERE upper(referencia) = 'A008' AND codubicacion = '1'
+1
+UPDATE stock_productos_76411911 SET 
+                cantidad = '48'
+                WHERE upper(referencia) = 'A008' AND codubicacion = '1'
+            
+adentro
+cantidad : 1
+operacion : RESTA
+SELECT cantidad FROM stock_productos_76411911 WHERE upper(referencia) = 'A008' AND codubicacion = '1'
+1
+UPDATE stock_productos_76411911 SET 
+                cantidad = '47'
+                WHERE upper(referencia) = 'A008' AND codubicacion = '1'
+            
+adentro
+cantidad : 5
+operacion : RESTA
+SELECT cantidad FROM stock_productos_76411911 WHERE upper(referencia) = 'TN0230' AND codubicacion = '1'
+1
+UPDATE stock_productos_76411911 SET 
+                cantidad = '95'
+                WHERE upper(referencia) = 'TN0230' AND codubicacion = '1'
+            
+adentro
+cantidad : 50
+operacion : RESTA
+SELECT cantidad FROM stock_productos_76411911 WHERE upper(referencia) = 'OPC32' AND codubicacion = '1'
+1
+UPDATE stock_productos_76411911 SET 
+                cantidad = '950'
+                WHERE upper(referencia) = 'OPC32' AND codubicacion = '1'
+            
+adentro
+cantidad : 1
+operacion : RESTA
+SELECT cantidad FROM stock_productos_76411911 WHERE upper(referencia) = '263' AND codubicacion = '1'
+
+INSERT INTO stock_productos_76411911 (
+                referencia, codubicacion, cantidad 
+                ) VALUES ( '263', '1', '0' )
+            
+adentro
+cantidad : 1
+operacion : RESTA
+SELECT cantidad FROM stock_productos_76411911 WHERE upper(referencia) = '263' AND codubicacion = '1'
+1
+UPDATE stock_productos_76411911 SET 
+                cantidad = '0'
+                WHERE upper(referencia) = '263' AND codubicacion = '1'
+            
+adentro
+cantidad : 5
+operacion : RESTA
+SELECT cantidad FROM stock_productos_76411911 WHERE upper(referencia) = 'TN0230' AND codubicacion = '1'
+1
+UPDATE stock_productos_76411911 SET 
+                cantidad = '90'
+                WHERE upper(referencia) = 'TN0230' AND codubicacion = '1'
+            
+adentro
+cantidad : 2.5
+operacion : RESTA
+SELECT cantidad FROM stock_productos_76411911 WHERE upper(referencia) = '264' AND codubicacion = '1'
+
+INSERT INTO stock_productos_76411911 (
+                referencia, codubicacion, cantidad 
+                ) VALUES ( '264', '1', '0' )
+            
+adentro
+cantidad : 2.5
+operacion : RESTA
+SELECT cantidad FROM stock_productos_76411911 WHERE upper(referencia) = '264' AND codubicacion = '1'
+1
+UPDATE stock_productos_76411911 SET 
+                cantidad = '0'
+                WHERE upper(referencia) = '264' AND codubicacion = '1'
+            
+adentro
+cantidad : 5
+operacion : RESTA
+SELECT cantidad FROM stock_productos_76411911 WHERE upper(referencia) = '263' AND codubicacion = '1'
+1
+UPDATE stock_productos_76411911 SET 
+                cantidad = '0'
+                WHERE upper(referencia) = '263' AND codubicacion = '1'
+            
+adentro
+cantidad : 5
+operacion : RESTA
+SELECT cantidad FROM stock_productos_76411911 WHERE upper(referencia) = '263' AND codubicacion = '1'
+1
+UPDATE stock_productos_76411911 SET 
+                cantidad = '0'
+                WHERE upper(referencia) = '263' AND codubicacion = '1'
+            
+adentro
+cantidad : 2.5
+operacion : RESTA
+SELECT cantidad FROM stock_productos_76411911 WHERE upper(referencia) = '264' AND codubicacion = '1'
+1
+UPDATE stock_productos_76411911 SET 
+                cantidad = '0'
+                WHERE upper(referencia) = '264' AND codubicacion = '1'
+            
+adentro
+cantidad : 2.5
+operacion : RESTA
+SELECT cantidad FROM stock_productos_76411911 WHERE upper(referencia) = 'ASK08302' AND codubicacion = '1'
+
+INSERT INTO stock_productos_76411911 (
+                referencia, codubicacion, cantidad 
+                ) VALUES ( 'ASK08302', '1', '0' )
+            
+adentro
+cantidad : 2.5
+operacion : RESTA
+SELECT cantidad FROM stock_productos_76411911 WHERE upper(referencia) = 'ASK08302' AND codubicacion = '1'
+1
+UPDATE stock_productos_76411911 SET 
+                cantidad = '0'
+                WHERE upper(referencia) = 'ASK08302' AND codubicacion = '1'
+            
+adentro
+cantidad : 2.5
+operacion : RESTA
+SELECT cantidad FROM stock_productos_76411911 WHERE upper(referencia) = 'OPC32' AND codubicacion = '1'
+1
+UPDATE stock_productos_76411911 SET 
+                cantidad = '947.5'
+                WHERE upper(referencia) = 'OPC32' AND codubicacion = '1'
+            
+adentro
+cantidad : 1
+operacion : RESTA
+SELECT cantidad FROM stock_productos_76411911 WHERE upper(referencia) = '263' AND codubicacion = '1'
+1
+UPDATE stock_productos_76411911 SET 
+                cantidad = '0'
+                WHERE upper(referencia) = '263' AND codubicacion = '1'
+            
+adentro
+cantidad : 1.00
+operacion : RESTA
+SELECT cantidad FROM stock_productos_76411911 WHERE upper(referencia) = 'OPC32' AND codubicacion = '1'
+1
+UPDATE stock_productos_76411911 SET 
+                cantidad = '946.5'
+                WHERE upper(referencia) = 'OPC32' AND codubicacion = '1'
+            
+adentro
+cantidad : 1.00
+operacion : RESTA
+SELECT cantidad FROM stock_productos_76411911 WHERE upper(referencia) = 'OPC32' AND codubicacion = '1'
+1
+UPDATE stock_productos_76411911 SET 
+                cantidad = '945.5'
+                WHERE upper(referencia) = 'OPC32' AND codubicacion = '1'
+            
+adentro
+cantidad : 1.00
+operacion : RESTA
+SELECT cantidad FROM stock_productos_76411911 WHERE upper(referencia) = 'OPC32' AND codubicacion = '1'
+1
+UPDATE stock_productos_76411911 SET 
+                cantidad = '944.5'
+                WHERE upper(referencia) = 'OPC32' AND codubicacion = '1'
+            
+adentro
+cantidad : 1.00
+operacion : RESTA
+SELECT cantidad FROM stock_productos_76411911 WHERE upper(referencia) = '0025' AND codubicacion = '1'
+1
+UPDATE stock_productos_76411911 SET 
+                cantidad = '399'
+                WHERE upper(referencia) = '0025' AND codubicacion = '1'
+            
+adentro
+cantidad : 2
+operacion : RESTA
+SELECT cantidad FROM stock_productos_76411911 WHERE upper(referencia) = '263' AND codubicacion = '1'
+1
+UPDATE stock_productos_76411911 SET 
+                cantidad = '0'
+                WHERE upper(referencia) = '263' AND codubicacion = '1'
+            
+adentro
+cantidad : 1
+operacion : RESTA
+SELECT cantidad FROM stock_productos_76411911 WHERE upper(referencia) = '263' AND codubicacion = '1'
+1
+UPDATE stock_productos_76411911 SET 
+                cantidad = '0'
+                WHERE upper(referencia) = '263' AND codubicacion = '1'
+            
+adentro
+cantidad : 1
+operacion : RESTA
+SELECT cantidad FROM stock_productos_76411911 WHERE upper(referencia) = '263' AND codubicacion = '1'
+1
+UPDATE stock_productos_76411911 SET 
+                cantidad = '0'
+                WHERE upper(referencia) = '263' AND codubicacion = '1'
+            
+adentro
+cantidad : 1.00
+operacion : RESTA
+SELECT cantidad FROM stock_productos_76411911 WHERE upper(referencia) = '263' AND codubicacion = '1'
+1
+UPDATE stock_productos_76411911 SET 
+                cantidad = '0'
+                WHERE upper(referencia) = '263' AND codubicacion = '1'
+            
+adentro
+cantidad : 2
+operacion : RESTA
+SELECT cantidad FROM stock_productos_76411911 WHERE upper(referencia) = '263' AND codubicacion = '1'
+1
+UPDATE stock_productos_76411911 SET 
+                cantidad = '0'
+                WHERE upper(referencia) = '263' AND codubicacion = '1'
+            
+adentro
+cantidad : 1
+operacion : RESTA
+SELECT cantidad FROM stock_productos_76411911 WHERE upper(referencia) = '263' AND codubicacion = '1'
+1
+UPDATE stock_productos_76411911 SET 
+                cantidad = '0'
+                WHERE upper(referencia) = '263' AND codubicacion = '1'
+            
+adentro
+cantidad : 2
+operacion : RESTA
+SELECT cantidad FROM stock_productos_76411911 WHERE upper(referencia) = '263' AND codubicacion = '1'
+1
+UPDATE stock_productos_76411911 SET 
+                cantidad = '0'
+                WHERE upper(referencia) = '263' AND codubicacion = '1'
+            
+adentro
+cantidad : 1
+operacion : RESTA
+SELECT cantidad FROM stock_productos_76411911 WHERE upper(referencia) = '263' AND codubicacion = '1'
+1
+UPDATE stock_productos_76411911 SET 
+                cantidad = '0'
+                WHERE upper(referencia) = '263' AND codubicacion = '1'
+            
+adentro
+cantidad : 1
+operacion : RESTA
+SELECT cantidad FROM stock_productos_76411911 WHERE upper(referencia) = '263' AND codubicacion = '1'
+1
+UPDATE stock_productos_76411911 SET 
+                cantidad = '0'
+                WHERE upper(referencia) = '263' AND codubicacion = '1'
+            
+adentro
+cantidad : 2
+operacion : RESTA
+SELECT cantidad FROM stock_productos_76411911 WHERE upper(referencia) = '263' AND codubicacion = '1'
+1
+UPDATE stock_productos_76411911 SET 
+                cantidad = '0'
+                WHERE upper(referencia) = '263' AND codubicacion = '1'
+            
+adentro
+cantidad : 1
+operacion : RESTA
+SELECT cantidad FROM stock_productos_76411911 WHERE upper(referencia) = '263' AND codubicacion = '1'
+1
+UPDATE stock_productos_76411911 SET 
+                cantidad = '0'
+                WHERE upper(referencia) = '263' AND codubicacion = '1'
+            
+adentro
+cantidad : 2
+operacion : RESTA
+SELECT cantidad FROM stock_productos_76411911 WHERE upper(referencia) = '263' AND codubicacion = '1'
+1
+UPDATE stock_productos_76411911 SET 
+                cantidad = '0'
+                WHERE upper(referencia) = '263' AND codubicacion = '1'
+            
+adentro
+cantidad : 1
+operacion : RESTA
+SELECT cantidad FROM stock_productos_76411911 WHERE upper(referencia) = '263' AND codubicacion = '1'
+1
+UPDATE stock_productos_76411911 SET 
+                cantidad = '0'
+                WHERE upper(referencia) = '263' AND codubicacion = '1'
+            
+adentro
+cantidad : 2
+operacion : RESTA
+SELECT cantidad FROM stock_productos_76411911 WHERE upper(referencia) = '263' AND codubicacion = '1'
+1
+UPDATE stock_productos_76411911 SET 
+                cantidad = '0'
+                WHERE upper(referencia) = '263' AND codubicacion = '1'
+            
+adentro
+cantidad : 1
+operacion : RESTA
+SELECT cantidad FROM stock_productos_76411911 WHERE upper(referencia) = '263' AND codubicacion = '1'
+1
+UPDATE stock_productos_76411911 SET 
+                cantidad = '0'
+                WHERE upper(referencia) = '263' AND codubicacion = '1'
+            
+adentro
+cantidad : 2
+operacion : RESTA
+SELECT cantidad FROM stock_productos_76411911 WHERE upper(referencia) = '263' AND codubicacion = '1'
+1
+UPDATE stock_productos_76411911 SET 
+                cantidad = '0'
+                WHERE upper(referencia) = '263' AND codubicacion = '1'
+            
+adentro
+cantidad : 1
+operacion : RESTA
+SELECT cantidad FROM stock_productos_76411911 WHERE upper(referencia) = '263' AND codubicacion = '1'
+1
+UPDATE stock_productos_76411911 SET 
+                cantidad = '0'
+                WHERE upper(referencia) = '263' AND codubicacion = '1'
+            
+adentro
+cantidad : 2
+operacion : RESTA
+SELECT cantidad FROM stock_productos_76411911 WHERE upper(referencia) = '263' AND codubicacion = '1'
+1
+UPDATE stock_productos_76411911 SET 
+                cantidad = '0'
+                WHERE upper(referencia) = '263' AND codubicacion = '1'
+            
+adentro
+cantidad : 1
+operacion : RESTA
+SELECT cantidad FROM stock_productos_76411911 WHERE upper(referencia) = '263' AND codubicacion = '1'
+1
+UPDATE stock_productos_76411911 SET 
+                cantidad = '0'
+                WHERE upper(referencia) = '263' AND codubicacion = '1'
+            
+adentro
+cantidad : 2
+operacion : RESTA
+SELECT cantidad FROM stock_productos_76411911 WHERE upper(referencia) = '263' AND codubicacion = '1'
+1
+UPDATE stock_productos_76411911 SET 
+                cantidad = '0'
+                WHERE upper(referencia) = '263' AND codubicacion = '1'
+            
+adentro
+cantidad : 1
+operacion : RESTA
+SELECT cantidad FROM stock_productos_76411911 WHERE upper(referencia) = '263' AND codubicacion = '1'
+1
+UPDATE stock_productos_76411911 SET 
+                cantidad = '0'
+                WHERE upper(referencia) = '263' AND codubicacion = '1'
+            
+adentro
+cantidad : 2
+operacion : RESTA
+SELECT cantidad FROM stock_productos_76411911 WHERE upper(referencia) = '263' AND codubicacion = '1'
+1
+UPDATE stock_productos_76411911 SET 
+                cantidad = '0'
+                WHERE upper(referencia) = '263' AND codubicacion = '1'
+            
+adentro
+cantidad : 1
+operacion : RESTA
+SELECT cantidad FROM stock_productos_76411911 WHERE upper(referencia) = '263' AND codubicacion = '1'
+1
+UPDATE stock_productos_76411911 SET 
+                cantidad = '0'
+                WHERE upper(referencia) = '263' AND codubicacion = '1'
+            
+adentro
+cantidad : 2
+operacion : RESTA
+SELECT cantidad FROM stock_productos_76411911 WHERE upper(referencia) = '263' AND codubicacion = '1'
+1
+UPDATE stock_productos_76411911 SET 
+                cantidad = '0'
+                WHERE upper(referencia) = '263' AND codubicacion = '1'
+            
+adentro
+cantidad : 2
+operacion : RESTA
+SELECT cantidad FROM stock_productos_76411911 WHERE upper(referencia) = '263' AND codubicacion = '1'
+1
+UPDATE stock_productos_76411911 SET 
+                cantidad = '0'
+                WHERE upper(referencia) = '263' AND codubicacion = '1'
+            
+adentro
+cantidad : 1
+operacion : RESTA
+SELECT cantidad FROM stock_productos_76411911 WHERE upper(referencia) = '263' AND codubicacion = '1'
+1
+UPDATE stock_productos_76411911 SET 
+                cantidad = '0'
+                WHERE upper(referencia) = '263' AND codubicacion = '1'
+            
+adentro
+cantidad : 2
+operacion : RESTA
+SELECT cantidad FROM stock_productos_76411911 WHERE upper(referencia) = '263' AND codubicacion = '1'
+1
+UPDATE stock_productos_76411911 SET 
+                cantidad = '0'
+                WHERE upper(referencia) = '263' AND codubicacion = '1'
+            
+adentro
+cantidad : 1
+operacion : RESTA
+SELECT cantidad FROM stock_productos_76411911 WHERE upper(referencia) = '263' AND codubicacion = '1'
+1
+UPDATE stock_productos_76411911 SET 
+                cantidad = '0'
+                WHERE upper(referencia) = '263' AND codubicacion = '1'
+            
+adentro
+cantidad : 1
+operacion : RESTA
+SELECT cantidad FROM stock_productos_76411911 WHERE upper(referencia) = '263' AND codubicacion = '1'
+1
+UPDATE stock_productos_76411911 SET 
+                cantidad = '0'
+                WHERE upper(referencia) = '263' AND codubicacion = '1'
+            
+adentro
+cantidad : 2
+operacion : RESTA
+SELECT cantidad FROM stock_productos_76411911 WHERE upper(referencia) = '263' AND codubicacion = '1'
+1
+UPDATE stock_productos_76411911 SET 
+                cantidad = '0'
+                WHERE upper(referencia) = '263' AND codubicacion = '1'
+            
+adentro
+cantidad : 1
+operacion : RESTA
+SELECT cantidad FROM stock_productos_76411911 WHERE upper(referencia) = '263' AND codubicacion = '1'
+1
+UPDATE stock_productos_76411911 SET 
+                cantidad = '0'
+                WHERE upper(referencia) = '263' AND codubicacion = '1'
+            
+adentro
+cantidad : 2
+operacion : RESTA
+SELECT cantidad FROM stock_productos_76411911 WHERE upper(referencia) = '263' AND codubicacion = '1'
+1
+UPDATE stock_productos_76411911 SET 
+                cantidad = '0'
+                WHERE upper(referencia) = '263' AND codubicacion = '1'
+            
+adentro
+cantidad : 1
+operacion : RESTA
+SELECT cantidad FROM stock_productos_76411911 WHERE upper(referencia) = '263' AND codubicacion = '1'
+1
+UPDATE stock_productos_76411911 SET 
+                cantidad = '0'
+                WHERE upper(referencia) = '263' AND codubicacion = '1'
+            
+adentro
+cantidad : 2
+operacion : RESTA
+SELECT cantidad FROM stock_productos_76411911 WHERE upper(referencia) = '263' AND codubicacion = '1'
+1
+UPDATE stock_productos_76411911 SET 
+                cantidad = '0'
+                WHERE upper(referencia) = '263' AND codubicacion = '1'
+            
+adentro
+cantidad : 1.00
+operacion : RESTA
+SELECT cantidad FROM stock_productos_76411911 WHERE upper(referencia) = '263' AND codubicacion = '1'
+1
+UPDATE stock_productos_76411911 SET 
+                cantidad = '0'
+                WHERE upper(referencia) = '263' AND codubicacion = '1'
+            

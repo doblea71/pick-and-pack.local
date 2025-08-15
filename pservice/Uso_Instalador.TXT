@@ -1,0 +1,52 @@
+
+Características del Instalador:
+
+1- Instalación Completa en 1 Paso:
+
+Descarga automática de dependencias (NSSM)
+Configura estructura de carpetas
+Crea el script de servicio
+Instala y configura el servicio Windows
+
+2- Componentes Instalados:
+
+text
+C:\PrtWrk\PRT1
+├── scripts\PrintService.ps1     # Script principal
+├── procesados                   # Archivos impresos
+├── temp                         # Temporales
+├── nssm                         # Gestor de servicios
+├── print-service.log            # Log de operación
+└── install.log                  # Log de instalación
+
+3- Configuración Automática:
+
+Permisos de carpeta para todos los usuarios
+Servicio configurado para reinicio automático
+Rotación de logs diaria
+Acceso directo en escritorio
+
+4- Requisitos del Sistema:
+
+Windows 7 SP1 o superior
+PowerShell 5.1+ (automático en Windows 10/11)
+Conexión a internet para descargar NSSM
+
+5- Instrucciones de Uso
+
+Guarde el script como InstaladorServicio.ps1
+Ejecute como administrador:
+
+	powershell
+	# Ejecución básica
+	.\InstaladorServicio.ps1
+
+	# Personalizar parámetros
+	.\InstaladorServicio.ps1 -printerName "MiImpresora" -folderBase "D:\Impresion"
+
+El instalador hará todo automáticamente
+Los archivos a imprimir se colocan en C:\PrtWrk\PRT1
+
+
+
+

@@ -1,0 +1,10 @@
+select a.rut, fact_ant - pagos + ajustes as saldo, b.saldo as saldoivr, b.saldo - (fact_ant - pagos + ajustes) diferencia 
+from hfc.vf_saldos a, hfc.x_clte_ivr b 
+where a.rut = b.rut and v14=1 
+and a.ano =2010 and a.periodo = 9  and a.ciclo = 20 and a.fechaproceso = to_date('17-09-2010','DD-MM-YYYY') and a.version = 1 
+and a.rut in ( select rut from hfc.vf_servicios where a.ano =2010 and a.periodo = 9  and a.ciclo = 20 and a.fechaproceso = to_date('17-09-2010','DD-MM-YYYY') and a.version = 1)
+and a.rut  not in ( 
+select rut 
+from hfc.vf_repactaciones 
+where a.ano =2010 and a.periodo = 9  and a.ciclo = 20 and a.fechaproceso = to_date('17-09-2010','DD-MM-YYYY') and a.version = 1) 
+and fact_ant - pagos + ajustes  > 0

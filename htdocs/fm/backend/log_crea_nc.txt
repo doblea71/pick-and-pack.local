@@ -1,0 +1,475 @@
+NombreFolio : 
+NombreFolio : 
+Inicio : 
+Inicio : 
+NombreFolio : 
+Inicio : 
+query_folios :  SELECT * 
+				FROM  sii_folios 
+				WHERE rut_emi='77196709-4' 
+				AND   loc_emi='1'
+				AND   tipodte=61
+				AND   ambiente=
+				AND   1 BETWEEN inicio AND fin
+		
+NombreFolio : 
+Inicio : 
+query_folios :  SELECT * 
+				FROM  sii_folios 
+				WHERE rut_emi='77196709-4' 
+				AND   loc_emi='1'
+				AND   tipodte=61
+				AND   ambiente=1
+				AND   1 BETWEEN inicio AND fin
+		
+NombreFolio : /home/facture1/fmas/77196709-4/pfx/FoliosSII7719670961120254141138.xml
+Inicio : 
+query_folios :  SELECT * 
+				FROM  sii_folios 
+				WHERE rut_emi='77196709-4' 
+				AND   loc_emi='1'
+				AND   tipodte=61
+				AND   ambiente=1
+				AND   1 BETWEEN inicio AND fin
+		
+NombreFolio : /home/facture1/fmas/77196709-4/pfx/FoliosSII7719670961120254141138.xml
+Inicio : 
+query_folios :  SELECT * 
+				FROM  sii_folios 
+				WHERE rut_emi='77196709-4' 
+				AND   loc_emi='1'
+				AND   tipodte=61
+				AND   ambiente=1
+				AND   1 BETWEEN inicio AND fin
+		
+NombreFolio : /home/facture1/fmas/77196709-4/pfx/FoliosSII7719670961120254141138.xml
+sqlNcredito : 
+			Select *, 
+				nc.codvendedor as codven
+			from ncred_77196709 as nc, clientes_77196709 as cl 
+			where 
+				nc.borrado=0 and 
+				nc.numdocimpreso=1 and 
+				nc.codcliente=cl.codcliente
+		
+codfactura : 3
+Razon_referencia : Nota de Credito
+codref : 0
+fecha_doc : 2025-04-14
+cliente nif : 76175824-1
+direccion : ANTUHUENU
+NombreFolio : /home/facture1/fmas/77196709-4/pfx/FoliosSII7719670961120254141138.xml
+Inicio : 
+query_folios :  SELECT * 
+				FROM  sii_folios 
+				WHERE rut_emi='77196709-4' 
+				AND   loc_emi='1'
+				AND   tipodte=61
+				AND   ambiente=1
+				AND   1 BETWEEN inicio AND fin
+		
+NombreFolio : /home/facture1/fmas/77196709-4/pfx/FoliosSII7719670961120254141138.xml
+sqlNcredito : 
+			Select *, 
+				nc.codvendedor as codven
+			from ncred_77196709 as nc, clientes_77196709 as cl 
+			where 
+				nc.borrado=0 and 
+				nc.numdocimpreso=1 and 
+				nc.codcliente=cl.codcliente
+		
+codfactura : 3
+Razon_referencia : Nota de Credito
+codref : 0
+fecha_doc : 2025-04-14
+cliente nif : 76175824-1
+direccion : ANTUHUENU
+NombreFolio : /home/facture1/fmas/77196709-4/pfx/FoliosSII7719670961120254141138.xml
+codarticulo : 781
+Inicio : 
+query_folios :  SELECT * 
+				FROM  sii_folios 
+				WHERE rut_emi='77196709-4' 
+				AND   loc_emi='1'
+				AND   tipodte=61
+				AND   ambiente=1
+				AND   1 BETWEEN inicio AND fin
+		
+NombreFolio : /home/facture1/fmas/77196709-4/pfx/FoliosSII7719670961120254141138.xml
+sqlNcredito : 
+			Select *, 
+				nc.codvendedor as codven
+			from ncred_77196709 as nc, clientes_77196709 as cl 
+			where 
+				nc.borrado=0 and 
+				nc.numdocimpreso=1 and 
+				nc.codcliente=cl.codcliente
+		
+codfactura : 3
+Razon_referencia : Nota de Credito
+codref : 0
+fecha_doc : 2025-04-14
+cliente nif : 76175824-1
+direccion : ANTUHUENU
+NombreFolio : /home/facture1/fmas/77196709-4/pfx/FoliosSII7719670961120254141138.xml
+codarticulo : 781
+Inicio : 
+query_folios :  SELECT * 
+				FROM  sii_folios 
+				WHERE rut_emi='77196709-4' 
+				AND   loc_emi='1'
+				AND   tipodte=61
+				AND   ambiente=1
+				AND   1 BETWEEN inicio AND fin
+		
+NombreFolio : /home/facture1/fmas/77196709-4/pfx/FoliosSII7719670961120254141138.xml
+sqlNcredito : 
+			Select *, 
+				nc.codvendedor as codven
+			from ncred_77196709 as nc, clientes_77196709 as cl 
+			where 
+				nc.borrado=0 and 
+				nc.numdocimpreso=1 and 
+				nc.codcliente=cl.codcliente
+		
+codfactura : 3
+Razon_referencia : Nota de Credito
+codref : 0
+fecha_doc : 2025-04-14
+cliente nif : 76175824-1
+direccion : ANTUHUENU
+NombreFolio : /home/facture1/fmas/77196709-4/pfx/FoliosSII7719670961120254141138.xml
+consulta2 : 
+			Select * 
+			from ncred_linea_77196709 
+			where 
+				coddoc=5
+			order by numlinea ASC
+		
+codarticulo : 781
+Inicio : 
+query_folios :  SELECT * 
+				FROM  sii_folios 
+				WHERE rut_emi='77196709-4' 
+				AND   loc_emi='1'
+				AND   tipodte=61
+				AND   ambiente=1
+				AND   1 BETWEEN inicio AND fin
+		
+NombreFolio : /home/facture1/fmas/77196709-4/pfx/FoliosSII7719670961120254141138.xml
+sqlNcredito : 
+			Select *, 
+				nc.codvendedor as codven
+			from ncred_77196709 as nc, clientes_77196709 as cl 
+			where 
+				nc.borrado=0 and 
+				nc.numdocimpreso=1 and 
+				nc.codcliente=cl.codcliente
+		
+codfactura : 3
+Razon_referencia : Nota de Credito
+codref : 0
+fecha_doc : 2025-04-14
+cliente nif : 76175824-1
+direccion : ANTUHUENU
+NombreFolio : /home/facture1/fmas/77196709-4/pfx/FoliosSII7719670961120254141138.xml
+consulta2 : 
+			Select * 
+			from ncred_linea_77196709 
+			where 
+				coddoc=5
+			order by numlinea ASC
+		
+codarticulo : 781
+Inicio : 
+query_folios :  SELECT * 
+				FROM  sii_folios 
+				WHERE rut_emi='77196709-4' 
+				AND   loc_emi='1'
+				AND   tipodte=61
+				AND   ambiente=1
+				AND   1 BETWEEN inicio AND fin
+		
+NombreFolio : /home/facture1/fmas/77196709-4/pfx/FoliosSII7719670961120254141138.xml
+sqlNcredito : 
+			Select *, 
+				nc.codvendedor as codven
+			from ncred_77196709 as nc, clientes_77196709 as cl 
+			where 
+				nc.borrado=0 and 
+				nc.numdocimpreso=1 and 
+				nc.codcliente=cl.codcliente
+		
+codfactura : 3
+Razon_referencia : Nota de Credito
+codref : 0
+fecha_doc : 2025-04-14
+cliente nif : 76175824-1
+direccion : ANTUHUENU
+NombreFolio : /home/facture1/fmas/77196709-4/pfx/FoliosSII7719670961120254141138.xml
+consulta2 : 
+			Select * 
+			from ncred_linea_77196709 
+			where 
+				coddoc=5
+			order by numlinea ASC
+		
+codarticulo : 781
+sel_articulos : SELECT * FROM articulos_77196709 WHERE codarticulo=781 
+descar : CANDADO 40MM UYUSTOOLS
+Inicio : 
+query_folios :  SELECT * 
+				FROM  sii_folios 
+				WHERE rut_emi='77196709-4' 
+				AND   loc_emi='1'
+				AND   tipodte=61
+				AND   ambiente=1
+				AND   1 BETWEEN inicio AND fin
+		
+NombreFolio : /home/facture1/fmas/77196709-4/pfx/FoliosSII7719670961120254141138.xml
+sqlNcredito : 
+			Select *, 
+				nc.codvendedor as codven
+			from ncred_77196709 as nc, clientes_77196709 as cl 
+			where 
+				nc.borrado=0 and 
+				nc.numdocimpreso=1 and 
+				nc.codcliente=cl.codcliente
+		
+codfactura : 3
+Razon_referencia : Nota de Credito
+codref : 0
+fecha_doc : 2025-04-14
+cliente nif : 76175824-1
+direccion : ANTUHUENU
+NombreFolio : /home/facture1/fmas/77196709-4/pfx/FoliosSII7719670961120254141138.xml
+consulta2 : 
+			Select * 
+			from ncred_linea_77196709 
+			where 
+				coddoc=5
+			order by numlinea ASC
+		
+codarticulo : 781
+sel_articulos : SELECT * FROM articulos_77196709 WHERE codarticulo=781 
+descar : CANDADO 40MM UYUSTOOLS
+MontoTotal : 14950
+ValorIVA : 2387
+MontoNeto : 12563
+xml : <Documento ID="EnlaceNCredito_61F1">
+	<Encabezado>
+		<IdDoc>
+			<TipoDTE>61</TipoDTE>
+			<Folio>1</Folio>
+			<FchEmis></FchEmis>
+			<FmaPago>1</FmaPago>
+			<FchCancel></FchCancel>
+		<FchVenc></FchVenc>
+		</IdDoc>
+		<Emisor>
+			<RUTEmisor>77196709-4</RUTEmisor>
+			<RznSoc>FERRETERIA Y TRANSPORTES ZEPEDA SPA</RznSoc>
+			<GiroEmis>VENTA DE ARTICULOS DE FERRETERIAY MATERIALES DE CONSTRUCCION</GiroEmis>
+			<Acteco>475201</Acteco>
+			<CdgSIISucur>667</CdgSIISucur>
+			<DirOrigen>CALLE COMERCIO 576</DirOrigen>
+			<CmnaOrigen>COMBARBALA</CmnaOrigen>
+		<CiudadOrigen>COQUIMBO</CiudadOrigen>
+		</Emisor>
+		<Receptor>
+			<RUTRecep>76175824-1</RUTRecep>
+			<RznSocRecep>ASESORIAS INFORMATICAS OSCAR PIZARRO CR</RznSocRecep>
+			<GiroRecep>DESARROLLO INFORMATICO</GiroRecep>
+			<DirRecep>ANTUHUENU</DirRecep>
+			<CmnaRecep>SANTIAGO</CmnaRecep>
+		<CiudadRecep>SANTIAGO</CiudadRecep>
+		</Receptor>
+		<RUTSolicita>13536740-0</RUTSolicita>
+			<Totales>
+			<MntNeto>12563</MntNeto>
+		<TasaIVA></TasaIVA>
+		<IVA>2387</IVA>
+		<MntTotal>14950</MntTotal>
+		</Totales>
+	</Encabezado>
+	
+codarticulo : 781
+descripcion : CANDADO 40MM UYUSTOOLS
+xml : <Documento ID="EnlaceNCredito_61F1">
+	<Encabezado>
+		<IdDoc>
+			<TipoDTE>61</TipoDTE>
+			<Folio>1</Folio>
+			<FchEmis></FchEmis>
+			<FmaPago>1</FmaPago>
+			<FchCancel></FchCancel>
+		<FchVenc></FchVenc>
+		</IdDoc>
+		<Emisor>
+			<RUTEmisor>77196709-4</RUTEmisor>
+			<RznSoc>FERRETERIA Y TRANSPORTES ZEPEDA SPA</RznSoc>
+			<GiroEmis>VENTA DE ARTICULOS DE FERRETERIAY MATERIALES DE CONSTRUCCION</GiroEmis>
+			<Acteco>475201</Acteco>
+			<CdgSIISucur>667</CdgSIISucur>
+			<DirOrigen>CALLE COMERCIO 576</DirOrigen>
+			<CmnaOrigen>COMBARBALA</CmnaOrigen>
+		<CiudadOrigen>COQUIMBO</CiudadOrigen>
+		</Emisor>
+		<Receptor>
+			<RUTRecep>76175824-1</RUTRecep>
+			<RznSocRecep>ASESORIAS INFORMATICAS OSCAR PIZARRO CR</RznSocRecep>
+			<GiroRecep>DESARROLLO INFORMATICO</GiroRecep>
+			<DirRecep>ANTUHUENU</DirRecep>
+			<CmnaRecep>SANTIAGO</CmnaRecep>
+		<CiudadRecep>SANTIAGO</CiudadRecep>
+		</Receptor>
+		<RUTSolicita>13536740-0</RUTSolicita>
+			<Totales>
+			<MntNeto>12563</MntNeto>
+		<TasaIVA></TasaIVA>
+		<IVA>2387</IVA>
+		<MntTotal>14950</MntTotal>
+		</Totales>
+	</Encabezado>
+	<Detalle>
+	<NroLinDet>1</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>C21802</VlrCodigo>
+	</CdgItem>
+	<NmbItem>CANDADO 40MM UYUSTOOLS</NmbItem>
+	<DscItem>CANDADO 40MM UYUSTOOLS</DscItem>
+	<QtyItem>5.000</QtyItem>
+	<PrcItem>2512.610</PrcItem>
+	<MontoItem>12563</MontoItem>
+	</Detalle>
+	
+datos : <DD><RE>77196709-4</RE><TD>61</TD><F>1</F><FE></FE><RR>76175824-1</RR><RSR>ASESORIAS INFORMATICAS OSCAR PIZARRO CR</RSR><MNT>14950</MNT><IT1>CANDADO 40MM UYUSTOOLS</IT1><CAF version="1.0"><DA><RE>77196709-4</RE><RS>FERRETERIA Y TRANSPORTES ZEPEDA SPA</RS><TD>61</TD><RNG><D>1</D><H>30</H></RNG><FA>2023-07-11</FA><RSAPK><M>4ogas/ay8MRZDaONm2PCxS87Aki3MLcCWdeZFZn2ZeL/rEx8/PQTfxDzhtBakL1co+agtf2yMRl/MZ6mwK6j/Q==</M><E>Aw==</E></RSAPK><IDK>100</IDK></DA><FRMA algoritmo="SHA1withRSA">iQSDElwwpRSADMGbaZ6NGW6BgbqW/jyCRA8RVI4u9CVf8azzXZ0jIEPTaS5LdRnTUKKYr69szbHtdukqa41Kcg==</FRMA></CAF><TSTED>T14:31:54</TSTED></DD>
+Inicio : 
+query_folios :  SELECT * 
+				FROM  sii_folios 
+				WHERE rut_emi='77196709-4' 
+				AND   loc_emi='1'
+				AND   tipodte=61
+				AND   ambiente=1
+				AND   1 BETWEEN inicio AND fin
+		
+NombreFolio : /home/facture1/fmas/77196709-4/pfx/FoliosSII7719670961120254141138.xml
+sqlNcredito : 
+			Select *, 
+				nc.codvendedor as codven
+			from ncred_77196709 as nc, clientes_77196709 as cl 
+			where 
+				nc.borrado=0 and 
+				nc.numdocimpreso=1 and 
+				nc.codcliente=cl.codcliente
+		
+codfactura : 3
+Razon_referencia : Nota de Credito
+codref : 0
+fecha_doc : 2025-04-14
+cliente nif : 76175824-1
+direccion : ANTUHUENU
+NombreFolio : /home/facture1/fmas/77196709-4/pfx/FoliosSII7719670961120254141138.xml
+consulta2 : 
+			Select * 
+			from ncred_linea_77196709 
+			where 
+				coddoc=5
+			order by numlinea ASC
+		
+codarticulo : 781
+sel_articulos : SELECT * FROM articulos_77196709 WHERE codarticulo=781 
+descar : CANDADO 40MM UYUSTOOLS
+MontoTotal : 14950
+ValorIVA : 2387
+MontoNeto : 12563
+xml : <Documento ID="EnlaceNCredito_61F1">
+	<Encabezado>
+		<IdDoc>
+			<TipoDTE>61</TipoDTE>
+			<Folio>1</Folio>
+			<FchEmis></FchEmis>
+			<FmaPago>1</FmaPago>
+			<FchCancel></FchCancel>
+		<FchVenc></FchVenc>
+		</IdDoc>
+		<Emisor>
+			<RUTEmisor>77196709-4</RUTEmisor>
+			<RznSoc>FERRETERIA Y TRANSPORTES ZEPEDA SPA</RznSoc>
+			<GiroEmis>VENTA DE ARTICULOS DE FERRETERIAY MATERIALES DE CONSTRUCCION</GiroEmis>
+			<Acteco>475201</Acteco>
+			<CdgSIISucur>667</CdgSIISucur>
+			<DirOrigen>CALLE COMERCIO 576</DirOrigen>
+			<CmnaOrigen>COMBARBALA</CmnaOrigen>
+		<CiudadOrigen>COQUIMBO</CiudadOrigen>
+		</Emisor>
+		<Receptor>
+			<RUTRecep>76175824-1</RUTRecep>
+			<RznSocRecep>ASESORIAS INFORMATICAS OSCAR PIZARRO CR</RznSocRecep>
+			<GiroRecep>DESARROLLO INFORMATICO</GiroRecep>
+			<DirRecep>ANTUHUENU</DirRecep>
+			<CmnaRecep>SANTIAGO</CmnaRecep>
+		<CiudadRecep>SANTIAGO</CiudadRecep>
+		</Receptor>
+		<RUTSolicita>13536740-0</RUTSolicita>
+			<Totales>
+			<MntNeto>12563</MntNeto>
+		<TasaIVA></TasaIVA>
+		<IVA>2387</IVA>
+		<MntTotal>14950</MntTotal>
+		</Totales>
+	</Encabezado>
+	
+codarticulo : 781
+descripcion : CANDADO 40MM UYUSTOOLS
+xml : <Documento ID="EnlaceNCredito_61F1">
+	<Encabezado>
+		<IdDoc>
+			<TipoDTE>61</TipoDTE>
+			<Folio>1</Folio>
+			<FchEmis></FchEmis>
+			<FmaPago>1</FmaPago>
+			<FchCancel></FchCancel>
+		<FchVenc></FchVenc>
+		</IdDoc>
+		<Emisor>
+			<RUTEmisor>77196709-4</RUTEmisor>
+			<RznSoc>FERRETERIA Y TRANSPORTES ZEPEDA SPA</RznSoc>
+			<GiroEmis>VENTA DE ARTICULOS DE FERRETERIAY MATERIALES DE CONSTRUCCION</GiroEmis>
+			<Acteco>475201</Acteco>
+			<CdgSIISucur>667</CdgSIISucur>
+			<DirOrigen>CALLE COMERCIO 576</DirOrigen>
+			<CmnaOrigen>COMBARBALA</CmnaOrigen>
+		<CiudadOrigen>COQUIMBO</CiudadOrigen>
+		</Emisor>
+		<Receptor>
+			<RUTRecep>76175824-1</RUTRecep>
+			<RznSocRecep>ASESORIAS INFORMATICAS OSCAR PIZARRO CR</RznSocRecep>
+			<GiroRecep>DESARROLLO INFORMATICO</GiroRecep>
+			<DirRecep>ANTUHUENU</DirRecep>
+			<CmnaRecep>SANTIAGO</CmnaRecep>
+		<CiudadRecep>SANTIAGO</CiudadRecep>
+		</Receptor>
+		<RUTSolicita>13536740-0</RUTSolicita>
+			<Totales>
+			<MntNeto>12563</MntNeto>
+		<TasaIVA></TasaIVA>
+		<IVA>2387</IVA>
+		<MntTotal>14950</MntTotal>
+		</Totales>
+	</Encabezado>
+	<Detalle>
+	<NroLinDet>1</NroLinDet>
+	<CdgItem>
+	<TpoCodigo>INT1</TpoCodigo>
+	<VlrCodigo>C21802</VlrCodigo>
+	</CdgItem>
+	<NmbItem>CANDADO 40MM UYUSTOOLS</NmbItem>
+	<DscItem>CANDADO 40MM UYUSTOOLS</DscItem>
+	<QtyItem>5.000</QtyItem>
+	<PrcItem>2512.610</PrcItem>
+	<MontoItem>12563</MontoItem>
+	</Detalle>
+	
+datos : <DD><RE>77196709-4</RE><TD>61</TD><F>1</F><FE></FE><RR>76175824-1</RR><RSR>ASESORIAS INFORMATICAS OSCAR PIZARRO CR</RSR><MNT>14950</MNT><IT1>CANDADO 40MM UYUSTOOLS</IT1><CAF version="1.0"><DA><RE>77196709-4</RE><RS>FERRETERIA Y TRANSPORTES ZEPEDA SPA</RS><TD>61</TD><RNG><D>1</D><H>30</H></RNG><FA>2023-07-11</FA><RSAPK><M>4ogas/ay8MRZDaONm2PCxS87Aki3MLcCWdeZFZn2ZeL/rEx8/PQTfxDzhtBakL1co+agtf2yMRl/MZ6mwK6j/Q==</M><E>Aw==</E></RSAPK><IDK>100</IDK></DA><FRMA algoritmo="SHA1withRSA">iQSDElwwpRSADMGbaZ6NGW6BgbqW/jyCRA8RVI4u9CVf8azzXZ0jIEPTaS5LdRnTUKKYr69szbHtdukqa41Kcg==</FRMA></CAF><TSTED>T14:33:59</TSTED></DD>

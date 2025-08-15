@@ -1,0 +1,56 @@
+/* Fondo principal */
+body {
+    background-color: #F9F9F9;
+    color: black;
+}
+
+/* Contenedores */
+.container-box {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Paleta Tecnológica y Vibrante */
+.btn-primary { background-color: #0A74DA; border-color: #0A74DA; }
+.btn-warning { background-color: #FF8C00; border-color: #FF8C00; color: white; }
+.btn-success { background-color: #34C759; border-color: #34C759; }
+.btn-danger { background-color: #DC3545; border-color: #DC3545; }
+
+/* Inputs y selects */
+.form-control, .form-select {
+    background-color: #FFFFFF;
+    color: black;
+    border: 1px solid #333;
+}
+
+/* Tablas */
+.table thead {
+    background-color: #0A74DA;
+    color: white;
+}
+
+/* Cards */
+.card {
+    border: 1px solid #0A74DA;
+}
+
+/* Navbar */
+.navbar {
+    background-color: #0A74DA !important;
+}
+
+.navbar-brand, .navbar-nav .nav-link {
+    color: white !important;
+}
+
+/* Footer */
+footer {
+    background-color: #FF8C00;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+}

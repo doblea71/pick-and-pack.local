@@ -1,0 +1,45 @@
+
+
+C:\xampplite\htdocs\fm\xml_dte\genera_consumo_folios.php
+C:\xampplite\htdocs\fm\xml_dte\consumo_folios.php
+
+numerodelocal  	Indica el numero del local ( 1 es la casa matriz ) un maximo de 3; cuando es distinto de 1 el envio pide correo electronico; cuando es 1 envia a SII sumando locales
+
+CREATE TABLE IF NOT EXISTS `sii_envio_folios` (
+  `id` int(8) NOT NULL auto_increment,
+  `fecha_envio` date NOT NULL default '0000-00-00',
+  `estado` int(1) NOT NULL,
+  `trackid` varchar(50) NOT NULL,
+  `tipodte` int(3) NOT NULL,
+  `fecha_inicio` date NOT NULL,
+  `fecha_fin` date NOT NULL,
+  `archivo` varchar(100) NOT NULL,
+  `netosu` bigint(15) NOT NULL default '0',
+  `mntivasu` bigint(15) NOT NULL default '0',
+  `mntoexentosu` bigint(15) NOT NULL default '0',
+  `mnttotalsu` bigint(15) NOT NULL default '0',
+  `emitidossu` bigint(15) NOT NULL default '0',
+  `anuladossu` bigint(15) NOT NULL default '0',
+  `utilizadossu` bigint(15) NOT NULL default '0',
+  `inicialsu` bigint(15) NOT NULL default '0',
+  `finalsu` bigint(15) NOT NULL default '0',
+  `netotn` bigint(15) NOT NULL default '0',
+  `mntivatn` bigint(15) NOT NULL default '0',
+  `mntoexentotn` bigint(15) NOT NULL default '0',
+  `mnttotaltn` bigint(15) NOT NULL default '0',
+  `emitidostn` bigint(15) NOT NULL default '0',
+  `anuladostn` bigint(15) NOT NULL default '0',
+  `utilizadostn` bigint(15) NOT NULL default '0',
+  `inicialtn` bigint(15) NOT NULL default '0',
+  `finaltn` bigint(15) NOT NULL default '0',
+  `netocu` bigint(15) NOT NULL default '0',
+  `mntivacu` bigint(15) NOT NULL default '0',
+  `mntoexentocu` bigint(15) NOT NULL default '0',
+  `mnttotalcu` bigint(15) NOT NULL default '0',
+  `emitidoscu` bigint(15) NOT NULL default '0',
+  `anuladoscu` bigint(15) NOT NULL default '0',
+  `utilizadoscu` bigint(15) NOT NULL default '0',
+  `inicialcu` bigint(15) NOT NULL default '0',
+  `finalcu` bigint(15) NOT NULL default '0',
+  PRIMARY KEY  (`id`)
+) ENGINE=MyISAM DEFAULT CHARSET=utf8 COMMENT='sii_envio_folios' AUTO_INCREMENT=1 ;

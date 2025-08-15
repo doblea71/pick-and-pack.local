@@ -1,0 +1,15 @@
+INSERT INTO `man_botones` (`id`, `id_tabla`, `tipo`, `nombre`, `script`, `ejecuta_script`, `ancho`, `alto`, `habilitado`, `titulo`, `campo`, `idtabla`) VALUES
+(25, 31, 0, 'Ingresar nueva factura', '/cdoc_crea', 'F', 50, 50, 1, '', '', 0),
+(26, 31, 1, 'modificar.png', '/cdoc_mod', 'F', 0, 0, 1, 'Modifica factura no procesada, rechazada o con rep', '', 0),
+(27, 31, 1, 'imprimir.png', '/fm/crea_doc_factura/cdoc_imprime', 'B', 50, 50, 0, 'Imprime factura', '', 0),
+(28, 31, 1, 'error2.png', '/fm/crea_doc_factura/cdoc_anula', 'W', 500, 300, 0, 'Bloquear documento', '', 0),
+(29, 31, 0, 'Numeracion de Facturas', '/fm/crea_doc_factura/numeracion', 'W', 600, 200, 0, '', '', 0),
+(30, 31, 1, 'eliminar.jpg', '/fm/crea_doc_factura/cdoc_elimina', 'F', 500, 200, 1, 'Recupera folio y Elimina factura', '', 0),
+(31, 31, 1, 'convertir.png', '/fm/crea_doc_factura/estado_factura', 'W', 500, 200, 0, 'Cambiar estado', '', 0),
+(55, 31, 1, 'boleta.png', '../crea_doc_factura/imprime_boleta', 'W', 500, 500, 0, 'Imprime boleta', '', 0),
+(71, 31, 1, 'proceso2.png', '../xml_dte/genera_dte_sii', 'W', 500, 500, 1, 'Procesa la factura para SII', '', 0),
+(72, 31, 1, 'imprimir.png', '../xml_dte/procesa_dte', 'B', 1, 1, 1, 'Imprime documento', '', 0),
+(73, 31, 1, 'sobre.png', '../xml_dte/envia_dte', 'W', 900, 500, 1, 'Envia factura a SII', '', 0),
+(79, 31, 3, 'imagen_boton', '../xml_dte/consulta_dte', 'W', 500, 500, 1, 'Consulta estado defactura en SII y envia mail', 'estado', 0),
+(849, 31, 0, 'Formato de impresión factura', '../xml_dte/formato_factura', 'W', 900, 150, 1, '', '', 0),
+(863, 31, 1, 'pdfv2.png', '../xml_dte/procesa_dte_pdf', 'B', 1, 1, 1, 'Genera PDF', '', 0);
